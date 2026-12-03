@@ -630,23 +630,23 @@ es-ES:
       refresh_interval_seconds: seconds (admin only)
       spike_firmware: Spike firmware
       spike_firmware_hint: The TRMNL team put this device on spike firmware. Contact support to return it to normal updates.
-      screen_transitions: Screen Transitions
-      reveal_transition: Transition
-      reveal_transition_hint: After a new screen appears, its rows, tiles and charts fill in one by one. Works on native plugins.
+      screen_transitions: Transiciones de pantalla
+      reveal_transition: Transición
+      reveal_transition_hint: Al aparecer una pantalla nueva, las filas, los bloques y los gráficos se muestran uno a uno. Funciona con los plugins nativos.
       reveal_transitions:
-        'off': 'Off'
-        gentle: Gentle
-        lively: Lively
-      reveal_refresh: Refresh
-      reveal_refresh_hint: Smooth draws the transition in black and white, then refreshes once to bring back the grays. Per region keeps the grays and flashes each part as it appears.
+        'off': "Desactivada"
+        gentle: Suave
+        lively: Dinámica
+      reveal_refresh: Actualización
+      reveal_refresh_hint: El modo «Fluida» muestra la transición en blanco y negro y después actualiza la pantalla una vez para recuperar los tonos de gris. El modo «Por zonas» mantiene los tonos de gris y produce un destello en cada zona al aparecer.
       reveal_refreshes:
-        smooth: Smooth
-        per_region: Per region
-      reveal_preview: Preview
-      reveal_preview_hint: A screen this device showed recently, played with the transition picked above.
-      reveal_preview_replay: Replay
-      reveal_preview_image_alt: A recent screen on this device
-      reveal_preview_empty: None of this device's recent screens has rows, tiles or charts to fill in yet.
+        smooth: Fluida
+        per_region: Por zonas
+      reveal_preview: Vista previa
+      reveal_preview_hint: Muestra una pantalla reciente de este dispositivo con la transición que has elegido arriba.
+      reveal_preview_replay: Volver a reproducir
+      reveal_preview_image_alt: Una pantalla reciente de este dispositivo
+      reveal_preview_empty: Ninguna de las pantallas recientes de este dispositivo tiene filas, bloques ni gráficos que mostrar uno a uno.
       refresh_preference: Screen Refresh
       refresh_preference_hint: How the screen trades image quality for flashing when it changes.
       choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
@@ -8278,8 +8278,8 @@ es-ES:
     chat_list:
       label: Chats
       archived:
-        one: 1 archived chat
-        other: "%{count} archived chats"
+        one: 1 chat archivado
+        other: "%{count} chats archivados"
       today: Hoy
       earlier: Anteriores
     composer:
@@ -8339,28 +8339,28 @@ es-ES:
       bearer_token: un token Bearer
       password: una contraseña
       card_number: un número de tarjeta
-    screen_caption: "%{device}: %{screen}, shown %{time} ago"
+    screen_caption: "%{device}: %{screen}, en pantalla hace %{time}"
     show:
-      archive: Archive
-      unarchive: Unarchive
+      archive: Archivar
+      unarchive: Desarchivar
       new_chat: Nuevo chat
-      thinking: Thinking…
+      thinking: Pensando…
       intro: Pídele a trmy que cambie tus dispositivos, listas de reproducción o plugins, o que te enseñe qué se ve ahora en una pantalla.
       examples:
-      - Which device has the lowest battery?
-      - What's on my playlist right now?
-      - Show me what my TRMNL shows now
+      - ¿Qué dispositivo tiene menos batería?
+      - ¿Qué hay ahora en mi lista de reproducción?
+      - Enséñame qué muestra ahora mi TRMNL
     chat_actions:
       menu: Opciones del chat
-      rename: Rename
-      name: Chat name
+      rename: Cambiar nombre
+      name: Nombre del chat
     device_list:
       title:
-        one: 1 device
-        other: "%{count} devices"
+        one: 1 dispositivo
+        other: "%{count} dispositivos"
       more:
-        one: 1 more device
-        other: "%{count} more devices"
+        one: 1 dispositivo más
+        other: "%{count} dispositivos más"
     playlist_card:
       items:
         one: 1 elemento
@@ -8373,46 +8373,46 @@ es-ES:
         one: 1 elemento más
         other: "%{count} elementos más"
     plugin_analytics_card:
-      title: Your published plugins
-      installs: installs
-      connections: connections
-      growth: Installs, last %{count} days
-      open: Open analytics
+      title: Tus plugins publicados
+      installs: instalaciones
+      connections: conexiones
+      growth: Instalaciones de los últimos %{count} días
+      open: Ver estadísticas
     plugin_setting_card:
-      refreshed: Refreshed %{time} ago
-      never_refreshed: Not refreshed yet
+      refreshed: Actualizado hace %{time}
+      never_refreshed: Aún no se ha actualizado
       playlists:
-        one: On 1 playlist
-        other: On %{count} playlists
-      open: Open settings
+        one: En 1 lista de reproducción
+        other: En %{count} listas de reproducción
+      open: Abrir ajustes
     plugin_list:
-      add: Add
+      add: Añadir
     plugin_logs_card:
-      title: "%{name}: latest logs"
-      empty: No logs yet.
-      title_with_levels: "%{name}: latest %{levels} logs"
+      title: "%{name}: últimos registros"
+      empty: Aún no hay registros.
+      title_with_levels: "%{name}: últimos registros (%{levels})"
     home:
       title: Inicio
-      keep: Pin to home
-      kept: Pinned to home
-      remove: Remove from home
-      dismiss: Dismiss
-      starter_hint: Pin a card from any chat to build your own home.
-      low_battery: "%{device} battery is at %{percent}%"
-      plugin_error: "%{plugin} stopped with an error"
-      device_offline: "%{device} was last seen %{time} ago"
-      empty_playlist: "%{device} has an empty playlist"
+      keep: Fijar en Inicio
+      kept: Fijada en Inicio
+      remove: Quitar de Inicio
+      dismiss: Descartar
+      starter_hint: Personaliza Inicio fijando tarjetas de tus chats.
+      low_battery: "Batería de «%{device}»: %{percent} %"
+      plugin_error: "«%{plugin}» se ha detenido por un error"
+      device_offline: "Última conexión de «%{device}»: hace %{time}"
+      empty_playlist: "La lista de reproducción de «%{device}» está vacía"
       edit: Editar
       done: Listo
-      move: Move this card. Drag it, or use the arrow keys.
-      nothing_to_show: This card has nothing to show right now.
+      move: Mueve esta tarjeta. Arrástrala o usa las teclas de flecha.
+      nothing_to_show: Esta tarjeta no tiene nada que mostrar por ahora.
       add_card: Añadir una tarjeta
     chart_card:
       titles:
-        plugin_installs: Plugin installs
+        plugin_installs: Instalaciones de plugins
         ai_tokens: Tokens del agente de IA
         ai_spend: Gasto del agente de IA
-        plugin_errors: Plugin errors
+        plugin_errors: Errores de plugins
       total:
         one: total del último día
         other: total de los últimos %{count} días
@@ -8453,35 +8453,35 @@ es-ES:
         news: Noticias
         blog_posts: Blog
     starter_prompts:
-      add_plugin: Add the %{name} plugin
-      add_recipe: Add the %{name} recipe
+      add_plugin: Añade el plugin «%{name}»
+      add_recipe: Añade la receta «%{name}»
     feed_card:
       new_plugins:
-        title: New plugins
-        feed_link: RSS feed for new plugins
-        view_all: All plugins
+        title: Plugins nuevos
+        feed_link: Canal RSS de nuevos plugins
+        view_all: Todos los plugins
       news:
-        title: News
-        feed_link: RSS feed for TRMNL news
-        view_all: All news
+        title: Noticias
+        feed_link: Canal RSS de noticias de TRMNL
+        view_all: Todas las noticias
       blog_posts:
         title: Blog
-        feed_link: RSS feed for the TRMNL blog
-        view_all: All posts
+        feed_link: Canal RSS del blog de TRMNL
+        view_all: Todas las entradas
     mode_switch:
-      label: Home view
+      label: Vista de inicio
       trmy: trmy
-      new: New
+      new: Nuevo
     thinking_panel:
-      label: trmy is thinking
+      label: trmy está pensando
     ask_for_plugin:
-      title: Ask trmy
-      message: I need a plugin for %{query}
-      body: Ask trmy. It looks through every plugin and recipe, and can build a private plugin for you when none fits.
-      quoted_message: "“%{message}”"
-      start_chat: Start chat →
-      tile_title: Not quite it?
-      tile_description: Ask trmy for a %{query} plugin
+      title: Pregunta a trmy
+      message: Necesito un plugin para %{query}
+      body: Pregunta a trmy. Buscará entre todos los plugins y recetas. Si ninguno encaja, puede crear un plugin privado para ti.
+      quoted_message: "«%{message}»"
+      start_chat: Iniciar chat →
+      tile_title: ¿No encuentras lo que buscas?
+      tile_description: Pídele a trmy un plugin para %{query}
   signup:
     find_friendly_id_html: Need this? %{link}.
     friendly_id_example: "%{friendly_id}, ex: 2D319E"
@@ -8489,61 +8489,61 @@ es-ES:
     select_time_zone: Select Time Zone
   wall_shares:
     show:
-      title: "%{name} on a TRMNL"
-      title_without_name: A screen on a TRMNL
-      description: A TRMNL owner's screen, shown on a TRMNL ePaper display. See how it is made and get your own.
-      how_it_is_made: See how it is made
-      get_a_trmnl: Get a TRMNL
-      owner_hint: Only you see this row. This page is public, and search engines may index it.
-      copy_link: Copy link
-      download: Download picture
-      delete: Delete link
-      delete_confirm: Delete this link? Anyone who has it will see a missing page.
-      made_by: Made by %{name}
-      open_picture: Open the full-size picture
+      title: "%{name} en un TRMNL"
+      title_without_name: Una pantalla en un TRMNL
+      description: Esto es lo que un usuario muestra en su pantalla de tinta electrónica TRMNL. Descubre cómo lo ha hecho y consigue tu propio TRMNL.
+      how_it_is_made: Ver cómo se ha hecho
+      get_a_trmnl: Conseguir un TRMNL
+      owner_hint: Solo tú ves esta fila. La página es pública y los buscadores pueden indexarla.
+      copy_link: Copiar enlace
+      download: Descargar imagen
+      delete: Eliminar enlace
+      delete_confirm: ¿Eliminar este enlace? Quien lo tenga ya no podrá abrir la página.
+      made_by: Creado por %{name}
+      open_picture: Abrir la imagen a tamaño completo
   saved_playlists:
     create:
-      success: Saved this playlist as %{name}.
-      updated: Updated %{name} with this playlist.
+      success: Se ha guardado esta lista de reproducción como «%{name}».
+      updated: Se ha actualizado «%{name}» con esta lista de reproducción.
     restore:
-      started: Restoring %{name} to %{device}. The playlist updates here when it is done.
+      started: Restaurando «%{name}» en «%{device}». La lista de reproducción se actualizará aquí cuando termine.
     destroy:
-      success: Deleted the saved playlist %{name}.
+      success: Se ha eliminado la lista guardada «%{name}».
   advanced_section:
-    title: Advanced
+    title: Opciones avanzadas
   signage:
     playlist:
-      label: Example screens
-      tabs: Screens in the playlist
-      pause: Pause the screens
-      play: Play the screens
+      label: Pantallas de ejemplo
+      tabs: Pantallas de la lista de reproducción
+      pause: Pausar la reproducción
+      play: Reanudar la reproducción
     pricing_calculator:
-      title: How many TVs?
-      fewer: One TV fewer
-      more: One TV more
-      monthly: Monthly
-      yearly: Yearly
-      per_month: per month
-      per_year: per year
-      unit_month: "%{price} per TV per month"
+      title: ¿Cuántos televisores?
+      fewer: Un televisor menos
+      more: Un televisor más
+      monthly: Mensual
+      yearly: Anual
+      per_month: al mes
+      per_year: al año
+      unit_month: "%{price} al mes por televisor"
       months_free:
-        one: 1 month free
-        other: "%{count} months free"
-      saving: You save %{amount} a year
+        one: 1 mes gratis
+        other: "%{count} meses gratis"
+      saving: Ahorras %{amount} al año
     show:
-      meta_title: Digital signage for any TV | TRMNL
-      og_description: Show menus, offers, class schedules and sales numbers on the TVs you already have. $%{price} per TV per month, free for %{days} days.
-      eyebrow: Digital signage for any TV
-      title_html: Turn any TV into a <em>digital sign</em>.
-      subtitle: Show menus, offers, class schedules and sales numbers on the TVs you already have. Change a screen from your phone, and every TV updates by itself.
-      start_free: Start free for %{days} days
-      add_tv: Add a TV
-      see_pricing: See pricing
-      price_line: "$%{price} per TV per month after the trial. No card needed to start."
+      meta_title: Cartelería digital para cualquier televisor | TRMNL
+      og_description: Muestra menús, ofertas, horarios de clases y cifras de ventas en los televisores que ya tienes. $%{price} al mes por televisor, con %{days} días gratis.
+      eyebrow: Cartelería digital para cualquier televisor
+      title_html: Convierte cualquier televisor en un <em>cartel digital</em>.
+      subtitle: Muestra menús, ofertas, horarios de clases y cifras de ventas en los televisores que ya tienes. Cambia el contenido desde el móvil y todos los televisores se actualizarán solos.
+      start_free: Probar gratis durante %{days} días
+      add_tv: Añadir un televisor
+      see_pricing: Ver precios
+      price_line: "$%{price} al mes por televisor después de la prueba. No necesitas una tarjeta para empezar."
       platforms:
         google_tv: Google TV
         android_tv: Android TV
-        sticks: Streaming sticks
+        sticks: Dispositivos de streaming
       screens:
         menu:
           label: Café menu
