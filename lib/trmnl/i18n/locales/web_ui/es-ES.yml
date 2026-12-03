@@ -5822,121 +5822,121 @@ es-ES:
       byod:
         cards:
           android:
-            button: Android Guide
-            description: Turn your Android tablet into a TRMNL dashboard. Ideal for mirroring content from a native or BYOD device.
+            button: Guía de Android
+            description: Convierte tu tablet Android en un panel de TRMNL. Ideal para duplicar lo que muestra un dispositivo oficial o BYOD.
             features:
-            - Token-based authentication with core + BYOS
-            - Refresh history and logging
-            - Adaptive refresh rate support
-            - Open source, maintained by senior Android engineer
-            tag: Jailbreak & Dashboard Guide
+            - Autenticación por token con TRMNL y BYOS
+            - Historial y registros de actualización
+            - Intervalo de actualización adaptable
+            - Código abierto, mantenido por un ingeniero sénior de Android
+            tag: Guía de desbloqueo y configuración
           byod:
-            button: Get Started
-            description: Build your own device with our modified firmware connecting to our servers. While not as cost-effective as buying directly, it's perfect for those who want custom hardware with our software stack.
+            button: Empezar
+            description: Monta tu propio dispositivo con nuestro firmware adaptado y conéctalo a nuestros servidores. No sale tan barato como comprarlo directamente, pero es ideal si quieres hardware a medida con nuestro software.
             features:
-            - Full access to TRMNL web app
-            - Plugin API access for DIY devices
-            - Compatible with multiple microcontrollers
-            - Works with various ePaper display sizes
-            price: "$50 one-time fee"
-            tag: Bring Your Own Device
+            - Acceso completo a la web de TRMNL
+            - API de plugins para dispositivos DIY
+            - Compatible con varios microcontroladores
+            - Funciona con pantallas ePaper de varios tamaños
+            price: "$50 en un solo pago"
+            tag: Usa tu propio dispositivo
           byods:
-            button: Documentation
-            description: Bring your own device AND server. Use our open source firmware as a starting point, but run everything on your infrastructure with complete control and privacy.
+            button: Documentación
+            description: Usa tu propio dispositivo y tu propio servidor. Parte de nuestro firmware de código abierto y ejecuta todo en tu infraestructura, con control y privacidad totales.
             features:
-            - Total end-to-end ownership
-            - Maximum privacy and security
-            - Highly customizable server implementation
-            - No dependency on TRMNL infrastructure
-            tag: Full DIY Stack
+            - Control total de principio a fin
+            - Máxima privacidad y seguridad
+            - Servidor personalizable
+            - Sin depender de la infraestructura de TRMNL
+            tag: Móntalo todo por tu cuenta
           firmware:
-            button: GitHub Repo
-            description: Access our full firmware codebase to understand how TRMNL devices work or to modify for your own projects. Available under the GPLv3 license.
+            button: Repositorio en GitHub
+            description: Consulta todo el código del firmware para ver cómo funcionan los dispositivos TRMNL o adaptarlo a tus proyectos. Disponible bajo licencia GPLv3.
             features:
-            - ESP32 support
-            - ePaper display drivers
-            - Low-power optimization
-            - Over-the-air update system
-            tag: Open Source (GPL-3)
+            - Compatible con ESP32
+            - Controladores de pantalla ePaper
+            - Optimizado para bajo consumo
+            - Actualizaciones inalámbricas
+            tag: Código abierto (GPL-3)
             title: Firmware
           ipad:
-            button: iPad Guide
-            description: Turn your iPad into a TRMNL dashboard. Runs on every generation.
+            button: Guía para iPad
+            description: Convierte tu iPad en un panel de TRMNL. Funciona en todas las generaciones.
             features:
-            - Token-based authentication with core + BYOS
-            - Does not require a TRMNL license or hardware
-            - Adaptive refresh rate support
-            tag: Mirroring Guide
+            - Autenticación por token con TRMNL y BYOS
+            - No necesitas licencia ni hardware de TRMNL
+            - Intervalo de actualización adaptable
+            tag: Guía para duplicar la pantalla
           kindle:
-            button: Kindle Guide
-            description: Turn your Amazon Kindle into a TRMNL dashboard. Our guide shows you how to jailbreak with WinterBreak, install TRMNL, and repurpose your device's screen into a powerful dashboard.
+            button: Guía para Kindle
+            description: Convierte tu Amazon Kindle en un panel de TRMNL. La guía te explica cómo desbloquearlo con WinterBreak, instalar TRMNL y darle otro uso a la pantalla.
             features:
-            - Runs on 10th & 12th gen ePaper Kindles
-            - Detailed jailbreak & install walkthrough
-            - 'Reduce e-waste: repurpose old Kindle hardware'
-            - Open source, community-improvable guide
-            tag: Jailbreak & Dashboard Guide
+            - Funciona en Kindle ePaper de 10.ª y 12.ª generación
+            - Pasos detallados de desbloqueo e instalación
+            - "Reduce los residuos electrónicos: reutiliza un Kindle antiguo"
+            - Guía abierta a aportaciones de la comunidad
+            tag: Guía de desbloqueo y configuración
           kobo:
-            button: Kobo Guide
-            description: Turn your Kobo Reader into a TRMNL dashboard. Runs on Kobo Mini, Clara HD, Aura Second Edition.
+            button: Guía para Kobo
+            description: Convierte tu lector Kobo en un panel de TRMNL. Compatible con Kobo Mini, Clara HD y Aura de segunda generación.
             features:
-            - Dual-use with Kobo's native functionality
-            - Does not require a TRMNL license or hardware
-            - Adaptive refresh rate support
-            - Open source, based on popular jailbreak and image parsing libraries
-            tag: Jailbreak & Dashboard Guide
+            - Puedes seguir usando las funciones originales de Kobo
+            - No necesitas licencia ni hardware de TRMNL
+            - Intervalo de actualización adaptable
+            - Código abierto, basado en herramientas conocidas de desbloqueo y procesamiento de imágenes
+            tag: Guía de desbloqueo y configuración
           koreader:
-            button: KOReader Guide
-            description: Turn your ePaper display (Kindle or otherwise) into a TRMNL dashboard.
+            button: Guía de KOReader
+            description: Convierte tu pantalla ePaper, sea Kindle o no, en un panel de TRMNL.
             features:
             - Kindle, Kobo, PocketBook, Android, Linux
-            - Detailed jailbreak & install walkthrough
-            - 'Reduce e-waste: repurpose old ePaper hardware'
-            - Open source, community-improvable guide
-            tag: Configuration guide
+            - Pasos detallados de desbloqueo e instalación
+            - "Reduce los residuos electrónicos: reutiliza una pantalla ePaper antigua"
+            - Guía abierta a aportaciones de la comunidad
+            tag: Guía de configuración
           nook:
-            button: Nook Guide
-            description: Turn your B&N Nook into a TRMNL dashboard. Our guide shows you how to jailbreak with ADB (Android Debug Bridge) and F-Droid, an OSS app store.
+            button: Guía para Nook
+            description: Convierte tu Nook de B&N en un panel de TRMNL. La guía explica cómo desbloquearlo con ADB (Android Debug Bridge) y F-Droid, una tienda de apps de código abierto.
             features:
-            - Runs on Nook Glowlight 4 (others TBD)
-            - Detailed jailbreak & install walkthrough
-            - 'Reduce e-waste: repurpose old Nook hardware'
-            - Open source, community-improvable guide
-            tag: Jailbreak & Dashboard Guide
+            - Funciona en Nook Glowlight 4 (otros modelos por confirmar)
+            - Pasos detallados de desbloqueo e instalación
+            - "Reduce los residuos electrónicos: reutiliza un Nook antiguo"
+            - Guía abierta a aportaciones de la comunidad
+            tag: Guía de desbloqueo y configuración
           printed_accessories:
-            button: Browse Designs
-            description: Find community-created and official designs for enclosures and accessories to complete your DIY TRMNL device with a professional finish.
+            button: Ver diseños
+            description: Encuentra diseños oficiales y de la comunidad para carcasas y accesorios. Dale un acabado profesional a tu TRMNL casero.
             features:
-            - Printable case designs
-            - Wall mounting options
-            - Custom stands and holders
-            - Component organization designs
-            tag: Free DIY Designs
-            title: 3D Printed Accessories
+            - Diseños de carcasas para imprimir
+            - Opciones de montaje en pared
+            - Soportes y bases a medida
+            - Diseños para organizar los componentes
+            tag: Diseños DIY gratis
+            title: Accesorios impresos en 3D
           rpi:
-            button: Learn More
-            description: Turn any Raspberry Pi into a TRMNL with our simple utility. Just run our installer script to get up and running quickly.
+            button: Más información
+            description: Convierte cualquier Raspberry Pi en un TRMNL con nuestra herramienta. Ejecuta el script de instalación y tendrás todo listo en poco tiempo.
             features:
-            - Auto-detects RPi architecture
-            - Simple installation process
-            - Dark mode support
-            - Works with various HDMI displays
-            tag: Ready-Made Solution
+            - Detecta la arquitectura de la Raspberry Pi
+            - Instalación sencilla
+            - Modo oscuro
+            - Compatible con varias pantallas HDMI
+            tag: Listo para usar
           x4:
-            button: X4 Guide
-            description: Turn your X4 mini e-reader into a TRMNL dashboard. Leverages our native firmware and can be flashed to your device in seconds.
+            button: Guía para X4
+            description: Convierte tu minilector X4 en un panel de TRMNL. Usa nuestro firmware nativo y se instala en el dispositivo en segundos.
             features:
-            - Runs the same firmware as 30,000 native devices
-            - Identical resolution and pixel ratio as OG model
-            - Reversible back to e-reader software
-            - Up to 4 grayscale support
-            tag: Jailbreak & Dashboard Guide
-        cta_button: GitHub Repo
-        cta_description: Our GitHub repositories contain schematics, firmware, and step-by-step guides for DIY builds.
-        cta_title: Ready to build your own?
-        description: If you'd rather roll your own ePaper hardware, BYOD is for you. Combine our open-source firmware with your custom PCB or off-the-shelf microcontroller to create a TRMNL-like experience. It's not the most cost-effective route, but it's the ultimate way to scratch that DIY itch and learn the inner workings of ePaper dashboards.
-        eyebrow: DIY Hardware
-        title: Build Your Own Hardware
+            - Usa el mismo firmware que 30.000 dispositivos oficiales
+            - La misma resolución y relación de aspecto de píxel que el OG
+            - Puedes volver al software original del lector
+            - Hasta 4 tonos de gris
+            tag: Guía de desbloqueo y configuración
+        cta_button: Repositorio en GitHub
+        cta_description: En nuestros repositorios de GitHub tienes esquemas, firmware y guías paso a paso para tus propios montajes.
+        cta_title: ¿Listo para montar el tuyo?
+        description: Si prefieres montar tu propio hardware ePaper, BYOD es para ti. Combina nuestro firmware de código abierto con una placa a medida o un microcontrolador comercial y monta algo parecido a un TRMNL. No es lo más barato, pero es la mejor manera de trastear y aprender cómo funcionan los paneles ePaper por dentro.
+        eyebrow: Hardware DIY
+        title: Monta tu propio dispositivo
       byos:
         active: Activo
         community: Comunidad
@@ -6021,56 +6021,56 @@ es-ES:
         simple_api_description: Integra tus herramientas con TRMNL a través de nuestra API REST
         title: Ve un paso más allá
       partners:
-        apply_now: Apply Now
+        apply_now: Solicitar colaboración
         cards:
           customer_gifts:
-            description: Give your best customers a TRMNL that shows your platform the moment they claim it.
-            discount: Bulk orders or promo codes
+            description: Regala a tus mejores clientes un TRMNL que muestre tu plataforma en cuanto vinculen el dispositivo.
+            discount: Pedidos por volumen o códigos promocionales
             features:
-            - Paid up front
-            - Your plugin preloaded on first claim
-            - Your logo on the boot screen
-            title: Customer Gifts
+            - Pago por adelantado
+            - Tu plugin precargado desde la primera vinculación
+            - Tu logotipo en la pantalla de arranque
+            title: Regalos para clientes
           developer_toolkit:
-            description: Build plugins for the TRMNL marketplace and earn from the ones people use most.
-            discount: Creator Fund
+            description: Crea plugins para el catálogo de TRMNL y gana dinero con los que más se usan.
+            discount: Fondo para creadores
             features:
-            - 80% of TRMNL+ revenue to creators
-            - Recipe marketplace listing
-            - Paid GitHub bounties
-            title: Developer Toolkit
+            - El 80 % de los ingresos de TRMNL+ va a los creadores
+            - Presencia en el catálogo de recetas
+            - Recompensas por tareas en GitHub
+            title: Herramientas para desarrolladores
           iot_companion:
-            description: Connect your IoT ecosystem to TRMNL for real-world visual status and data visualization.
-            discount: Open source firmware
+            description: Conecta tu ecosistema IoT a TRMNL para ver el estado y los datos en una pantalla física.
+            discount: Firmware de código abierto
             features:
-            - Webhook data syncing
-            - Low-power status display
-            - Custom firmware options
-            title: IoT Companion
+            - Sincronización de datos por webhook
+            - Pantalla de estado de bajo consumo
+            - Opciones de firmware personalizado
+            title: Pantalla para IoT
           resellers:
-            description: Resell TRMNL, or set up devices for your clients with their plugins and logo.
-            discount: From %{price}/unit wholesale
+            description: Revende TRMNL o configura dispositivos con los plugins y el logotipo de tus clientes.
+            discount: Desde %{price} / unidad al por mayor
             features:
-            - MAP pricing
-            - Free pallet shipping
-            - Preload app for client plugins
-            title: Resellers & Agencies
+            - Precio mínimo anunciado (MAP)
+            - Envío de palés gratis
+            - App Preload para los plugins de tus clientes
+            title: Distribuidores y agencias
           saas_dashboard:
-            description: Bundle TRMNL devices with your SaaS platform to provide a physical monitoring display for your customers.
+            description: Incluye dispositivos TRMNL con tu plataforma SaaS. Tus clientes podrán ver las métricas en una pantalla física.
             discount:
-              one: Volume pricing from %{count} unit
-              other: Volume pricing from %{count} units
+              one: Precio por volumen desde %{count} unidad
+              other: Precio por volumen desde %{count} unidades
             features:
-            - One-time purchase
-            - No monthly fees
-            - Preload app for your plugin
-            title: SaaS Dashboard Solution
-        cta_description: Join our growing network of partners who are bringing TRMNL's unique capabilities to their customers. We offer competitive discounts, marketing support, and technical resources to ensure your success.
-        cta_title: Become a Partner
-        description: Offer your customers a seamless out-of-the-box experience. Buy TRMNL in bulk or as promo codes, put your logo on the boot screen, and preload your plugin so each device shows your platform the moment it is claimed.
-        eyebrow: Partnership
-        partner_documentation: Partner Documentation
-        title: Ship TRMNL-Ready Solutions
+            - Pago único
+            - Sin cuotas mensuales
+            - App Preload para tu plugin
+            title: Panel para plataformas SaaS
+        cta_description: Únete a la red de socios que llevan TRMNL a sus clientes. Ofrecemos descuentos competitivos, apoyo de marketing y recursos técnicos para que todo salga bien.
+        cta_title: Hazte socio
+        description: Dales a tus clientes algo que funcione nada más sacarlo de la caja. Compra TRMNL en volumen o mediante códigos promocionales, pon tu logotipo en la pantalla de arranque y precarga tu plugin para que cada dispositivo muestre tu plataforma en cuanto lo vinculen.
+        eyebrow: Colaboraciones
+        partner_documentation: Documentación para socios
+        title: Entrega tus soluciones con TRMNL listo para usar
       private_plugins:
         agent_skills: skills para agentes
         build_first_plugin: Crea tu primer plugin
