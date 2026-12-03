@@ -783,42 +783,42 @@ es-ES:
     keep_stamp: CONSERVAR
     skip_stamp: PASAR
     back_to_dashboard: Volver al panel de control
-    author_fallback: a community dev
+    author_fallback: alguien de la comunidad de desarrolladores
     rhythm_labels:
-      early_bird: Early bird
-      in_between: Steady
-      night_owl: Night owl
+      early_bird: Madrugo
+      in_between: Horario equilibrado
+      night_owl: Trasnocho
     badges:
       top_10: Top 10
       top_100: Top 100
-      top_in_category: "#1 in %{category}"
-      top_10_in_category: Top 10 in %{category}
-      trending: Trending
-      new: New
-      staff_pick: Staff Pick
-      wildcard: Wildcard
+      top_in_category: "N.º 1 en %{category}"
+      top_10_in_category: Top 10 en %{category}
+      trending: En tendencia
+      new: Nuevo
+      staff_pick: Selección del equipo
+      wildcard: Comodín
     schedule_suggester:
       time_buckets:
-        morning: Morning
-        midday: Midday
-        afternoon: Afternoon
-        evening: Evening
+        morning: Mañana
+        midday: Mediodía
+        afternoon: Tarde
+        evening: Noche
     apply_mode:
-      applied: Your recommendations were applied.
-      replaced: Your TRMNL '%{name}' has a new playlist.
-      added: Your picks were added to '%{name}'.
-      device_fallback: device
-      no_picks: Choose at least one pick before applying these recommendations.
+      applied: Se han aplicado tus recomendaciones.
+      replaced: Tu TRMNL «%{name}» tiene una lista de reproducción nueva.
+      added: Se han añadido tus recomendaciones seleccionadas a «%{name}».
+      device_fallback: dispositivo
+      no_picks: Conserva al menos una recomendación antes de aplicar la selección.
     flashes:
-      set_up_persona_first: Set up your persona first.
-      no_active_recommendations: No active recommendations.
-      already_applied: These recommendations are already in your playlist.
-      confirm_replacement: Confirm playlist replacement before applying these recommendations.
-      choose_device_to_apply: Choose a TRMNL before applying this setup.
-      choose_device: Choose a TRMNL first.
-      fresh_round: Starting a fresh round of recommendations.
-      persona_reset: Persona reset. You can set up a new persona anytime.
-      mirror_not_supported: Discover is not available for mirrored TRMNLs. Set it up on the master device instead.
+      set_up_persona_first: Configura primero tu perfil de uso.
+      no_active_recommendations: No hay recomendaciones activas.
+      already_applied: Estas recomendaciones ya están en tu lista de reproducción.
+      confirm_replacement: Confirma que quieres sustituir la lista de reproducción antes de aplicar estas recomendaciones.
+      choose_device_to_apply: Elige un TRMNL antes de aplicar esta configuración.
+      choose_device: Elige primero un TRMNL.
+      fresh_round: Estamos preparando otra ronda de recomendaciones.
+      persona_reset: Se ha restablecido el perfil de uso. Puedes configurar uno nuevo cuando quieras.
+      mirror_not_supported: Descubrir no está disponible en los TRMNL en modo espejo. Configúralo en el dispositivo principal.
     profile_questions:
       placement:
         eyebrow: Ubicación
@@ -948,7 +948,7 @@ es-ES:
       apply_description: Te proponemos un horario y unos ajustes para el dispositivo. Puedes cambiarlos cuando quieras.
     question:
       select_all: Marca todas las opciones que correspondan
-      pick_at_least_one: Pick at least one to continue.
+      pick_at_least_one: Elige al menos una opción para continuar.
     shell_header:
       close: Cerrar Descubrir
     show:
@@ -979,21 +979,21 @@ es-ES:
       save_error_message: Tus elecciones siguen pendientes de guardar. Vuelve a intentarlo para terminar la configuración.
       try_again: Volver a intentarlo
     queue:
-      title: Your Discover Queue
+      title: Lista de recomendaciones de Descubrir
     queue_empty:
-      title: Your Recommendations
-      eyebrow: Recommendations
-      heading: No recommendations left right now.
-      description: You've reviewed the matching recommendations we could find right now. Update this TRMNL's persona if its role has changed, or check back after new plugins and recipes are added.
+      title: Tus recomendaciones
+      eyebrow: Recomendaciones
+      heading: No quedan más recomendaciones por ahora.
+      description: Ya has revisado todas las recomendaciones que encajan con tu perfil. Si ha cambiado el uso de este TRMNL, actualiza el perfil de uso o vuelve cuando haya nuevos plugins y recetas.
     save_persona:
-      saved: Saved. We'll have your recommendations ready when you sign up.
+      saved: Perfil guardado. Tendrás tus recomendaciones listas cuando te registres.
     results:
-      title: Your TRMNL Recommendations
-      audience: Audience
-      start_new_persona: Start a new persona
-      description: These picks are shaped by your persona. You can manage the persona from the dashboard.
-      buy_trmnl: Buy TRMNL
-      device: Device
+      title: Recomendaciones para tu TRMNL
+      audience: Para quién
+      start_new_persona: Configurar un perfil nuevo
+      description: Estas recomendaciones se basan en tu perfil de uso. Puedes cambiarlo desde el panel de control.
+      buy_trmnl: Comprar un TRMNL
+      device: Dispositivo
       device_fallback_name: 'TRMNL #%{id}'
       configuration_progress: "Configuración: %{configured} de %{total} recomendaciones configuradas."
       replace_warning: Este cambio sustituye %{playlist_items} por %{accepted_picks}.
@@ -1007,34 +1007,34 @@ es-ES:
       replace_confirmation: Entiendo que esto sustituirá mi lista de reproducción actual.
       replace_empty_hint: Crea una lista para este TRMNL y aplica el horario de reposo sugerido.
       add_hint: No se añadirá nada hasta que confirmes. Las recomendaciones se añadirán a tu lista actual sin quitar nada ni cambiar los ajustes del dispositivo.
-      replace_playlist: Replace playlist
-      discard_picks: Discard picks and start fresh
-      discard_picks_confirm: Discard these recommendations and start a fresh Discover round?
-      save_for_later: Save for later
-      save_recommendations: Save recommendations
-      newsletter_opt_in: Keep me in the loop
-      newsletter_hint: Around 1 email a month. TRMNL stuff, never spam.
-      developer_note_html: You marked yourself as a developer. Build your own plugins for your TRMNL, publish them as %{recipes_link} so the community can use them, and earn from our %{creator_fund_link} when they do. For custom plugins on your own TRMNL, see the %{developer_license_link}.
-      recipes: Recipes
-      creator_fund: Creator Fund
-      developer_license: Developer License
-      day_on_your_trmnl: A day on your TRMNL
-      sleep: Sleep
-      refresh: Refresh
-      refresh_every: every %{minutes} min
-      sleep_off: 'Off'
-      pick_status: Pick status
-      checkmark_configured: Checkmark = configured
-      dot_needs_configuration: yellow dot = needs configuration
-      configured: configured
-      needs_configuration: needs configuration
-      your_rotation: Your rotation
-      pick_status_legend: Pick status legend
-      configured_on_this_trmnl: Configured on this TRMNL
-      added_needs_configuration: Added to playlist, needs configuration
-      configured_badge: Configured
-      needs_configuration_badge: Needs configuration
-      based_on_your_answers: Based on your answers
+      replace_playlist: Sustituir lista de reproducción
+      discard_picks: Descartar la selección y empezar de nuevo
+      discard_picks_confirm: ¿Descartar estas recomendaciones y volver a empezar en Descubrir?
+      save_for_later: Guardar para más adelante
+      save_recommendations: Guardar recomendaciones
+      newsletter_opt_in: Quiero recibir novedades
+      newsletter_hint: Alrededor de 1 correo al mes con novedades de TRMNL. Nada de spam.
+      developer_note_html: Has indicado que te interesa la programación. Crea tus propios plugins para TRMNL y publícalos como %{recipes_link} para que la comunidad pueda usarlos. Si los usa, puedes ganar dinero a través del %{creator_fund_link}. Si quieres usar plugins personalizados en tu propio TRMNL, consulta la %{developer_license_link}.
+      recipes: recetas
+      creator_fund: Fondo para Creadores
+      developer_license: licencia para desarrolladores
+      day_on_your_trmnl: Un día con tu TRMNL
+      sleep: Reposo
+      refresh: Actualización
+      refresh_every: cada %{minutes} min
+      sleep_off: "Desactivado"
+      pick_status: Estado de las recomendaciones
+      checkmark_configured: Marca de verificación = configurado
+      dot_needs_configuration: Punto amarillo = por configurar
+      configured: configurado
+      needs_configuration: por configurar
+      your_rotation: Tu lista de reproducción
+      pick_status_legend: Leyenda del estado de las recomendaciones
+      configured_on_this_trmnl: Configurado en este TRMNL
+      added_needs_configuration: En la lista de reproducción, por configurar
+      configured_badge: Configurado
+      needs_configuration_badge: Por configurar
+      based_on_your_answers: Según tus respuestas
   logs:
     index:
       title: Registros
@@ -1900,8 +1900,8 @@ es-ES:
       discover: Descubrir
       you_may_also_like: También te puede gustar
       browse_all_recipes: Explorar todas las recetas
-      build_for_other_users: Build for other users
-      discover_picks: Not sure what to add? Get picks for %{device}
+      build_for_other_users: Crea plugins para otros usuarios
+      discover_picks: ¿No sabes qué añadir? Descubre recomendaciones para %{device}
     search:
       placeholder: Buscar plugins
     my:
@@ -1912,11 +1912,11 @@ es-ES:
         install: Instalar
         review_are_you_sure: "¿Seguro? El equipo de TRMNL lo probará y te escribirá por correo si tiene alguna pregunta."
         submit_for_review: Enviar a revisión
-        client_secret: Client Secret
+        client_secret: Secreto de cliente
       form:
-        featured_image: Featured Image
-        featured_image_hint: Install this plugin, then set your current screen as the featured image from the plugin settings page.
-        name_placeholder: Metro Schedule
+        featured_image: Imagen destacada
+        featured_image_hint: Instala este plugin y, desde sus ajustes, elige la pantalla actual como imagen destacada.
+        name_placeholder: Horarios del metro
     new:
       title: Crear plugin
       tagline: Otros usuarios podrán instalar tu plugin.
@@ -8295,50 +8295,50 @@ es-ES:
       no_device: Los mensajes gratuitos de trmy están incluidos si tienes un dispositivo TRMNL en tu cuenta. Para usar trmy ahora, añade créditos de IA.
       add_credit: Añadir créditos de IA
       full: Este chat ya es muy largo. Abre otro para que las respuestas sigan siendo rápidas y cuesten menos.
-      privacy: trmy runs through OpenRouter, routed only to providers that keep no data and never train on it.
+      privacy: trmy usa OpenRouter para conectarse solo a proveedores que no guardan tus datos ni los usan para entrenar sus modelos.
       hint: Pulsa Intro para enviar. Mayús + Intro añade una línea.
     device_card:
       seen: Última conexión hace %{time}
       never_seen: Todavía no se ha conectado
     errors:
-      failed: Something went wrong. Please try again.
-      secret: This looks like %{kind}. Never paste secrets here; when trmy needs one, it asks with a private form the AI cannot read.
-      busy: Please wait for the current reply to finish.
-      too_many_steps: trmy stopped this reply after too many steps. Ask again with a smaller request.
+      failed: Ha habido un problema. Vuelve a intentarlo.
+      secret: Esto parece %{kind}. No pegues datos confidenciales aquí. Si trmy los necesita, te pedirá que los introduzcas en un formulario privado que la IA no puede leer.
+      busy: Espera a que termine la respuesta actual.
+      too_many_steps: trmy ha detenido la respuesta porque la solicitud requería demasiados pasos. Prueba a pedirle algo más concreto.
       allowance_used: trmy ha interrumpido la respuesta porque se te han agotado los mensajes gratuitos de hoy y los créditos de IA.
-      stopped: trmy stopped before it answered. Please try again.
+      stopped: trmy se ha detenido antes de responder. Vuelve a intentarlo.
     event:
-      run_action_html: "<strong>%{action}</strong>?"
-      confirm: Confirm
-      connect: Connect %{plugin}
-      plugin_agent_intro: "%{name} is ready. Its own agent builds the screens in the editor, with the framework and the plugin's data at hand."
-      plugin_agent_open: Build it with the plugin agent
-      cancel: Cancel
+      run_action_html: "¿<strong>%{action}</strong>?"
+      confirm: Confirmar
+      connect: Conectar %{plugin}
+      plugin_agent_intro: "%{name} está listo. Su propio agente crea las pantallas en el editor, donde tiene acceso al framework y a los datos del plugin."
+      plugin_agent_open: Crear con el agente del plugin
+      cancel: Cancelar
       answers:
-        answered: Answered.
-        confirmed: Confirmed.
-        cancelled: Cancelled.
-        sent: Sent.
-        connected: Connected.
-        not_connected: Not connected.
-      send_privately: Send privately
-      private_target_html: The server runs <strong>%{action}</strong> with these values and your secret.
-      playlist_item_on_device: "%{item} on %{device}"
-      confirm_all: Confirm all %{count}
-      sent: Sent. Waiting for trmy…
+        answered: Respondido.
+        confirmed: Confirmado.
+        cancelled: Cancelado.
+        sent: Enviado.
+        connected: Conectado.
+        not_connected: Sin conectar.
+      send_privately: Enviar de forma privada
+      private_target_html: El servidor ejecutará la acción «<strong>%{action}</strong>» con los valores indicados y la información confidencial que facilites.
+      playlist_item_on_device: "%{item} en %{device}"
+      confirm_all: Confirmar todo (%{count})
+      sent: Enviado. Esperando a trmy…
       clear_playlist_warning:
-        one: Removes the only item from %{device}'s playlist.
-        other: Removes all %{count} items from %{device}'s playlist.
+        one: Se eliminará el único elemento de la lista de reproducción de «%{device}».
+        other: Se eliminarán los %{count} elementos de la lista de reproducción de «%{device}».
     field_list:
-      'yes': 'Yes'
+      'yes': "Sí"
       'no': 'No'
     secret_kinds:
-      private_key: a private key
-      api_key: an API key
-      access_token: an access token
-      bearer_token: a bearer token
-      password: a password
-      card_number: a card number
+      private_key: una clave privada
+      api_key: una clave de API
+      access_token: un token de acceso
+      bearer_token: un token Bearer
+      password: una contraseña
+      card_number: un número de tarjeta
     screen_caption: "%{device}: %{screen}, shown %{time} ago"
     show:
       archive: Archive
