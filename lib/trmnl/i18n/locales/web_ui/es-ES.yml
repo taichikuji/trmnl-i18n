@@ -4955,60 +4955,60 @@ es-ES:
     room_tour:
       steps:
         intro:
-          room: The whole place
-          title: A TRMNL in every room
-          body: This little apartment runs five TRMNLs — one per room, each configured for what happens there. Scroll to visit each one.
+          room: Todo el piso
+          title: Un TRMNL en cada habitación
+          body: En este piso hay cinco TRMNL, uno por estancia, con lo que necesitas en cada una. Desplázate para verlos.
         living:
-          room: Living Room
-          title: Ambient info, zero doomscroll
-          body: 'On the coffee table: tonight''s headlines, what''s playing, and tomorrow''s weather — glanceable context that never pulls you into a feed.'
+          room: Salón
+          title: Todo a la vista. Sin scroll infinito.
+          body: "En la mesa de centro: los titulares de la noche, lo que está sonando y el tiempo de mañana. Te enteras de un vistazo, sin quedarte enganchado al feed."
         kitchen:
-          room: Kitchen
-          title: The command center for mornings
-          body: 'Above the counter, where you stand with your coffee: today''s agenda, the shopping list everyone keeps adding to, and what''s for dinner.'
+          room: Cocina
+          title: Todo listo para la mañana
+          body: "Sobre la encimera, donde te tomas el café: la agenda de hoy, la lista de la compra a la que todo el mundo añade cosas y qué hay para cenar."
         office:
-          room: Home Office
-          title: Stay on top of work, glanceably
-          body: 'Just off to the side of the monitor: your next meeting, today''s to-dos, the deploy pipeline, and a watchlist — context without another browser tab.'
+          room: Despacho
+          title: El trabajo, de un vistazo
+          body: "Al lado del monitor: tu próxima reunión, las tareas de hoy, el estado del despliegue y tu lista de seguimiento. Todo a la vista, sin otra pestaña."
         bedroom:
-          room: Bedroom
-          title: Wake up to the day, not your phone
-          body: 'On the dresser across from the bed: tomorrow''s first event, the morning forecast, and a quiet word for the day — so the first thing you reach for isn''t a screen.'
+          room: Dormitorio
+          title: Empieza el día sin coger el móvil
+          body: "En la cómoda, frente a la cama: lo primero de la agenda de mañana, el tiempo de la mañana y una frase para empezar el día. Así no vas directo a por el móvil."
         entryway:
-          room: Entryway
-          title: One last glance on your way out
-          body: 'By the door, next to the keys: the next departure, your commute time, and whether you''ll want a jacket — the three checks you make before you leave.'
+          room: Entrada
+          title: Un último vistazo antes de salir
+          body: "Junto a la puerta, al lado de las llaves: la próxima salida, cuánto tardarás en llegar y si te hará falta una chaqueta. Las tres cosas que miras antes de salir."
       plugins:
-        rss_news: RSS / News
-        now_playing: Now Playing
-        weather: Weather
-        calendar: Calendar
-        sports_scores: Sports Scores
-        calendar_today: Calendar — Today
-        shopping_list: Shopping List
-        meal_plan: Meal Plan
+        rss_news: RSS / Noticias
+        now_playing: Sonando ahora
+        weather: Tiempo
+        calendar: Calendario
+        sports_scores: Resultados deportivos
+        calendar_today: Calendario · Hoy
+        shopping_list: Lista de la compra
+        meal_plan: Plan de comidas
         google_calendar: Google Calendar
-        stocks: Stocks
-        calendar_tomorrow: Calendar — Tomorrow
-        daily_quote: Daily Quote
-        countdown: Countdown
-        transit_departures: Transit / Departures
-        commute: Commute
-        calendar_next: Calendar — Next
-      eyebrow: The walkthrough
-      intro_title: Step inside. We'll take you room by room.
-      intro_body: Keep scrolling — the camera moves through the apartment one room at a time, and each TRMNL tells you what it's quietly keeping an eye on.
-      tour_label: Apartment tour
-      tour_role: scrollable tour
-      apartment_alt: Isometric cutaway of an apartment with a TRMNL ePaper display placed in each room
-      tour_steps: Tour steps
-      preparing: Preparing the tour
-      theme_preference: Tour theme preference
+        stocks: Bolsa
+        calendar_tomorrow: Calendario · Mañana
+        daily_quote: Frase del día
+        countdown: Cuenta atrás
+        transit_departures: Transporte / Salidas
+        commute: Trayecto al trabajo
+        calendar_next: Calendario · Próximo evento
+      eyebrow: La visita
+      intro_title: Entra. Te enseñamos cada habitación.
+      intro_body: Sigue bajando. La cámara recorre el piso habitación por habitación y cada TRMNL te enseña la información que tienes a mano allí.
+      tour_label: Visita al piso
+      tour_role: visita que avanza al desplazarte
+      apartment_alt: Vista isométrica del interior de un piso, con una pantalla ePaper TRMNL en cada habitación
+      tour_steps: Paradas de la visita
+      preparing: Preparando la visita
+      theme_preference: Tema de la visita
       labels:
-        eyebrow: The tour
-        go_to: Go to %{room}
-        running_here: Running here
-        scroll_hint: "%{down} scroll, or use %{left} %{right}"
+        eyebrow: La visita
+        go_to: Ir a %{room}
+        running_here: En esta pantalla
+        scroll_hint: "%{down} Desplázate o usa %{left} %{right}"
     stay_focused:
       title: Stay focused
       subtitle: Meet the world's first dedicated screen for things that matter.
