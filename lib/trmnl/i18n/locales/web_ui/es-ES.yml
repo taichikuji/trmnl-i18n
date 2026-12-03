@@ -4824,57 +4824,57 @@ es-ES:
         guide_link: Ver la guía del modo de flasheo
         port_unavailable: No se ha podido abrir el puerto serie. Puede que tu cable USB-C solo sirva para cargar o que el dispositivo no esté en modo de flasheo.
         reset_refused: Tu dispositivo no ha entrado en modo de flasheo, así que el restablecimiento ha fallado. Repite el paso 3 e inténtalo de nuevo.
-      meta_title_custom: Flash Custom Firmware
-      meta_title: Flash Firmware
-      title: Flash Assistant
-      subtitle: Update your device firmware in 1 click, no coding required.
-      powered_by_html: Powered by %{link}.
-      step_1: Step 1 - Select your device
-      loading: Loading, please wait...
-      select_file_html: Select the firmware <code>.bin</code> file to flash.
-      version_prompt_html: And the %{link} you want to install
-      firmware_version: firmware version
-      please_select: Please select...
-      step_2: Step 2 - Plug in your device
-      plug_in: Use a USB-C cable to plug your device into your computer. The TRMNL branded cable works great if you have one.
-      step_3: Step 3 - Enter 'Flashing mode'
-      select_model_first: Select a device model above for instructions.
-      og_flash_off: Turn off the device by flipping the power switch to 'OFF'
-      og_flash_hold: While pressing down on the circular button, flip the power switch to 'ON'
-      og_flash_release: Let go of the circular button
-      here: here
-      x_flash_html: See the Model X > "Flashing / Boot Mode" instructions %{link}.
-      diy_kit_flash: Press and hold Key 3 for about 5 seconds.
-      xiao_flash: Press the Reset button, release it, then press and hold the Boot button for 5 seconds.
-      e100x_flash: Press and hold both navigation buttons (left and right) simultaneously for 2 seconds.
-      e1003_flash_html: See instructions in the Seeed Studio help center %{link}.
-      x4_wake: If you're running X4 default firmware or Crosspoint, wake up the device.
-      x4_reset: If you're already running TRMNL firmware, hold the X4 reset button for 3 seconds.
-      x4_note_html: '<strong>Note</strong>: The X4 only remains in a "flashing mode" state for a couple seconds. Follow the prompts in Step 4 immediately after holding the reset button or you''ll need to retry.'
-      step_4: Step 4 - Flash firmware
-      click_connect: Click the 'Connect' button below
-      select_serial: Select 'USB JTAG/serial...' from the list
-      select_install: Select 'Install' from the popup menu
-      wait_install: Wait for the device to install the firmware (this may take a minute or two)
-      confirmation: You should see a confirmation message within the popup menu
-      step_5: Step 5 - Restart your device
-      og_restart_off: Turn the device off by flipping the power switch to 'OFF'
-      og_restart_wait: Wait approximately 15 seconds
-      og_restart_on: Flip the power switch to 'ON'
-      x_restart_html: Your X may begin working without any interaction. If it doesn't, see the Model X > "Soft Reset" instructions %{link}.
-      troubleshooting: Troubleshooting
-      open_error: 'If you get an error "Failed to execute ''open'' on ''SerialPort'' during Step 4:'
-      charge_only_cable: your USB-C cable might only be capable of charging (not data transfer)
-      not_flashing_mode: your device may not yet be in "flashing mode."
-      repeat_step_html: Repeat Step 3 or see %{link} for additional options.
-      this_guide: this guide
-      init_failure_html: If you get the message "Failed to initialize. Try resetting your device or holding the BOOT button while clicking INSTALL", your device is not in flashing mode. Repeat Step 3 or see %{link} for additional options.
-      og_description: Update your device firmware in 1 click.
-      x_first_start: Leave the USB-C cable in. On its first start the X can spend about 75 seconds on "Flashing modem firmware...". When the screen shows "Device is ready to ship!", unplug the cable, then plug it in again to set up Wi-Fi.
-      x_still_in_flashing_mode: If the screen does not change within 2 minutes, the X is still in flashing mode. Keep the cable in and click the button below.
-      x_restart_button: Restart my X
-      x_restart_sent: Restart sent. The screen changes within a few seconds.
-      x_screen_frozen: If the screen does not change within 2 minutes, or it was frozen before you flashed, the X may still be in flashing mode. Keep the cable in, wait 2 minutes, then click the button below.
+      meta_title_custom: Instalar firmware personalizado
+      meta_title: Instalar firmware
+      title: Asistente de firmware
+      subtitle: Actualiza el firmware de tu dispositivo en 1 clic, sin programar.
+      powered_by_html: Funciona con %{link}.
+      step_1: Paso 1 - Selecciona tu dispositivo
+      loading: Cargando, espera un momento…
+      select_file_html: Selecciona el archivo <code>.bin</code> del firmware que quieras instalar.
+      version_prompt_html: Y la %{link} que quieras instalar
+      firmware_version: versión del firmware
+      please_select: Selecciona una opción…
+      step_2: Paso 2 - Conecta tu dispositivo
+      plug_in: Conecta el dispositivo al ordenador con un cable USB-C. Si tienes el cable de TRMNL, puedes usarlo.
+      step_3: Paso 3 - Activa el modo de instalación
+      select_model_first: Selecciona un modelo arriba para ver las instrucciones.
+      og_flash_off: Pon el interruptor en «OFF» para apagar el dispositivo.
+      og_flash_hold: Mantén pulsado el botón redondo y pon el interruptor en «ON».
+      og_flash_release: Suelta el botón redondo.
+      here: aquí
+      x_flash_html: Consulta %{link} las instrucciones de «Model X > Flashing / Boot Mode».
+      diy_kit_flash: Mantén pulsado el botón Key 3 durante unos 5 segundos.
+      xiao_flash: Pulsa y suelta el botón Reset. Después, mantén pulsado Boot durante 5 segundos.
+      e100x_flash: Mantén pulsados a la vez los dos botones de navegación (izquierdo y derecho) durante 2 segundos.
+      e1003_flash_html: Consulta %{link} las instrucciones del centro de ayuda de Seeed Studio.
+      x4_wake: Si usas el firmware de fábrica del X4 o Crosspoint, saca el dispositivo del modo de reposo.
+      x4_reset: Si ya usas el firmware de TRMNL, mantén pulsado el botón de reinicio del X4 durante 3 segundos.
+      x4_note_html: "<strong>Nota</strong>: el X4 solo se queda en modo de instalación un par de segundos. Sigue las instrucciones del paso 4 en cuanto sueltes el botón de reinicio o tendrás que volver a intentarlo."
+      step_4: Paso 4 - Instala el firmware
+      click_connect: Pulsa el botón «Connect» de abajo.
+      select_serial: Selecciona «USB JTAG/serial...» en la lista.
+      select_install: Selecciona «Install» en la ventana emergente.
+      wait_install: Espera a que se instale el firmware. Puede tardar uno o dos minutos.
+      confirmation: Debería aparecer un mensaje de confirmación en la ventana emergente.
+      step_5: Paso 5 - Reinicia tu dispositivo
+      og_restart_off: Pon el interruptor en «OFF» para apagar el dispositivo.
+      og_restart_wait: Espera unos 15 segundos.
+      og_restart_on: Pon el interruptor en «ON».
+      x_restart_html: Puede que tu X arranque sin que tengas que hacer nada. Si no arranca, consulta %{link} las instrucciones de «Model X > Soft Reset».
+      troubleshooting: Solución de problemas
+      open_error: "Si te aparece el error «Failed to execute 'open' on 'SerialPort'» en el paso 4:"
+      charge_only_cable: Puede que tu cable USB-C sea solo de carga y no transfiera datos.
+      not_flashing_mode: Puede que el dispositivo aún no esté en modo de instalación.
+      repeat_step_html: Repite el paso 3 o consulta %{link} para ver otras opciones.
+      this_guide: esta guía
+      init_failure_html: Si ves el mensaje «Failed to initialize. Try resetting your device or holding the BOOT button while clicking INSTALL», el dispositivo no está en modo de instalación. Repite el paso 3 o consulta %{link} para ver otras opciones.
+      og_description: Actualiza el firmware de tu dispositivo en 1 clic.
+      x_first_start: Deja conectado el cable USB-C. En el primer arranque, el X puede mostrar «Flashing modem firmware...» durante unos 75 segundos. Cuando aparezca «Device is ready to ship!», desconecta el cable y vuelve a conectarlo para configurar el Wi-Fi.
+      x_still_in_flashing_mode: Si la pantalla no cambia en 2 minutos, el X sigue en modo de instalación. Deja conectado el cable y pulsa el botón de abajo.
+      x_restart_button: Reiniciar mi X
+      x_restart_sent: Se ha enviado la orden de reinicio. La pantalla cambiará en unos segundos.
+      x_screen_frozen: Si la pantalla no cambia en 2 minutos o ya estaba bloqueada antes de instalar el firmware, puede que el X siga en modo de instalación. Deja conectado el cable, espera 2 minutos y pulsa el botón de abajo.
     home:
       hero:
         title: Checking one thing on your phone never costs just one thing
@@ -6378,7 +6378,7 @@ es-ES:
       for_business: For Business
       open_menu: Open menu
     flash_firmware_custom:
-      og_description: Flash custom firmware to a TRMNL device with the guided firmware tool.
+      og_description: Instala firmware personalizado en un dispositivo TRMNL con el asistente de instalación.
     m2:
       og_description: A new way to Mashup. Coming soon.
     pdfs:
