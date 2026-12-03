@@ -3432,16 +3432,12 @@ es-ES:
         bundle_label: "Incluye:"
         who_does_what_label: "Quién hace qué:"
         more_for: "Más información: %{name} →"
-        deal_eyebrow: Deal registration
-        deal_title: You bring the deal, we split the pot.
-        deal_description: Register the deals you brought in directly with us. If the customer came on board, our rev-share agreement holds.
-        register_deal: Register a Deal
-        deal_subject: Booking deal registration
-        deal_opening: |-
-          Hi TRMNL, I'd like to register a Booking deal.
-
-          Customer:
-          Number of rooms:
+        deal_eyebrow: Registro de oportunidades
+        deal_title: Tú traes al cliente. Repartimos ingresos.
+        deal_description: Registra con nosotros las oportunidades que traigas. Si el cliente contrata Booking, se aplica nuestro acuerdo de reparto de ingresos.
+        register_deal: Registrar oportunidad
+        deal_subject: Registro de una oportunidad de Booking
+        deal_opening: "Hola, TRMNL:\n\nMe gustaría registrar una oportunidad de Booking.\n\nCliente:\nNúmero de salas:"
         product_eyebrow: Product & integration
         product_title: Simple on the wall. Designed to fit business IT.
         product_description: One display per room, no hub, and the customer's IT team keeps control of calendar and network access.
