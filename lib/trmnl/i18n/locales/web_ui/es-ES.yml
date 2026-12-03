@@ -5938,88 +5938,88 @@ es-ES:
         eyebrow: DIY Hardware
         title: Build Your Own Hardware
       byos:
-        active: Active
-        community: Community
-        description_byos: Prefer to run your own infrastructure? BYOS (Bring Your Own Server) lets you point any TRMNL device to your self-hosted server. Our open-source firmware and reference implementations make it simple to spin up your own environment.
-        description_ownership: Enjoy total ownership of your data and custom features—no monthly fees, no dependencies.
-        eyebrow: Self-Hosting
-        features: Features
-        inactive: Inactive
-        language: Language
-        license: License
-        maintenance: Maintenance
-        official: Official
-        title: Full Control, Zero Lock-In
-        view_guides: View self-hosting guides
-        view_on_github: View on GitHub
+        active: Activo
+        community: Comunidad
+        description_byos: ¿Prefieres usar tu propia infraestructura? Con BYOS (Bring Your Own Server) puedes conectar cualquier TRMNL a tu servidor. El firmware de código abierto y las implementaciones de referencia facilitan poner en marcha tu propio entorno.
+        description_ownership: Tú controlas tus datos y tus funciones personalizadas. Sin cuotas mensuales ni dependencias.
+        eyebrow: Alojamiento propio
+        features: Funciones
+        inactive: Inactivo
+        language: Lenguaje
+        license: Licencia
+        maintenance: Mantenimiento
+        official: Oficial
+        title: Control total. Sin ataduras.
+        view_guides: Ver guías de alojamiento propio
+        view_on_github: Ver en GitHub
       cta:
-        description: Dive into our Developer Docs for tutorials, sample code, and best practices. Then join our Discord community to connect with fellow builders and keep the innovation rolling. TRMNL is here to empower your ideas—let's shape the future of ePaper together.
-        developer_docs: Developer Docs
-        title: Ready to Start Building?
+        description: En la documentación para desarrolladores tienes tutoriales, ejemplos de código y buenas prácticas. Pásate por Discord para conocer a otros creadores, compartir ideas y seguir desarrollando el futuro de ePaper con TRMNL.
+        developer_docs: Documentación para desarrolladores
+        title: ¿Empezamos a crear?
       discord:
-        description_collaborate: Whether you're debugging code, brainstorming a new plugin, or showing off your latest project, you'll find a vibrant community eager to collaborate.
-        description_support: Get real-time support, share your creations, and discover what others are building. The TRMNL Discord server is packed with fellow developers, hobbyists, and product experts ready to help you tackle any challenge.
-        eyebrow: Community
-        join_discord: Join Discord
-        message_general: 'Message #general'
-        title: Join the Community
+        description_collaborate: Si estás depurando código, dándole vueltas a un plugin o enseñando tu último proyecto, encontrarás gente con ganas de colaborar.
+        description_support: Recibe ayuda en directo, comparte lo que haces y descubre los proyectos de otros. En el Discord de TRMNL hay desarrolladores, aficionados y gente que conoce el producto a fondo, dispuestos a echarte una mano.
+        eyebrow: Comunidad
+        join_discord: Únete a Discord
+        message_general: "Escribe en #general"
+        title: Únete a la comunidad
       framework:
         components:
           background:
-            description: Grayscale dithered patterns optimized for 1-bit rendering
-            title: Background
+            description: Patrones de grises tramados, optimizados para pantallas de 1 bit
+            title: Fondo
           chart:
-            description: Visualize data optimized for 1-bit rendering
-            title: Chart
+            description: Visualiza datos en gráficos optimizados para pantallas de 1 bit
+            title: Gráfico
           fit_value:
-            description: Automatically resize and fit values to available space
-            title: Fit Value
+            description: Ajusta automáticamente el tamaño de los valores al espacio disponible
+            title: Ajustar valor
           format_value:
-            description: Format numbers and values with consistent styling
-            title: Format Value
+            description: Da un formato uniforme a números y otros valores
+            title: Dar formato al valor
           image:
-            description: Optimize images using dithering techniques for 1-bit rendering
-            title: Image
+            description: Optimiza imágenes mediante tramado para pantallas de 1 bit
+            title: Imagen
           mashup:
-            description: Combine multiple components for rich composite interfaces
+            description: Combina varios componentes en una interfaz más completa
             title: Mashup
           more:
-            description: Explore our complete framework documentation for all components
-            title: And 15+ More
+            description: Consulta todos los componentes en la documentación del Framework
+            title: Y 15 más
           overflow:
-            description: Handle content overflow with no-scroll displays in mind
-            title: Overflow
-        cta_description: Our comprehensive documentation covers all design components and usage patterns.
-        cta_title: Ready to build?
-        description_components: Using built-in components for layouts, typography, tables, charts, and more, you can create powerful interfaces that work perfectly on TRMNL's ePaper display.
-        description_design: Design consistent, high-quality plugins without reinventing the wheel. Our ePaper optimized design system helps you focus on creating useful content while we handle the display constraints.
-        explore_all_components: Explore all components
-        explore_framework: Explore Framework
-        eyebrow: Design System
-        title: Design Framework
-        view_details: View details
+            description: Gestiona el contenido que no cabe en pantallas sin desplazamiento
+            title: Desbordamiento
+        cta_description: La documentación cubre todos los componentes de diseño y cómo usarlos.
+        cta_title: ¿Empezamos?
+        description_components: Con los componentes de diseño, tipografía, tablas, gráficos y más, puedes crear interfaces que encajan en las pantallas ePaper de TRMNL.
+        description_design: Diseña plugins coherentes y cuidados sin reinventar la rueda. Nuestro sistema de diseño se adapta a ePaper para que tú te centres en el contenido.
+        explore_all_components: Ver todos los componentes
+        explore_framework: Explorar el Framework
+        eyebrow: Sistema de diseño
+        title: Framework de diseño
+        view_details: Ver detalles
       hero:
-        description: TRMNL is an open platform. Whether you're a DIY tinkerer, seasoned engineer, or a company looking to simplify operations, ambient displays can help GTD.
-        developer_docs: Developer Docs
-        learn_more: Learn More
+        description: TRMNL es una plataforma abierta. Tanto si trasteas por tu cuenta como si llevas años en ingeniería o buscas simplificar el trabajo de tu empresa, las pantallas ambientales te ayudan a sacar el trabajo adelante.
+        developer_docs: "Docs para devs"
+        learn_more: Más información
         swap_words:
-          companies: Companies
-          developers: Developers
-          of: of
-          with: with
-        title: 'Developers: Build the Future of ePaper'
+          companies: Empresas
+          developers: "Devs"
+          of: de
+          with: con
+        title: "Devs: cread el futuro de ePaper"
       introduction:
-        description_tools: From private plugins for personal productivity to enterprise-scale provisioning, our developer tools, Discord community, and open architecture make it easy to bring ideas to life.
-        description_vision: TRMNL's vision is to make deep work ubiquitous. With over 50,000 devices deployed, we're opening doors to more use cases.
-        eyebrow: Vision
-        liquid_templates: Liquid Templates
-        liquid_templates_description: Design ePaper–friendly screens with our Liquid templating system
-        open_source: Open Source (GPL, MIT)
-        open_source_description: Our team maintains firmware and 6+ hacker-friendly server clients
-        see_ecosystem: See everything on one map
-        simple_api: Simple API
-        simple_api_description: Integrate with TRMNL using our intuitive REST API
-        title: Push Boundaries
+        description_tools: Desde plugins privados para organizarte hasta la configuración de dispositivos a escala de empresa, nuestras herramientas, la comunidad en Discord y la arquitectura abierta te ayudan a dar forma a tus ideas.
+        description_vision: Queremos que trabajar sin distracciones sea lo normal. Con más de 50.000 dispositivos instalados, TRMNL está abriendo la puerta a nuevos usos.
+        eyebrow: Visión
+        liquid_templates: Plantillas Liquid
+        liquid_templates_description: Diseña pantallas que encajen en ePaper con nuestro sistema de plantillas Liquid
+        open_source: Código abierto (GPL, MIT)
+        open_source_description: Nuestro equipo mantiene el firmware y 6 o más clientes de servidor, para que puedas trastear con ellos
+        see_ecosystem: Ver el mapa del ecosistema
+        simple_api: API sencilla
+        simple_api_description: Integra tus herramientas con TRMNL a través de nuestra API REST
+        title: Ve un paso más allá
       partners:
         apply_now: Apply Now
         cards:
@@ -6072,36 +6072,36 @@ es-ES:
         partner_documentation: Partner Documentation
         title: Ship TRMNL-Ready Solutions
       private_plugins:
-        agent_skills: agent skills
-        build_first_plugin: Build your first plugin
-        cta_description: Create custom interfaces with our templating system and real-time preview.
-        cta_title: Ready to build your first plugin?
-        description_agents_html: Prefer your own editor? Connect Claude, ChatGPT or Cursor to our %{mcp_server_link} and add our %{agent_skills_link}, so your AI builds plugins the way ours does.
-        description_editor_html: Private plugins let you build, test, and deploy custom applications. With our markup editor, {{ variable }} templating, and real-time previewer you can design ePaper friendly screens in minutes with just HTML. Our %{design_system_link} also supports custom CSS and JS.
-        description_hosting_html: Keep creations to yourself or share them publicly in our marketplace — it's up to you. Host compute on our servers, or %{encrypt_link} it on yours, then decrypt locally from a device.
-        design_system: design system
-        encrypt: encrypt
-        eyebrow: Private Plugins
-        get_started: Get Started
-        mcp_server: MCP server
-        title: Create Your Own Experiences
+        agent_skills: skills para agentes
+        build_first_plugin: Crea tu primer plugin
+        cta_description: Crea interfaces a medida con nuestras plantillas y la vista previa en directo.
+        cta_title: ¿Listo para crear tu primer plugin?
+        description_agents_html: ¿Prefieres usar tu propio editor? Conecta Claude, ChatGPT o Cursor a nuestro %{mcp_server_link} y añade nuestras %{agent_skills_link} para que tu IA cree plugins igual que la nuestra.
+        description_editor_html: Con los plugins privados puedes crear, probar y desplegar aplicaciones a medida. Con el editor de marcado, las plantillas con {{ variable }} y la vista previa en directo puedes diseñar pantallas para ePaper en minutos, solo con HTML. Nuestro %{design_system_link} admite también CSS y JS personalizados.
+        description_hosting_html: Guárdate lo que crees o compártelo en nuestro catálogo. Tú decides. Procesa los datos en nuestros servidores o %{encrypt_link} en los tuyos y descífralos en el propio dispositivo.
+        design_system: sistema de diseño
+        encrypt: cífralos
+        eyebrow: Plugins privados
+        get_started: Empezar
+        mcp_server: servidor MCP
+        title: Diseña tus propias pantallas
       recipes:
-        by_author: By %{author}
-        description: Recipes let you share and discover plugin code from other developers. You can install a recipe to sync updates whenever its author tweaks the source. Or, fork the recipe to maintain and modify your own version independently.
-        eyebrow: Code Sharing
-        fork: Fork
+        by_author: De %{author}
+        description: Las recetas te permiten compartir código de plugins y descubrir el de otros desarrolladores. Instala una receta para recibir los cambios de su autor o haz un fork para mantener y modificar tu propia versión.
+        eyebrow: Código compartido
+        fork: Hacer un fork
         recipe_descriptions:
-          art_of_the_day: Displays a daily rotation of important historical paintings and masterpieces from art history.
-          formula_1: Live updates for the upcoming race, driver standings, and team rankings for Formula 1 fans.
-          game_of_life: Conway's Game of Life is a classic mathematical visualization of cellular patterns.
-          london_underground: Get live updates on London transport services, tube status, and delays for your daily commute.
-          matrix_clock: A unique Matrix-inspired display for time and date with falling code effect.
-          qr_codes: Generate and display QR codes for links, Wi-Fi credentials, contact info, and more.
-          shan_shui: Generates beautiful traditional Chinese landscape paintings with mountains and rivers.
-          three_word_clock: Shows the current time in at most 3 words.
-        title: Install or Fork Shared Code
-      og_description: Custom plugins, self-hosted servers, and more.
-      og_title: ePaper Developer Platform
+          art_of_the_day: Cada día muestra un cuadro histórico o una obra maestra de la historia del arte.
+          formula_1: Novedades de la próxima carrera y clasificación de pilotos y equipos para los aficionados a la Fórmula 1.
+          game_of_life: El juego de la vida de Conway es una representación matemática clásica de patrones celulares.
+          london_underground: Estado del transporte de Londres, incidencias del metro y retrasos en directo para tu trayecto diario.
+          matrix_clock: La hora y la fecha con un diseño inspirado en Matrix y su efecto de lluvia de código.
+          qr_codes: Genera y muestra códigos QR para enlaces, credenciales Wi-Fi, datos de contacto y más.
+          shan_shui: Genera paisajes tradicionales chinos con montañas y ríos.
+          three_word_clock: Muestra la hora en 3 palabras como máximo.
+        title: Instala o haz un fork del código compartido
+      og_description: Plugins personalizados, servidores propios y más.
+      og_title: Plataforma de desarrollo para ePaper
     font_family:
       colophon:
         body: We hope this piece of the puzzle helps you evolve ambient technology. It's free to use in anything, commercial projects included. Take what we've built and help us grow the ecosystem together
