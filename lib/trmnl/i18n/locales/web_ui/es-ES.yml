@@ -6235,111 +6235,111 @@ es-ES:
         title: Iconos y símbolos
       meta_title: Familia tipográfica TRMNL
       mixed_atlanta_flight_timetable:
-        airport: Airport
-        board: Board
-        description: Graphic flight board / Inverted airport grid
-        footer_left: 'Airport-board data at plugin scale: time, status, flight, destination, and gate'
-        footer_right: 'Pattern: time / flight / gate'
-        pattern: Pattern
-        scale_description: The timetable shows time and status at left, flight and destination code in the main row, and gate at right
-        scale_title: Flight Board Scale
-        terminals: Terminals
-        title: ATL Flight Timetable
+        airport: Aeropuerto
+        board: Panel
+        description: Panel gráfico de vuelos / Cuadrícula de aeropuerto en negativo
+        footer_left: "Datos del panel a escala de plugin: hora, estado, vuelo, destino y puerta"
+        footer_right: "Patrón: hora / vuelo / puerta"
+        pattern: Patrón
+        scale_description: El panel muestra la hora y el estado a la izquierda, el vuelo y el código de destino en la fila principal y la puerta a la derecha
+        scale_title: Escala del panel de vuelos
+        terminals: Terminales
+        title: Horarios de vuelos en ATL
       mixed_charlottenburg_timetable:
-        description: Graphic timetable plate / Inverted transit grid
-        footer_left: Compact route, time, platform, and delay data in one inverted transit layout
-        footer_right: 'Pattern: time / route / platform'
-        lines: Lines
-        pattern: Pattern
-        reference: Reference
-        scale_description: Route, time, platform, and delay data are shown in a compact inverted transit layout
-        scale_title: Graphic Transit Scale
-        station: Station
-        title: S Charlottenburg Timetable
+        description: Muestra gráfica de horarios / Cuadrícula de transporte en negativo
+        footer_left: Línea, hora, andén y retraso en una cuadrícula compacta en negativo
+        footer_right: "Patrón: hora / línea / andén"
+        lines: Líneas
+        pattern: Patrón
+        reference: Referencia
+        scale_description: La línea, la hora, el andén y el retraso aparecen en una cuadrícula compacta en negativo
+        scale_title: Escala del panel de transporte
+        station: Estación
+        title: Horarios de S Charlottenburg
       outline_type:
-        bold: Bold
-        both: Both
-        native_size: "%{size}px Native"
+        bold: Negrita
+        both: Ambos
+        native_size: "%{size} px nativos"
         regular: Regular
         tryout:
-          description: Edit the text, then switch between TRMNL cuts, weights, and native/3x scale
-          field_label: Editable TRMNL font tryout text
-          footer_left: The tryout lets you test sizes, weights, and scale on this page
-          footer_right: Size, weight, and scale controls update the editable specimen live
-          native: Native
-          placeholder: Type here
-          scale: Scale
-          scale_label: Choose preview scale
-          size: Size
-          size_label: Choose font size
+          description: Edita el texto y cambia de variante TRMNL, peso o escala, entre nativa y 3x
+          field_label: Texto editable de prueba para la tipografía TRMNL
+          footer_left: Prueba tamaños, pesos y escalas sin salir de esta página
+          footer_right: Los controles de tamaño, peso y escala actualizan la muestra al instante
+          native: Nativa
+          placeholder: Escribe aquí
+          scale: Escala
+          scale_label: Elige la escala de la vista previa
+          size: Tamaño
+          size_label: Elige el tamaño de letra
           summary: TRMNL16 / %{weight} / 3x
-          title: Font Tryout
-          weight: Weight
-          weight_label: Choose font weight
+          title: Prueba la tipografía
+          weight: Peso
+          weight_label: Elige el peso tipográfico
         weight_overlay:
-          description: Regular 2px side strokes / Bold 3px side strokes
-          footer_left: Inspect how each letter pair changes from regular to bold across TRMNL12, TRMNL16, and TRMNL21
-          footer_right: Use the middle view to reveal the extra bold pixels; isolate either cut with the slider
-          glyph_pair: Glyph Pair
-          glyph_pair_label: Choose glyph pair for weight overlay comparison
+          description: Trazos laterales de 2 px en regular / 3 px en negrita
+          footer_left: Compara cómo cambia cada par de letras de regular a negrita en TRMNL12, TRMNL16 y TRMNL21
+          footer_right: La vista central revela los píxeles que añade la negrita. Usa el control para aislar cualquiera de las variantes
+          glyph_pair: Par de glifos
+          glyph_pair_label: Elige un par de glifos para comparar los pesos
           lines:
-            ascender: Ascender
-            baseline: Baseline
-            cap: Cap
-            descender: Descender
-            median: Median
-          mode_label: Choose regular, overlay, or bold view
-          overlay_description: Foreground regular over gray bold. Gray pixels mark bold-only coverage
-          presented_at_scale: Presented at %{scale}x multiplication scale
-          title: Weight Overlay
+            ascender: Ascendente
+            baseline: Línea base
+            cap: Altura de mayúsculas
+            descender: Descendente
+            median: Línea media
+          mode_label: Elige regular, superposición o negrita
+          overlay_description: Se superpone el peso regular a la negrita en gris. El gris marca los píxeles exclusivos de la negrita.
+          presented_at_scale: Mostrado a escala %{scale}x
+          title: Pesos superpuestos
       plate_atlanta_airport_identity:
-        description: TRMNL21 airport code / TRMNL12 terminal system
-        footer_left: ATL is paired with coordinates, terminal details, and concourse labels
-        footer_right: Airport code / terminal axis / operational data
-        title: ATL Airport Identity
+        description: Código del aeropuerto en TRMNL21 / Datos de terminal en TRMNL12
+        footer_left: El código ATL se acompaña de coordenadas, datos de las terminales e indicadores de las zonas de embarque
+        footer_right: Código del aeropuerto / Distribución de terminales / Datos operativos
+        title: Identidad del aeropuerto ATL
       plate_atlanta_berlin:
-        description: TRMNL12, TRMNL16, and TRMNL21 used together
-        footer_left: Each size handles a different content level on the same pixel grid
-        footer_right: Display text, body text, labels, and metadata in one layout
-        title: Cuts in Tandem
+        description: TRMNL12, TRMNL16 y TRMNL21 en una misma composición
+        footer_left: Cada tamaño corresponde a un nivel de información dentro de la misma cuadrícula de píxeles
+        footer_right: Titulares, cuerpo de texto, etiquetas y metadatos en una composición
+        title: Variantes en combinación
       plate_atlanta_departures:
-        description: TRMNL21 Bold flight row / TRMNL12 gate + status
-        footer_left: The destination code uses the largest type in the departure row
-        footer_right: Flight number / destination code / gate + status
-        title: ATL Departures
+        description: Fila del vuelo en TRMNL21 negrita / Puerta y estado en TRMNL12
+        footer_left: En la fila de salida, el código de destino usa el tamaño de letra mayor
+        footer_right: Número de vuelo / Código de destino / Puerta y estado
+        title: Salidas de ATL
       plate_charlottenburg_departures:
-        description: TRMNL21 Bold time + destination / TRMNL12 platform details
-        footer_left: The departure time, route, destination, and platform use separate size levels
-        footer_right: Route / direction / platform detail
+        description: Hora y destino en TRMNL21 negrita / Andén en TRMNL12
+        footer_left: La hora de salida, la línea, el destino y el andén se muestran en tamaños distintos
+        footer_right: Línea / Dirección / Datos del andén
       plate_s_charlottenburg:
-        description: TRMNL21 station / TRMNL12 line labels
-        footer_left: The station name uses TRMNL21, with route chips set as supporting labels
-        footer_right: S-Bahn mark / TRMNL21 station / TRMNL12 labels
+        description: Estación en TRMNL21 / Etiquetas de líneas en TRMNL12
+        footer_left: El nombre de la estación usa TRMNL21; las etiquetas de línea lo acompañan
+        footer_right: Símbolo de S-Bahn / Estación en TRMNL21 / Etiquetas en TRMNL12
       plate_ss01:
-        bold_cut: Bold Cut
-        default_uppercase: Default Uppercase
-        description: 'Font Feature Settings: "ss01" 1'
-        footer_left: Compact alternate forms for round uppercase glyphs
-        footer_right: Feature comparison
-        narrow_rounds_active: Narrow Rounds Active
-        regular_cut: Regular Cut
-        title: SS01 / Narrow Uppercase Rounds
+        bold_cut: Variante negrita
+        default_uppercase: Mayúsculas predeterminadas
+        description: "Configuración tipográfica: \"ss01\" 1"
+        footer_left: Alternativas compactas para las mayúsculas redondas
+        footer_right: Comparación de variantes
+        narrow_rounds_active: Mayúsculas estrechas activadas
+        regular_cut: Variante regular
+        title: SS01 / Mayúsculas redondas estrechas
       section_applied_specimens:
-        description: Transit and airport examples using the fonts in complete layouts
-        title: Applied Specimens
+        description: Las tipografías aplicadas a paneles completos de aeropuertos y transporte
+        title: Ejemplos de uso
       section_colophon:
-        description: Who made it, what is included, and how it is meant to be used
-        title: Colophon
+        description: Quién la hizo, qué incluye y cómo usarla
+        title: Colofón
       section_marker:
-        chapter: Chapter
+        chapter: Capítulo
       section_technical:
-        description: Sizes, weights, rendering rules, and OpenType features
-        title: Font Architecture
+        description: Tamaños, pesos, reglas de renderizado y funciones OpenType
+        title: Estructura de la tipografía
       section_type_specimens:
-        description: The cuts, glyph coverage, feature tables, and icon inventory at specimen scale
-        title: Technical Specimens
-      og_description: 'A complete specimen for the TRMNL bitmap font family: three sizes, two weights, glyphs, icons, and OpenType details.'
-      og_title: TRMNL Font Family
+        description: Variantes, glifos, tablas de funciones e iconos a escala de muestra
+        title: Muestras técnicas
+      og_description: "Muestra completa de la familia tipográfica de mapa de bits de TRMNL: tres tamaños, dos pesos, glifos, iconos y detalles de OpenType."
+      og_title: Familia tipográfica TRMNL
     footer:
       about_us: About Us
       blog_posts: Blog Posts
