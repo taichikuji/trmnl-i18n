@@ -1077,15 +1077,15 @@ es-ES:
       serverless_learn_more: Más información sobre los scripts
       prompt_learn_more: Leer la guía de instrucciones de IA
       beta: Beta
-      visual_editor: Visual Editor
-      draft_found: Unsaved changes from %{time} were found on this device.
-      draft_restore: Restore
-      draft_discard: Discard
+      visual_editor: Editor visual
+      draft_found: Hay cambios sin guardar de %{time} en este dispositivo.
+      draft_restore: Recuperar
+      draft_discard: Descartar
     merge_variables:
       not_in_playlist:
-        one: This plugin isn't in any Playlist. Mark it as hidden after adding to keep the data fresh.
-        other: These plugins aren't in any Playlist. Mark them as hidden after adding to keep the data fresh.
-      stale_data: 'Stale data:'
+        one: Este plugin no está en ninguna lista de reproducción. Añádelo como oculto para que los datos sigan actualizándose.
+        other: Estos plugins no están en ninguna lista de reproducción. Añádelos como ocultos para que los datos sigan actualizándose.
+      stale_data: "Datos sin actualizar:"
     no_merge_variables:
       no_variables_detected: No se detectaron variables
     visual_editor:
@@ -1548,101 +1548,101 @@ es-ES:
       composition_prefill: Adapta este plugin a Vestaboard
       composition_empty_state: Crea un tablero de Vestaboard a partir de tu código de marcado y los datos en tiempo real.
       composition_placeholder: Pide un cambio en el tablero…
-      ai_assistance_settings: AI assistance settings
-      chat_tabs: Chat tabs
-      choose_model: Choose model for this session
-      closed_chats: Closed chats
-      composer_placeholder: Plan, Build, or type commands...
-      enabled_by_default_hint: AI assistance is enabled by default — you can turn it off in Account Settings
-      select_model: Select model
-      send_enter: Send (Enter)
-      send_message: Send message
-      stop: Stop
-      stop_response: Stop response
+      ai_assistance_settings: Ajustes del asistente de IA
+      chat_tabs: Pestañas de chat
+      choose_model: Elige un modelo para esta sesión
+      closed_chats: Chats cerrados
+      composer_placeholder: Planifica, crea o escribe comandos…
+      enabled_by_default_hint: El asistente de IA está activado por defecto. Puedes desactivarlo en Ajustes de la cuenta.
+      select_model: Seleccionar modelo
+      send_enter: Enviar (Intro)
+      send_message: Enviar mensaje
+      stop: Detener
+      stop_response: Detener la respuesta
     ai_screenshot_targets:
-      devices: Devices
-      screenshot_targets: Screenshot targets
-      views: Views
+      devices: Dispositivos
+      screenshot_targets: Qué capturar
+      views: Vistas
     develop_on_github_modal:
-      clone_docker: This runs through Docker, so you don't need Ruby or anything else installed.
-      clone_key_included: The copy button includes your API key, so you can paste and run.
-      clone_replace_key_html: Replace %{placeholder} with your TRMNL API key before running.
-      clone_title: 1. Clone the plugin
-      copy_command: Copy command
-      intro_html: "%{trmnlp} is a command-line tool for building TRMNL plugins locally. Edit the markup in any editor and preview it in your browser. Once the plugin is on GitHub, every commit to %{branch} deploys it to TRMNL."
-      preview_body_html: From the new %{folder} folder, start the dev server and open %{address}. The preview updates every time you save.
-      preview_title: 2. Preview it locally
-      push_body: The cloned project is already a Git repository with a CI workflow. Create a repository on GitHub and push it.
-      push_title: 3. Push to GitHub
-      secret_body_html: In the new repository, open %{settings_path} and add a secret named %{secret_name}.
-      secret_title: 4. Add your API key as a secret
-      trmnlp_readme: trmnlp README
-      view_api_key: View your API key
+      clone_docker: Se ejecuta con Docker, así que no necesitas instalar Ruby ni nada más.
+      clone_key_included: El botón de copiar incluye tu clave de API para que puedas pegar y ejecutar el comando.
+      clone_replace_key_html: Sustituye %{placeholder} por tu clave de API de TRMNL antes de ejecutar el comando.
+      clone_title: 1. Clona el plugin
+      copy_command: Copiar comando
+      intro_html: "%{trmnlp} es una herramienta de línea de comandos para crear plugins de TRMNL en local. Edita el código de marcado con cualquier editor y pruébalo en el navegador. Cuando el plugin esté en GitHub, cada commit en %{branch} lo desplegará en TRMNL."
+      preview_body_html: En la nueva carpeta %{folder}, inicia el servidor de desarrollo y abre %{address}. La vista previa se actualiza cada vez que guardas.
+      preview_title: 2. Pruébalo en local
+      push_body: El proyecto clonado ya es un repositorio Git con un flujo de integración continua. Crea un repositorio en GitHub y sube el proyecto.
+      push_title: 3. Sube el proyecto a GitHub
+      secret_body_html: En el nuevo repositorio, abre %{settings_path} y añade un secreto con el nombre %{secret_name}.
+      secret_title: 4. Añade tu clave de API como secreto
+      trmnlp_readme: README de trmnlp
+      view_api_key: Ver tu clave de API
     preview:
-      get_started_html: Get started with %{link}. Or select a quick-start example above.
-      placeholder: Your live preview will appear here.
-      the_design_system: the design system
-      variables_below: The template variables can be found below.
+      get_started_html: Empieza con %{link} o elige uno de los ejemplos de arriba.
+      placeholder: Aquí aparecerá la vista previa en directo.
+      the_design_system: el sistema de diseño
+      variables_below: Las variables de la plantilla están abajo.
     visual_editor_shortcuts:
-      keyboard_and_pointer_shortcuts: Keyboard and pointer shortcuts
-      shortcuts: Shortcuts
+      keyboard_and_pointer_shortcuts: Atajos de teclado y ratón
+      shortcuts: Atajos
     visual_editor_status_bar:
-      current_preview_device: Current preview device
-      next_snapshot: Next snapshot
-      no_snapshots_yet: No snapshots yet. Save your work to capture one.
-      previous_snapshot: Previous snapshot
-      runtime_log_activity: Runtime log activity from the preview
-      status_bar: Visual editor status bar
-      back_to_versions: Back to all snapshots
-      load_version: Load into editor
+      current_preview_device: Dispositivo de la vista previa
+      next_snapshot: Versión siguiente
+      no_snapshots_yet: Aún no hay versiones. Guarda tu trabajo para crear una.
+      previous_snapshot: Versión anterior
+      runtime_log_activity: Registros de ejecución de la vista previa
+      status_bar: Barra de estado del editor visual
+      back_to_versions: Volver a todas las versiones
+      load_version: Cargar en el editor
     visual_previewer:
-      page_title: Preview - %{name}
-      visual_editor_preview: Visual editor preview
+      page_title: Vista previa - %{name}
+      visual_editor_preview: Vista previa del editor visual
     welcome_tag:
-      layers: Layers
-      preview: Preview
+      layers: Capas
+      preview: Vista previa
     markup_editor:
-      apply_example_hint: Apply a quickstart from the Examples menu
-      code_panels: Code panels
-      design_system: Design system
-      device_logs: Device logs
-      docs: Docs
-      docs_and_tools: Docs and tools
-      code_agent_hint: Tell the Code Agent about your idea
-      design_system_link: design system
-      insert_variable: Insert
-      empty_state_hint_html: Start by writing markup in the code editor, or browse the %{design_system} for components and layouts.
-      examples: Examples
-      full: Full
-      half_horizontal: Half Horizontal
-      half_horizontal_short: Half H
-      half_vertical: Half Vertical
-      half_vertical_short: Half V
-      layout_mode: Layout mode
-      no_examples: No examples for this tab.
-      no_plugins_match: No plugins match
-      plugin_docs: Plugin docs
-      premade_templates_hint: Start from pre-made templates
-      preview_title: "%{layout} markup editor preview"
-      quadrant: Quadrant
-      remove_transform: Remove transform script
-      remove_transform_confirm: Permanently delete the transform script from the server? This cannot be undone.
-      replace_with_example: Replace the active editor with this example
-      reset_zoom: Fit the preview
-      resize_code_agent: Resize Code Agent panel
-      resources: Resources
-      save_and_revert: Save and revert
-      serverless_language_none: None
-      show_all: Show all
-      show_all_layouts: Show all layouts in the preview
-      starter_template_hint: Use starter template for this layout
-      view_size: View size
-      view_tabs: View tabs
-      visual_preview_title: "%{layout} visual editor preview"
-      write_markup_hint: Write markup in the Code panel
-      zoom_in_hint: Zoom in to get started
-      phone_panel: Show the preview or the code
-      phone_panel_preview: Preview
+      apply_example_hint: Usa un ejemplo del menú Ejemplos
+      code_panels: Paneles de código
+      design_system: Sistema de diseño
+      device_logs: Registros del dispositivo
+      docs: Documentación
+      docs_and_tools: Documentación y herramientas
+      code_agent_hint: Cuéntale al agente de código tu idea
+      design_system_link: el sistema de diseño
+      insert_variable: Insertar
+      empty_state_hint_html: Escribe código de marcado en el editor o busca componentes y diseños en %{design_system}.
+      examples: Ejemplos
+      full: Completa
+      half_horizontal: Media horizontal
+      half_horizontal_short: Media H
+      half_vertical: Media vertical
+      half_vertical_short: Media V
+      layout_mode: Modo de diseño
+      no_examples: No hay ejemplos en esta pestaña.
+      no_plugins_match: No hay plugins que coincidan
+      plugin_docs: Documentación del plugin
+      premade_templates_hint: Empieza con una plantilla
+      preview_title: "Vista previa del editor de marcado: %{layout}"
+      quadrant: Cuadrante
+      remove_transform: Eliminar script de transformación
+      remove_transform_confirm: ¿Eliminar definitivamente el script de transformación del servidor? No se puede deshacer.
+      replace_with_example: Reemplazar el contenido del editor activo con este ejemplo
+      reset_zoom: Ajustar la vista previa
+      resize_code_agent: Cambiar el tamaño del panel del agente de código
+      resources: Recursos
+      save_and_revert: Guardar y revertir
+      serverless_language_none: Ninguno
+      show_all: Mostrar todo
+      show_all_layouts: Mostrar todos los diseños en la vista previa
+      starter_template_hint: Usar la plantilla inicial para este diseño
+      view_size: Tamaño de la vista
+      view_tabs: Pestañas de vista
+      visual_preview_title: "Vista previa del editor visual: %{layout}"
+      write_markup_hint: Escribe el código de marcado en el panel Código
+      zoom_in_hint: Amplía la vista para empezar
+      phone_panel: Mostrar la vista previa o el código
+      phone_panel_preview: Vista previa
   mfa:
     disable_otp:
       success: 2FA deshabilitado
