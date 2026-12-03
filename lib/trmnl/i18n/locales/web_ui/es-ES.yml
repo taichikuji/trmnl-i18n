@@ -3656,65 +3656,65 @@ es-ES:
         no_hardware: Pantallas que ya tienes
       comparison:
         page:
-          try_booking_free: Try Booking free
-          see_hardware: See hardware
-          read_more: Read more
+          try_booking_free: Probar Booking gratis
+          see_hardware: Ver dispositivos
+          read_more: Leer más
         feature_table:
-          feature: Feature
+          feature: Característica
         try_booking:
-          title: Try Booking on your busiest room.
-          description: Create a free virtual device, connect one calendar and test the room display before you buy hardware.
-          start_free: Start with a free virtual device
-          talk_to_us: Talk to us
+          title: Pruébalo en tu sala más reservada.
+          description: Crea un dispositivo virtual gratis, conecta un calendario y prueba la pantalla de la sala antes de comprar un dispositivo.
+          start_free: Dispositivo virtual gratis
+          talk_to_us: Contáctanos
         hardware_options:
-          trmnl_title: TRMNL ePaper display
-          trmnl_body: Battery powered devices mounted anywhere. One-time purchase, supports 1,000+ types of content (weather, KPIs, etc) without a subscription to Booking.
-          browser_title: Existing tablet, TV or LCD
-          browser_body: Open the room or collection at its own private URL in a browser. It needs no login or app, and refreshes itself.
-          hallway_title: One hallway overview
-          hallway_body: 'Show a collection of rooms on a shared display: up to %{grid_count} resources in a grid, or %{list_count} in a list.'
-        short_answer_eyebrow: The short answer
-        short_answer_title: Two good tools for different jobs.
-        any_screen_eyebrow: Any screen
-        any_screen_title: Use your hardware or ours.
-        side_by_side_eyebrow: Side by side
-        buying_eyebrow: Buying
-        choose_trmnl: Choose TRMNL Booking if you need
-        trmnl_room_displays: Room displays with walk-up booking, and nothing extra to roll out
-        trmnl_month_to_month: Month-to-month billing, no contract and a %{trial_days}-day free trial
+          trmnl_title: Pantalla ePaper de TRMNL
+          trmnl_body: Dispositivos con batería que puedes montar en cualquier sitio. Se pagan una sola vez y admiten más de 1.000 tipos de contenido (tiempo, indicadores, etc.) sin suscripción a Booking.
+          browser_title: Tu tablet, TV o pantalla LCD
+          browser_body: Abre la sala o colección en el navegador con su URL privada. No hace falta iniciar sesión ni instalar una app. Se actualiza sola.
+          hallway_title: Una vista general en el pasillo
+          hallway_body: "Muestra una colección de salas en una pantalla compartida: hasta %{grid_count} recursos en cuadrícula o %{list_count} en lista."
+        short_answer_eyebrow: En pocas palabras
+        short_answer_title: Dos buenas herramientas para necesidades distintas.
+        any_screen_eyebrow: Cualquier pantalla
+        any_screen_title: Usa tus pantallas o las nuestras.
+        side_by_side_eyebrow: Cara a cara
+        buying_eyebrow: Cómo comprar
+        choose_trmnl: Elige TRMNL Booking si necesitas
+        trmnl_room_displays: Pantallas con reservas en la puerta, sin tener que instalar nada más
+        trmnl_month_to_month: Pago mes a mes, sin contrato y con %{trial_days} días de prueba gratis
         rows:
-          primary_scope: Primary scope
-          walk_up_booking: Walk-up booking
-          buying_process: Buying process
-          software_billing: Software billing
-          other_workplace_tools: Other workplace tools
-          trmnl_scope: Room and resource booking
-          trmnl_calendars: Google (personal and Workspace), Microsoft 365, Exchange Online and iCal
-          trmnl_walk_up: Scan a QR code with any phone
-          trmnl_displays: TRMNL ePaper device or any tablet, TV or LCD with a browser
-          trmnl_focus: Focused on rooms and bookable resources
-          trmnl_buying: Sign up online, with a %{trial_days}-day free trial
+          primary_scope: Función principal
+          walk_up_booking: Reserva en la puerta
+          buying_process: Cómo contratar
+          software_billing: Facturación del software
+          other_workplace_tools: Otras herramientas de oficina
+          trmnl_scope: Reserva de salas y recursos
+          trmnl_calendars: Google (cuentas personales y Workspace), Microsoft 365, Exchange Online e iCal
+          trmnl_walk_up: Escanea un código QR con cualquier móvil
+          trmnl_displays: Dispositivo ePaper de TRMNL o cualquier tablet, TV o pantalla LCD con navegador
+          trmnl_focus: Centrado en salas y recursos reservables
+          trmnl_buying: Date de alta online y prueba gratis durante %{trial_days} días
         trmnl_buying_steps:
-          title: Buying TRMNL Booking
-          create_device: Create a free virtual device
-          connect_calendar: Connect a room calendar
-          try_free: Try it free for %{trial_days} days
-          pay: Pay %{price} a month per room, or yearly. No contract
+          title: Cómo contratar TRMNL Booking
+          create_device: Crea un dispositivo virtual gratis
+          connect_calendar: Conecta el calendario de una sala
+          try_free: Pruébalo gratis durante %{trial_days} días
+          pay: Paga %{price} al mes por sala o elige el pago anual. Sin contrato.
         trmnl_price:
-          per_resource: Booking is %{monthly_price} a month, or %{annual_price} a year, for each bookable resource shown on a screen. A room on several TRMNL or browser displays still counts once.
-          anyone_can_book: You can let anyone book your rooms & resources by scanning the QR code. We don't charge according to the number of employees & additional users.
-          hardware_optional_html: TRMNL hardware is optional and sold separately, with %{link}.
-          volume_pricing_link: volume pricing for teams
-          reuse_devices_html: You might be able to reuse your existing devices. The list of %{link} keeps growing.
-          supported_displays_link: supported displays
-          price_lock: Your subscription price stays the same forever.
-        three_year_cost_title: 'Hardware & subscription: 3-year cost'
-        rooms: Rooms
-        hardware_amount: "%{amount} hardware"
-        subscription_amount: "%{amount} subscription"
-        hardware_plus_subscription: "%{hardware} hardware + %{subscription} subscription"
-        hardware_plus_subscription_html: '%{hardware} hardware<br class="md:hidden"> + %{subscription} subscription'
-        trmnl_cost_note: 'TRMNL: a TRMNL OG for each room (%{price} each, or %{volume_price} from 10 with team volume pricing), plus %{annual_price} a year per room.'
+          per_resource: Booking cuesta %{monthly_price} al mes o %{annual_price} al año por cada recurso reservable que muestres en pantalla. Una sala cuenta una sola vez, aunque salga en varias pantallas TRMNL o con navegador.
+          anyone_can_book: Puedes dejar que cualquiera reserve tus salas y recursos escaneando el código QR. No cobramos por número de empleados ni de usuarios adicionales.
+          hardware_optional_html: Los dispositivos TRMNL son opcionales y se venden por separado, con %{link}.
+          volume_pricing_link: descuentos por volumen para equipos
+          reuse_devices_html: Quizá puedas reutilizar los dispositivos que ya tienes. La lista de %{link} sigue creciendo.
+          supported_displays_link: pantallas compatibles
+          price_lock: El precio de tu suscripción no sube nunca.
+        three_year_cost_title: "Hardware y suscripción: coste a 3 años"
+        rooms: Salas
+        hardware_amount: "%{amount} de hardware"
+        subscription_amount: "%{amount} de suscripción"
+        hardware_plus_subscription: "%{hardware} de hardware + %{subscription} de suscripción"
+        hardware_plus_subscription_html: "%{hardware} de hardware<br class=\"md:hidden\"> + %{subscription} de suscripción"
+        trmnl_cost_note: "TRMNL: un TRMNL OG por sala (%{price} por unidad, o %{volume_price} a partir de 10 con el descuento para equipos), más %{annual_price} al año por sala."
       envoy_alternative:
         meta_title: Envoy Alternative for Meeting Room Displays
         eyebrow: TRMNL Booking vs. Envoy
