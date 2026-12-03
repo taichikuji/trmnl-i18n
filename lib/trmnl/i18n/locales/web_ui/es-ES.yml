@@ -169,8 +169,8 @@ es-ES:
       discord_after_license: Disponible después de comprar una licencia
       discord_join: Únete a nuestro servidor exclusivo para desarrolladores
       github_username: Nombre de usuario de GitHub
-      plus_claim: Obtener por 0 $
-      plus_extend: Ampliar por 0 $
+      plus_claim: Obtener por $0
+      plus_extend: Ampliar por $0
       plus_offer_html: "%{offer} o %{subscribe}"
       plus_subscribe: Suscribirse
       theme_preference: Preferencia de tema
@@ -401,8 +401,8 @@ es-ES:
     formats:
       day_month_long: "%A, %-d de %B"
       month_year: "%B de %Y"
-      month_day: "%B %-d"
-      month_day_short: "%b %-d"
+      month_day: "%-d de %B"
+      month_day_short: "%-d %b"
   devices:
     edit:
       accepts_beta_firmware: Firmware de versión de pruebas
@@ -1660,7 +1660,7 @@ es-ES:
       verify: Verificar
       reset: Restablecer MFA
       reset_instructions: Pulsa el botón en la parte trasera de tu TRMNL para generar un código de reinicio
-      success: 2FA exitoso
+      success: 2FA verificado
       error: Código OTP inválido
       reset_hint: "¿Has perdido el acceso a tu aplicación de autenticación? Podemos mostrarte un código de un solo uso en tu TRMNL."
       reset_pending: Se ha enviado un código de un solo uso a tu TRMNL. Aparecerá la próxima vez que se conecte. Mientras tanto, puedes seguir usando tu aplicación de autenticación.
@@ -2031,7 +2031,7 @@ es-ES:
       health_notifications_hint: Recibe un correo cuando este plugin deje de actualizarse tras varios fallos o en cuanto empiece a fallar. Se envía como máximo un correo por estado e incidente.
       health_notifications_checkbox: Enviarme un correo cuando este plugin empiece a fallar
       learn_more: Aprende sobre este plugin en nuestra base de conocimientos
-      learn_more_recipe_author: "¿Necesitas ayuda? Contacta a %{recipe_author} en Discord."
+      learn_more_recipe_author: "¿Necesitas ayuda? Contacta con %{recipe_author} en Discord."
       linked_account: Cuenta vinculada
       linked_account_success: Vinculado con éxito a %{plugin_name}
       link_oauth: Vincular cuenta
@@ -2068,10 +2068,10 @@ es-ES:
       remove_plugin: Eliminar plugin
       synced: Sincronizado
       refresh_paused: Actualización en pausa
-      refresh_paused_hint: La actualización automática está en pausa. Añade a la lista para comenzar de nuevo.
+      refresh_paused_hint: La actualización automática está en pausa. Añádelo a la lista para reanudarla.
       refresh_paused_hidden_hint: La actualización automática está en pausa porque este plugin está oculto. Para mantener sus datos actualizados para otros plugins, utiliza la estrategia Plugin Merge.
       refresh_paused_mashup: Actualizando mashups
-      refresh_paused_mashup_hint: Actualización automática pausada para pantalla completa. Mashups están actualizando.
+      refresh_paused_mashup_hint: La actualización automática está en pausa en pantalla completa. Los mashups se siguen actualizando.
       refresh_stopped: La actualización automática se ha detenido. Por favor, arregla el error del plugin para continuar.
       view_recipe: Ver receta
       visit_docs: Visitar documentación
@@ -2497,7 +2497,7 @@ es-ES:
       title: 'Actualizando dispositivo:'
       tagline: Desbloquea plugins personalizados y __más__.
       pay: Pagar
-      error: El dispositivo %{device_name} ya se ha actualizado, cambie a otro dispositivo
+      error: El dispositivo %{device_name} ya se ha actualizado. Cambia a otro dispositivo.
     confirm:
       success: Se ha habilitado el add-on de desarrolladores
   activerecord:
@@ -2745,7 +2745,7 @@ es-ES:
         display_preview:
           not_rendered_yet: Todavía sin generar
         form:
-          booking_integrations: Integraciones de reservas
+          booking_integrations: Integraciones de Booking
           capacity_hint: Número de personas que caben en la sala (opcional).
           create_calendar: Crear calendario
           delete_calendar: Eliminar calendario
@@ -2870,7 +2870,7 @@ es-ES:
             disabled: Desactivado
             enabled: Activado
         screens:
-          empty: Configura qué calendarios mostrar en «Aplicaciones > Reservas > Colecciones» en trmnl.com.
+          empty: Configura qué calendarios mostrar en «Aplicaciones > Booking > Colecciones» en trmnl.com.
         types:
           any: Cualquiera
           rooms: Salas
@@ -2889,7 +2889,7 @@ es-ES:
           microsoft_verification_failed: Microsoft no ha podido verificar estos ajustes. Comprueba Acceso completo, Enviar como, el ID del grupo y el consentimiento.
           no_calendars: Sincroniza esta integración para detectar los calendarios.
           synchronized_calendars: Calendarios sincronizados
-          synchronized_calendars_hint: Elige qué calendarios aparecen en Reservas y sincroniza sus eventos.
+          synchronized_calendars_hint: Elige qué calendarios aparecen en Booking y sincroniza sus eventos.
           title: Editar integración
           sync_error_title: Error de sincronización
           sync_error_summary:
@@ -3050,7 +3050,7 @@ es-ES:
           qr_code_security_hint: Renueva cada día los enlaces públicos de reserva para que los visitantes externos no puedan volver a usar los antiguos.
           remove_app_hint: Elimina esta aplicación de tu cuenta.
           show_company_logo: Mostrar imagen corporativa
-          show_company_logo_hint: Añade el logotipo de tu empresa a Reservas.
+          show_company_logo_hint: Añade el logotipo de tu empresa a Booking.
           time_format: Formato de hora
           time_format_12_hour: Formato de 12 horas (AM/PM)
           time_format_24_hour: Formato de 24 horas
@@ -3075,7 +3075,7 @@ es-ES:
           one: "%{count} recurso en pantallas: %{total} al mes"
           other: "%{count} recursos en pantallas: %{total} al mes"
         incomplete: No se ha completado el pago.
-        active: Tu suscripción a Reservas está activa.
+        active: Tu suscripción a Booking está activa.
         manage: Gestionar facturación
         checkout_error: No se ha podido cargar la página de pago. Actualiza para reintentarlo.
         trial_active: Tu prueba gratuita está en curso. Se te cobrará cuando termine.
@@ -3088,7 +3088,7 @@ es-ES:
         locked: Configura la facturación para mantener tus recursos en pantalla.
         past_due: El último pago ha fallado. Actualiza tu tarjeta para evitar interrupciones.
         grace:
-          one: Booking será de pago a partir del %{date}. Tu %{count} recurso costará %{total} al mes.
+          one: Booking será de pago a partir del %{date}. Por %{count} recurso, pagarás %{total} al mes.
           other: Booking será de pago a partir del %{date}. Tus %{count} recursos costarán %{total} al mes.
         manage_calendars: Gestionar calendarios
         annual_html: Anual &mdash; $%{price}/recurso<br>(2 meses gratis)
@@ -3096,8 +3096,8 @@ es-ES:
         monthly_html: Mensual &mdash; $%{price}/recurso
       tagline: Horarios de salas en tus pantallas, con reservas mediante código QR de TRMNL.
       sync_failure_email:
-        subject: No se ha podido sincronizar el calendario «%{name}» de Reservas
-        intro: Reservas no ha podido sincronizar «%{name}» desde %{provider} tras %{count} intentos consecutivos fallidos.
+        subject: No se ha podido sincronizar el calendario «%{name}» de Booking
+        intro: Booking no ha podido sincronizar «%{name}» desde %{provider} tras %{count} intentos consecutivos fallidos.
         last_synced: 'Última sincronización correcta: %{time}.'
         never_synced: Este calendario todavía no se ha sincronizado correctamente.
         warning: Las reservas mostradas en tus pantallas pueden estar desactualizadas. Se han detenido los reintentos de sincronización programados.
@@ -6350,7 +6350,7 @@ es-ES:
       create_plugins: Crear plugins
       documentation: Documentación
       ecosystem: Ecosistema
-      engineered_html: Diseñado en la Tierra %{glyph} Ensamblado en Atlanta &amp; Berlín
+      engineered_html: Diseñado en la Tierra %{glyph} Ensamblado en Atlanta y Berlín
       for_business: Para empresas
       for_developers: Para desarrolladores
       framework: Framework
