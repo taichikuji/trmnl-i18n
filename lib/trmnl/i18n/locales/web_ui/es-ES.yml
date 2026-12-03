@@ -3248,38 +3248,38 @@ es-ES:
         og_description: Smart ePaper meeting room schedule displays and conference room booking system. Show real-time calendar availability, prevent double-bookings, and book rooms with QR codes.
         faq:
           visitor_account:
-            question: Do visitors need a TRMNL account to book?
-            answer: No. They scan the QR code on the screen, pick a time and book. The booking goes straight into your calendar.
+            question: ¿Los visitantes necesitan una cuenta de TRMNL para reservar?
+            answer: No. Escanean el código QR de la pantalla, eligen una hora y reservan. La reserva va directamente a tu calendario.
           calendars:
-            question: Which calendars does it work with?
-            answer: Google (personal accounts and Workspace), Microsoft (Outlook, Exchange Online rooms and Microsoft Places workspaces) and any iCal feed.
+            question: ¿Con qué calendarios funciona?
+            answer: Google (cuentas personales y de Workspace), Microsoft (Outlook, salas de Exchange Online y espacios de trabajo de Microsoft Places) y cualquier enlace iCal.
           double_booking:
-            question: What if someone books the same room in Outlook at the same time?
-            answer: We check your calendar again right before we book, and turn down a booking that overlaps. Your calendar stays the source of truth.
+            question: ¿Y si alguien reserva la misma sala a la misma hora en Outlook?
+            answer: Volvemos a consultar tu calendario justo antes de confirmar la reserva y, si coincide con otra, la rechazamos. Tu calendario sigue siendo la referencia.
           qr_code_photo:
-            question: Can someone book from a photo of the QR code?
-            answer: Turn on QR Code Security and the booking link changes every day, so yesterday's photo stops working. Printed codes stop working too, so leave it off if you rely on them.
+            question: ¿Se puede reservar con una foto del código QR?
+            answer: Si activas «Seguridad del código QR», el enlace de reserva cambia cada día y la foto de ayer deja de servir. Los códigos impresos también dejan de funcionar, así que deja la opción desactivada si los usas.
           screen_updates:
-            question: How often does the screen update?
-            answer: We redraw each room every five minutes, and the device picks it up at its own refresh rate. Faster refresh uses more battery, so a screen next to a busy room is happiest plugged in.
+            question: ¿Cada cuánto se actualiza la pantalla?
+            answer: Cada cinco minutos generamos una imagen nueva para cada sala y el dispositivo la muestra en su siguiente actualización. Cuanto más a menudo se actualiza la pantalla, más batería consume, así que si la sala tiene mucho movimiento, mejor enchufarla.
           tv_or_tablet:
-            question: Can I show the schedule on a TV or tablet?
-            answer: Yes. Any calendar or collection can also open at its own private URL in a browser, on an LCD screen, TV or tablet. It needs no login and refreshes itself. A room on both a TRMNL and a URL is billed once.
+            question: ¿Puedo mostrar el horario en una TV o una tablet?
+            answer: Sí. Puedes abrir en el navegador la URL privada de cualquier calendario o colección y mostrar el horario en una pantalla LCD, una TV o una tablet. No hace falta iniciar sesión y el horario se actualiza solo. Si muestras la misma sala en un TRMNL y en el navegador, solo cuenta una vez en la factura.
           room_management:
-            question: How does an ePaper meeting room schedule display improve conference room management?
-            answer: ePaper room displays show live availability, current meeting titles and organizer details without glare or glowing blue light in hallways. Because they run for months on battery or over USB-C, they mount on glass walls and doors without running PoE cables or cutting drywall.
+            question: ¿Qué aporta una pantalla ePaper a la gestión de las salas de reuniones?
+            answer: Las pantallas ePaper muestran la disponibilidad en tiempo real, el título de la reunión en curso y quién la organiza, sin reflejos ni luz azul en los pasillos. Como la batería dura meses y también puedes alimentarlas por USB-C, se pueden instalar en puertas o paredes de cristal sin pasar cables PoE ni abrir tabiques de pladur.
           hallway_display:
-            question: Can TRMNL serve as an office hallway display for multiple conference rooms?
-            answer: 'Yes. You can group rooms, desks and workspaces into collections: up to %{grid_size} in a grid or %{list_size} in a list on a single screen. Hallway and reception displays give a quick overview of which spaces are free across the entire floor.'
+            question: ¿Puedo usar TRMNL para mostrar varias salas en el pasillo?
+            answer: "Sí. Puedes agrupar salas, escritorios y espacios de trabajo en colecciones: hasta %{grid_size} en cuadrícula o %{list_size} en lista en una sola pantalla. En pasillos y recepciones, ves de un vistazo qué espacios están libres en toda la planta."
           walk_up_bookings:
-            question: How does the conference room reservation system handle walk-up bookings?
-            answer: Anyone can scan the on-screen QR code with their phone camera to reserve 15, 30 or 60 minutes instantly. No app installation or TRMNL login is required. The reservation syncs directly with your Google Workspace or Microsoft 365 calendar in real time to prevent double-bookings.
+            question: ¿Cómo reservo una sala al llegar?
+            answer: Cualquiera puede escanear el código QR de la pantalla con la cámara del móvil y reservar al instante 15, 30 o 60 minutos. No hace falta instalar ninguna app ni iniciar sesión en TRMNL. La reserva se sincroniza al momento con tu calendario de Google Workspace o Microsoft 365 para evitar que se reserve dos veces la misma sala.
           billing:
-            question: How does billing work?
-            answer: "$%{price} a month or $%{annual_price} a year for each bookable resource on a screen, after a %{trial_days}-day free trial. A room on three screens counts once. No contract."
+            question: ¿Cómo se cobra?
+            answer: "$%{price} al mes o $%{annual_price} al año por cada recurso que muestras en pantalla, después de %{trial_days} días de prueba gratis. Una sala con tres pantallas sigue contando como una. Sin contrato."
           virtual_device:
-            question: Can I try it without a TRMNL?
-            answer: Yes. Create a free virtual device, install Booking and see your rooms on screen before you buy anything.
+            question: ¿Puedo probarlo sin un TRMNL?
+            answer: Sí. Crea un dispositivo virtual gratis, instala Booking y comprueba cómo se ven tus salas en pantalla antes de comprar nada.
         software_application_description: Smart ePaper conference room schedule displays and meeting room booking system for Google Workspace and Microsoft 365.
       marketing:
         setup_quote: "«Creo que tardé 10 minutos en configurar todo sin mirar la docu. Fue muy fácil y no tuve ninguna complicación. Las colecciones son intuitivas y geniales»."
