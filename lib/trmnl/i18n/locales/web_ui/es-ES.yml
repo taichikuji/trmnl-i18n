@@ -3122,8 +3122,8 @@ es-ES:
         annual_saving: Ahorra %{amount} / sala con pago anual
         included: Incluido
         calendars: Tus calendarios
-        calendars_hint: Todos los calendarios funcionan y cuestan lo mismo. Combínalos como quieras.
-        existing_screens: Las pantallas que ya tienes no cuestan nada. Reservas también funciona en tabletas y televisores.
+        calendars_hint: Funcionan igual y cuestan lo mismo. Combínalos como quieras.
+        existing_screens: Las pantallas que ya tienes no añaden ningún coste. Booking también funciona en tablets y TVs.
         add_devices:
           one: Añadir %{count} dispositivo
           other: Añadir %{count} dispositivos
@@ -3315,9 +3315,9 @@ es-ES:
         pledge_eyebrow: Compromiso de precio fijo
         pledge_title: Tu precio nunca sube.
         pledge_description: Mantienes el precio con el que te suscribiste mientras tu suscripción siga activa. Si cambiamos las tarifas, el cambio solo afecta a los nuevos clientes.
-        total_cost_eyebrow: Total cost
-        total_cost_title: What the whole installation costs.
-        total_cost_description: Displays are a one-time purchase you own. Booking is a subscription you pay as you go. Here are both, for the years you plan.
+        total_cost_eyebrow: Coste total
+        total_cost_title: Lo que cuesta toda la instalación.
+        total_cost_description: Las pantallas se compran una vez y son tuyas. Booking se paga por suscripción. Calcula lo que te costarán las dos cosas durante los años que elijas.
         alternatives_eyebrow: Compared to...
         alternatives_title: What other room displays charge.
         alternatives_description: Platform fees, user seats, display licenses or a sales quote. Each comparison puts the same rooms side by side, with a 3-year cost where the prices are public.
@@ -3624,25 +3624,25 @@ es-ES:
           number: Número de recursos
           slider: Control deslizante del número de recursos
         rooms:
-          fewer: Fewer rooms
-          more: More rooms
-          number: Number of rooms
-          slider: Number of rooms slider
+          fewer: Reducir el número de salas
+          more: Aumentar el número de salas
+          number: Número de salas
+          slider: Control deslizante del número de salas
       ownership_cost_chart:
         summary: 'Cost of ownership by year: %{years}'
         year: Year %{year}
         hardware_legend: Hardware, bought once
         subscription_legend: Booking subscription, paid so far
       total_cost_calculator:
-        rooms_title: Rooms
-        rooms_hint: Every room or resource you show on a screen.
-        years_title: Years
-        displays_title: Displays you buy
-        volume_discount: From %{min} displays, each costs %{amount} less.
-        volume_quote_html: Volume prices come with a %{link}.
-        volume_quote_link: quote
-        device_price: "%{price} each"
-        device_slider: "%{name} slider"
+        rooms_title: Salas
+        rooms_hint: Cuenta cada sala o recurso que muestras en pantalla.
+        years_title: Años
+        displays_title: Pantallas que compras
+        volume_discount: A partir de %{min} pantallas, ahorras %{amount} por unidad.
+        volume_quote_html: Pide un %{link} para ver los precios por volumen.
+        volume_quote_link: presupuesto
+        device_price: "%{price} por unidad"
+        device_slider: "Control deslizante de %{name}"
         capex: Capital expenditure
         hardware: Hardware
         hardware_description: Purchase once. Own outright. Reuse in future years.
