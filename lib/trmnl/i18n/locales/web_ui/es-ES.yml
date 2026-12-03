@@ -3389,22 +3389,22 @@ es-ES:
           wifi: Se conecta directamente al Wi-Fi del cliente
           mounting: Se cuelga del anclaje trasero, sin llevar cables a la puerta
         capabilities:
-          battery: 'Battery-powered ePaper: 4 to 8 months per charge at the default 15-minute refresh, recharged over USB-C'
-          wifi: Connects straight to Wi-Fi, with no local gateway
-          enterprise_wifi: 'Joins WPA2-Enterprise (802.1X) networks: TRMNL OG, and TRMNL X on 2.4 GHz'
-          calendars: Google (personal accounts and Workspace), Microsoft (Outlook, Exchange Online rooms and Microsoft Places workspaces) and any iCal feed
-          refresh: Each room redrawn every five minutes, and when a meeting starts or ends
-          no_mdm: 'No MDM: displays run only TRMNL firmware and are managed from the TRMNL dashboard'
-          browser: The same rooms also open in a browser on tablets and TVs
+          battery: "Pantallas ePaper con batería: de 4 a 8 meses por carga si se actualizan cada 15 minutos (ajuste predeterminado). Recarga por USB-C."
+          wifi: Conexión directa al Wi-Fi, sin pasarela local.
+          enterprise_wifi: "Compatible con redes WPA2-Enterprise (802.1X): TRMNL OG y TRMNL X (este último en 2,4 GHz)."
+          calendars: Google (cuentas personales y Workspace), Microsoft (Outlook, salas de Exchange Online y espacios de trabajo de Microsoft Places) y cualquier calendario iCal.
+          refresh: El horario se actualiza cada cinco minutos y al empezar o terminar una reunión.
+          no_mdm: "Sin MDM: las pantallas solo ejecutan el firmware de TRMNL y se gestionan desde su panel."
+          browser: También puedes ver las mismas salas en el navegador de una tablet o TV.
         architecture:
-          calendar_title: Customer calendar
-          calendar_description: Google, Microsoft or iCal room calendars stay the source of truth.
-          connection_title: Calendar connection
-          connection_description: An administrator signs in and grants calendar access.
-          render_title: TRMNL renders each room
-          render_description: Our servers draw each room's schedule as a screen.
-          display_title: Display on Wi-Fi
-          display_description: The display pulls its screen over the customer's network.
+          calendar_title: Calendario del cliente
+          calendar_description: Los calendarios de sala de Google, Microsoft o iCal siguen siendo la referencia.
+          connection_title: Conexión al calendario
+          connection_description: Un administrador inicia sesión y autoriza el acceso al calendario.
+          render_title: TRMNL prepara el horario
+          render_description: Nuestros servidores generan una imagen con el horario de cada sala.
+          display_title: Pantalla conectada por Wi-Fi
+          display_description: La pantalla descarga la imagen a través de la red del cliente.
         pilot_steps:
           discover_title: Discover
           discover_description: Agree on the customer, a five-to-ten-room use case, your role, the network needs and what success looks like.
@@ -3438,10 +3438,10 @@ es-ES:
         register_deal: Registrar oportunidad
         deal_subject: Registro de una oportunidad de Booking
         deal_opening: "Hola, TRMNL:\n\nMe gustaría registrar una oportunidad de Booking.\n\nCliente:\nNúmero de salas:"
-        product_eyebrow: Product & integration
-        product_title: Simple on the wall. Designed to fit business IT.
-        product_description: One display per room, no hub, and the customer's IT team keeps control of calendar and network access.
-        customer_it_approves: Customer IT approves
+        product_eyebrow: Producto e integración
+        product_title: Fácil de montar. Pensado para equipos IT.
+        product_description: Una pantalla por sala, sin hub. El equipo IT del cliente sigue controlando el acceso al calendario y a la red.
+        customer_it_approves: Lo aprueba el equipo IT del cliente.
         pilot_eyebrow: How a pilot works
         pilot_title: Start with five to ten rooms.
         pilot_description: A first customer pilot proves the deployment, the network fit and the support model before you scale.
