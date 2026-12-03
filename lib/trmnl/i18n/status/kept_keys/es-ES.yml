@@ -87,6 +87,7 @@
 - plugin_recipes.show.strategies.webhook
 - renders.notion.error_title_short
 - renders.place_of_the_day.square_km
+- signage.show.platforms.android_tv
 - timelines.activity.checkin.firmware
 - timelines.trace.units.minutes
 - timelines.trace.values.no

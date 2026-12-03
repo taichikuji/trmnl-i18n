@@ -1824,22 +1824,22 @@ es-ES:
       no_plugins_available: No hay plugins disponibles
     appearance:
       invalid:
-        font_family: Invalid font family
-        palette_id: Invalid color palette
-        text_scale: Invalid text scale
-        theme: Invalid theme
+        font_family: Familia tipográfica no válida
+        palette_id: Paleta de colores no válida
+        text_scale: Escala de texto no válida
+        theme: Tema no válido
       updated:
-        font_family: Font family updated
-        palette_id: Color palette updated
-        text_scale: Text scale updated
-        theme: Theme updated
+        font_family: Familia tipográfica actualizada
+        palette_id: Paleta de colores actualizada
+        text_scale: Escala de texto actualizada
+        theme: Tema actualizado
     mashup_grid_editor_modal:
-      continue: Continue
-      instructions: Click one corner of a rectangle, then the opposite corner to merge every cell inside it (e.g. top-left then bottom-right for a 2×2). Click a merged cell twice to split it.
-      reset: Reset
-      title: Compose 3×3 layout
+      continue: Continuar
+      instructions: Haz clic en una esquina y luego en la opuesta para combinar todas las celdas del rectángulo. Por ejemplo, elige la esquina superior izquierda y luego la inferior derecha en una cuadrícula de 2×2. Para separar una celda combinada, haz clic dos veces en ella.
+      reset: Restablecer
+      title: Diseñar una cuadrícula de 3×3
     presentation_options:
-      device_default: Device Default
+      device_default: Predeterminado del dispositivo
     repeat:
       success: El dispositivo repetirá esta pantalla a partir de la próxima actualización.
       unavailable: No se puede repetir esta pantalla.
