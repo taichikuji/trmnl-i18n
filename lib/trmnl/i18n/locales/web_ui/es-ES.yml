@@ -3128,9 +3128,9 @@ es-ES:
           one: Añadir %{count} dispositivo
           other: Añadir %{count} dispositivos
         comparison_links:
-          joan: Joan vs. TRMNL
-          robin: Robin vs. TRMNL
-          envoy: Envoy vs. TRMNL
+          joan: Joan frente a TRMNL
+          robin: Robin frente a TRMNL
+          envoy: Envoy frente a TRMNL
           tablets: Tabletas frente a TRMNL
         features:
           room_status: El estado de cada sala se actualiza al empezar o terminar una reunión
@@ -3143,16 +3143,16 @@ es-ES:
           support: Te atienden personas de verdad por correo
           updates: Nuevas funciones en cuanto salen
           room_changes: Añade o quita salas cuando quieras
-        comparison_period: 10 salas durante 3 años, con facturación anual
+        comparison_period: 10 salas durante 3 años, con pago anual.
         saves: Ahorra %{amount} con TRMNL
         saves_at_least: Ahorra al menos %{amount} con TRMNL
-        platform_fee: "%{amount} más la cuota de plataforma"
-        quote_required: Se necesita presupuesto
-        tablet_total: "%{name} más Reservas: %{amount}"
-        joan_assumptions: Plan básico, licencias de pantalla y dispositivos Joan 6 RE. No incluye los costes por usuario activo.
-        envoy_assumptions: Licencias de salas, tabletas Android y soportes con cierre. No incluye la cuota de plataforma.
-        tablet_assumptions: Tabletas, soportes con cierre y Reservas. Se presupone que hay enchufes disponibles.
-        comparison_exclusions: Precios de EE. UU. antes de impuestos y envío. No incluye instalación eléctrica ni gestión de dispositivos. Consulta los detalles.
+        platform_fee: "%{amount} + cuota de plataforma"
+        quote_required: Requiere presupuesto
+        tablet_total: "%{name} + Booking: %{amount}"
+        joan_assumptions: Plan básico, licencias de pantalla y dispositivos Joan 6 RE. No incluye las cuotas por usuario activo.
+        envoy_assumptions: Licencias por sala, tablets Android y carcasas con cerradura. No incluye la cuota de plataforma.
+        tablet_assumptions: Tablets, carcasas con cerradura y Booking. Se da por hecho que ya hay enchufes.
+        comparison_exclusions: Precios de EE. UU. sin impuestos ni envío. No se incluyen la instalación eléctrica ni la gestión de dispositivos. Consulta las fuentes y los supuestos de cada comparativa.
       dashboard_setup:
         title: Termina de configurar Booking
         description: Muestra un calendario en tu TRMNL para consultar la disponibilidad de las salas y las próximas reservas.
@@ -3295,11 +3295,11 @@ es-ES:
           other: "%{count} años"
       pricing_page:
         meta_title: Booking Pricing for Meeting Room Displays
-        joan_pricing_model: A base plan, plus a fee for each active user and each connected display.
-        robin_pricing_model: 'No public prices: a quote from the sales team, billed yearly.'
-        envoy_pricing_model: A platform fee, plus a fee for each room, billed yearly after a quote.
-        tablets_name: iPad & Android tablets
-        tablets_pricing_model: A tablet, a locking wall mount and power at every door.
+        joan_pricing_model: Un plan base más una cuota por cada usuario activo y cada pantalla conectada.
+        robin_pricing_model: "No publica precios: el equipo comercial prepara un presupuesto y el cobro es anual."
+        envoy_pricing_model: Una cuota de plataforma más otra por sala, con pago anual según presupuesto.
+        tablets_name: iPad y tablets Android
+        tablets_pricing_model: Una tablet, un soporte de pared con cerradura y una toma de corriente en cada puerta.
         pledge_later_rooms: Las salas que añadas más adelante se cobran al mismo precio.
         pledge_billing: Tanto si pagas al mes como si pagas al año.
         pledge_resubscribe: Si cancelas y vuelves a suscribirte, se te aplica el precio de ese día.
@@ -3318,14 +3318,14 @@ es-ES:
         total_cost_eyebrow: Coste total
         total_cost_title: Lo que cuesta toda la instalación.
         total_cost_description: Las pantallas se compran una vez y son tuyas. Booking se paga por suscripción. Calcula lo que te costarán las dos cosas durante los años que elijas.
-        alternatives_eyebrow: Compared to...
-        alternatives_title: What other room displays charge.
-        alternatives_description: Platform fees, user seats, display licenses or a sales quote. Each comparison puts the same rooms side by side, with a 3-year cost where the prices are public.
-        booking_summary: "%{price} a room a month, with no base plan, no user seats and no display fees. Hardware is optional, and you buy it once."
+        alternatives_eyebrow: En comparación con…
+        alternatives_title: Lo que otras pantallas para salas cuestan.
+        alternatives_description: Cuotas de plataforma, licencias por usuario, por pantalla o incluso un presupuesto comercial. Comparamos las mismas salas en cada caso, con el coste a 3 años si los precios son públicos.
+        booking_summary: "%{price} al mes por sala, sin plan base ni cuotas por usuario o pantalla. El hardware es opcional y solo lo pagas una vez."
         example_rooms:
-          one: "%{count} room for 3 years, with a TRMNL OG at every door"
-          other: "%{count} rooms for 3 years, with a TRMNL OG at every door"
-        example_breakdown: "%{hardware} hardware + %{subscription} subscription"
+          one: "%{count} sala durante 3 años, con un TRMNL OG en cada puerta"
+          other: "%{count} salas durante 3 años, con un TRMNL OG en cada puerta"
+        example_breakdown: "%{hardware} de hardware + %{subscription} de suscripción"
         self_service_eyebrow: DIY Friendly
         self_service_title: Teams set it up themselves.
         self_service_description: No rollout project and no consultants. Connect a calendar, and the room is on a screen.
