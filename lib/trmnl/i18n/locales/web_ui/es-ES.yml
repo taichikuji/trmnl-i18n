@@ -3716,95 +3716,95 @@ es-ES:
         hardware_plus_subscription_html: "%{hardware} de hardware<br class=\"md:hidden\"> + %{subscription} de suscripción"
         trmnl_cost_note: "TRMNL: un TRMNL OG por sala (%{price} por unidad, o %{volume_price} a partir de 10 con el descuento para equipos), más %{annual_price} al año por sala."
       envoy_alternative:
-        meta_title: Envoy Alternative for Meeting Room Displays
-        eyebrow: TRMNL Booking vs. Envoy
-        title: Envoy alternative for meeting room displays
-        description: Envoy is a visitor management platform that grew into desks, rooms, signage and mailrooms. TRMNL Booking is a simpler choice for teams who just need live room schedules and walk-up booking on ePaper or LCD displays.
-        short_answer_description: Envoy secures the front door, and sells rooms as one module of its platform. TRMNL Booking does room displays and walk-up booking, and nothing else.
-        choose_envoy: Choose Envoy if you need
-        envoy_visitor_sign_in: Visitor sign-in with ID scanning, badge printing, legal documents and blocklist screening
-        envoy_regulated_sites: 'Audit-ready records for regulated sites: defense, pharma, biotech, healthcare and data centers'
-        envoy_integrations: Access control and guest Wi-Fi integrations
-        envoy_one_platform: One platform for visitors, desks, rooms, signage, emergency alerts and mailrooms
-        trmnl_complete_price: A complete price you can see before you talk to anyone
-        trmnl_battery: Battery-powered ePaper at doors with no outlet, or screens you already own
-        quote: "“Every Envoy plan starts with the platform.”"
-        quote_caption_html: Quoted from %{link}, where every room, signage and alert price says “Price excludes platform fee”
-        quote_link: Envoy's pricing page
-        any_screen_description: Envoy room displays are tablets or touch panels, such as an iPad, an Android tablet or a Logitech Tap Scheduler, each with a wall mount and power at the door. Booking runs on TRMNL's battery-powered ePaper displays, or in the browser of a tablet or TV you already own.
-        side_by_side_title: Envoy and TRMNL Booking compared.
-        side_by_side_description: Envoy facts from Envoy's public site, last checked %{date}.
+        meta_title: Alternativa a Envoy para pantallas de salas de reuniones
+        eyebrow: TRMNL Booking frente a Envoy
+        title: Una alternativa a Envoy para salas de reuniones
+        description: Envoy empezó como plataforma de gestión de visitas y se amplió a puestos, salas, cartelería y correo interno. TRMNL Booking es una opción más sencilla para equipos que solo necesitan horarios de salas en directo y reservas desde la puerta, en pantallas ePaper o LCD.
+        short_answer_description: Envoy controla el acceso en recepción y ofrece las reservas de salas como un módulo de su plataforma. TRMNL Booking se centra en las pantallas de sala y en reservar desde la puerta. Nada más.
+        choose_envoy: Elige Envoy si necesitas
+        envoy_visitor_sign_in: Registro de visitas con escaneo de documentos de identidad, impresión de acreditaciones, documentos legales y comprobación de listas de acceso denegado
+        envoy_regulated_sites: "Registros listos para auditar en centros regulados: defensa, industria farmacéutica, biotecnología, sanidad y centros de datos"
+        envoy_integrations: Integraciones con el control de acceso y el Wi-Fi de invitados
+        envoy_one_platform: Una sola plataforma para visitas, puestos, salas, cartelería, alertas de emergencia y correo interno
+        trmnl_complete_price: Un precio completo que puedes consultar sin hablar con nadie
+        trmnl_battery: Pantallas ePaper con batería para puertas sin enchufe, o las pantallas que ya tienes
+        quote: "«Todos los planes de Envoy parten de la plataforma»."
+        quote_caption_html: Cita de %{link}, donde el precio de cada módulo de salas, cartelería o alertas indica «El precio no incluye la cuota de plataforma».
+        quote_link: la página de precios de Envoy
+        any_screen_description: Envoy usa tablets o paneles táctiles como el iPad, una tablet Android o el Logitech Tap Scheduler. Cada pantalla necesita un soporte de pared y alimentación junto a la puerta. Booking funciona en pantallas ePaper de TRMNL con batería o en el navegador de una tablet o TV que ya tengas.
+        side_by_side_title: Envoy y TRMNL Booking, cara a cara.
+        side_by_side_description: Datos de la web pública de Envoy, consultada el %{date}.
         rows:
-          envoy_scope: Visitor management, with desks, rooms, signage, emergency alerts and mailrooms
-          visitor_management: Visitor management
-          envoy_visitor_management: Pre-registration, ID scanning, badges, legal documents and blocklists
-          trmnl_visitor_management: None. Anyone can book a room by QR code, with no sign-in
-          envoy_calendars: Google Calendar and Microsoft 365
-          room_displays: Room displays
-          envoy_room_displays: iPad, Android tablet or touch panel, with a wall mount and power
-          trmnl_room_displays: TRMNL ePaper device on battery, or any tablet, TV or LCD with a browser
-          envoy_walk_up: Touchscreen on the room display
-          signage: Signage on the displays
-          envoy_signage: Envoy Screens, $12 per device a month
-          trmnl_signage: 1,000+ plugins on TRMNL devices, with no per-device fee
-          room_booking_price: Room booking price
-          envoy_room_booking_price: "$5 per bookable resource a month, plus a platform fee"
-          trmnl_room_booking_price: "%{price} per bookable resource a month, nothing on top"
-          envoy_buying: A quote for every paid module
-          envoy_billing: Annual
-          trmnl_billing: Monthly or annual
-        buying_title: Start today, without a quote.
-        buying_description: Envoy sells modules on top of a platform tier, and quotes each one. Booking's price is public, and you can start on your own.
+          envoy_scope: Gestión de visitas, con puestos, salas, cartelería, alertas de emergencia y correo interno
+          visitor_management: Gestión de visitas
+          envoy_visitor_management: Prerregistro, escaneo de documentos de identidad, acreditaciones, documentos legales y listas de acceso denegado
+          trmnl_visitor_management: No. Cualquiera puede reservar una sala por QR, sin iniciar sesión
+          envoy_calendars: Google Calendar y Microsoft 365
+          room_displays: Pantallas de sala
+          envoy_room_displays: iPad, tablet Android o panel táctil, con soporte de pared y alimentación
+          trmnl_room_displays: Dispositivo ePaper de TRMNL con batería o cualquier tablet, TV o pantalla LCD con navegador
+          envoy_walk_up: Pantalla táctil de la sala
+          signage: Cartelería en pantalla
+          envoy_signage: Envoy Screens, $12 al mes por dispositivo
+          trmnl_signage: Más de 1.000 plugins en dispositivos TRMNL, sin cuota por dispositivo
+          room_booking_price: Precio de las reservas de sala
+          envoy_room_booking_price: "$5 al mes por recurso reservable, más la cuota de plataforma"
+          trmnl_room_booking_price: "%{price} al mes por recurso reservable, sin cargos adicionales"
+          envoy_buying: Presupuesto por cada módulo de pago
+          envoy_billing: Anual
+          trmnl_billing: Mensual o anual
+        buying_title: Empieza hoy, sin pedir presupuesto.
+        buying_description: Envoy vende módulos adicionales a su plan de plataforma y presupuesta cada uno. Booking tiene un precio público y puedes empezar por tu cuenta.
         buying_steps:
-          title: Buying Envoy
-          platform_tier: 'Choose a platform tier: Premium or Enterprise'
-          modules: 'Add modules: Reservations for rooms, Screens for signage'
-          quote: Get a quote for the platform and each module
-          sign: Sign an annual plan
-        pricing_eyebrow: Envoy & TRMNL Booking Cost Comparison
-        pricing_title: See the whole price before you buy.
-        pricing_description: Envoy adds a platform fee it does not publish, and each room needs a powered display. TRMNL bills each room once, with nothing on top.
+          title: Cómo contratar Envoy
+          platform_tier: "Elige un plan de plataforma: Premium o Enterprise"
+          modules: "Añade los módulos: Reservations para salas y Screens para cartelería"
+          quote: Pide un presupuesto para la plataforma y cada módulo
+          sign: Firma un plan anual
+        pricing_eyebrow: Cuánto cuestan Envoy y TRMNL Booking
+        pricing_title: Consulta el precio completo antes de comprar.
+        pricing_description: Envoy añade una cuota de plataforma que no publica, y cada sala necesita una pantalla con cable. TRMNL solo te cobra una vez por cada sala, sin cargos adicionales.
         price_lines:
-          platform_tier: Every Envoy plan starts with a platform tier, priced as a flat annual fee. Envoy does not publish it.
-          reservations: Rooms are booked through the Reservations module, priced per bookable resource, plus the platform fee.
-          signage: Digital signage is Envoy Screens, at $12 per device a month. Visitors Premium is $362 per location a month.
-          displays: 'Room displays are a separate purchase: a tablet or touch panel, a wall mount and power at the door.'
-          billing: Every paid module is billed annually, after a quote.
-        facts_retrieved: Envoy facts retrieved from their website on %{date}.
-        plus_platform_fee: "+ platform fee"
-        saves_at_least: Saves at least %{amount} against Envoy
-        save_at_least: "→ save %{amount}+"
-        envoy_cost_note_html: 'Envoy: Reservations at %{reservation_price} a month for each room, plus a Galaxy Tab A11+ (%{tablet_price}) in a locking wall enclosure (%{enclosure_price}), the cheaper tablet on our %{link}.'
-        tablet_comparison_link: tablet comparison
-        platform_fee_left_out: The platform fee is left out, because Envoy does not publish it.
-        billing_note: Annual billing on both sides, over 36 months, before tax and shipping. Envoy also leaves out power at each door and device management (MDM) for the tablets.
-        trade_in_description: Your room calendars stay in Google or Microsoft, so there is no data to move. Your Envoy room tablets can show Booking in their browser.
-        disclaimer_sources: We sell TRMNL. Envoy facts and US list prices on this page come from Envoy's public site, checked on %{date}.
-        disclaimer_prices: Envoy module prices exclude a platform fee that Envoy does not publish. Hardware, tax and shipping are separate unless stated otherwise.
-        disclaimer_trademark: Envoy is a trademark of its owner. TRMNL is not affiliated with Envoy.
-        og_description: 'Compare Envoy''s workplace platform with TRMNL Booking: live room schedules and QR walk-up booking at one public price, on TRMNL ePaper or a screen you already own.'
+          platform_tier: Todos los planes de Envoy parten de un plan de plataforma con una cuota anual fija. Envoy no publica el importe.
+          reservations: Las salas se reservan con el módulo Reservations. Se cobra por recurso reservable, más la cuota de plataforma.
+          signage: Envoy Screens ofrece cartelería digital por $12 al mes por dispositivo. Visitors Premium cuesta $362 al mes por sede.
+          displays: "Las pantallas de sala se compran por separado: una tablet o panel táctil, un soporte de pared y alimentación junto a la puerta."
+          billing: Cada módulo de pago se factura anualmente, previo presupuesto.
+        facts_retrieved: Datos de Envoy consultados en su web el %{date}.
+        plus_platform_fee: "+ cuota de plataforma"
+        saves_at_least: Ahorra al menos %{amount} frente a Envoy
+        save_at_least: "→ ahorra %{amount}+"
+        envoy_cost_note_html: "Envoy: Reservations cuesta %{reservation_price} al mes por cada sala. Súmale una Galaxy Tab A11+ (%{tablet_price}) con una carcasa de pared con cerradura (%{enclosure_price}). Es la tablet más barata de nuestra %{link}."
+        tablet_comparison_link: comparativa de tablets
+        platform_fee_left_out: No incluimos la cuota de plataforma porque Envoy no publica el importe.
+        billing_note: Pago anual en ambos casos, durante 36 meses, sin impuestos ni envío. El cálculo de Envoy tampoco incluye la alimentación en cada puerta ni la gestión de las tablets (MDM).
+        trade_in_description: Tus calendarios de sala siguen en Google o Microsoft, así que no tienes que migrar datos. Las tablets que usas con Envoy pueden mostrar Booking en su navegador.
+        disclaimer_sources: Vendemos TRMNL. Los datos y los precios de lista de EE. UU. de Envoy que aparecen aquí proceden de su web pública, consultada el %{date}.
+        disclaimer_prices: Los precios de los módulos no incluyen la cuota de plataforma, que Envoy no publica. El hardware, los impuestos y el envío se pagan aparte salvo que se indique lo contrario.
+        disclaimer_trademark: Envoy es una marca de su titular. TRMNL no está afiliada a Envoy.
+        og_description: "Compara la plataforma de Envoy con TRMNL Booking: horarios en directo y reservas por QR en la puerta con un único precio público, en una pantalla ePaper de TRMNL o en una que ya tengas."
         faq:
           front_desk:
-            question: Can I keep Envoy Visitors at the front desk?
-            answer: Yes. Booking reads your Google or Microsoft room calendars directly and needs no Envoy integration. Run Envoy Visitors at reception and Booking at the room doors.
+            question: ¿Puedo seguir usando Envoy Visitors en recepción?
+            answer: Sí. Booking lee directamente tus calendarios de sala de Google o Microsoft y no necesita integrarse con Envoy. Usa Envoy Visitors en recepción y Booking en las puertas de las salas.
           visitor_management:
-            question: Does Booking do visitor management?
-            answer: No. Booking has no visitor sign-in, ID scanning or badge printing. Anyone who scans the QR code on a display can book the room from their phone, with no TRMNL account or app.
+            question: ¿Booking gestiona las visitas?
+            answer: No. Booking no ofrece registro de visitas, escaneo de documentos de identidad ni impresión de acreditaciones. Cualquiera puede escanear el código QR de una pantalla y reservar la sala desde su móvil, sin cuenta de TRMNL ni app.
           platform_fee:
-            question: Is there a platform fee?
-            answer: No. Booking is $%{price} a month, or $%{annual_price} a year, for each bookable resource shown on a screen. That is the whole software price.
+            question: ¿Hay cuota de plataforma?
+            answer: No. Booking cuesta $%{price} al mes o $%{annual_price} al año por cada recurso reservable que muestres en pantalla. Eso es todo lo que pagas por el software.
           existing_tablets:
-            question: Can I use the tablets I already have?
-            answer: Yes. Open any room or collection at its own private URL in a browser, on a tablet, TV or LCD screen. It needs no login or app, and refreshes itself. TRMNL ePaper is optional, and a one-time purchase if you want it.
+            question: ¿Puedo usar las tablets que ya tengo?
+            answer: Sí. Abre la URL privada de cualquier sala o colección en el navegador de una tablet, TV o pantalla LCD. No hace falta iniciar sesión ni instalar una app. Se actualiza sola. Las pantallas ePaper de TRMNL son opcionales y solo las pagas una vez.
           power_at_door:
-            question: Do TRMNL displays need power at the door?
-            answer: No. A TRMNL runs 4 to 8 months per charge at the default 15-minute refresh, and hangs from its hook recess. Recharge it over USB-C a few times a year.
+            question: ¿Hace falta un enchufe en la puerta para las pantallas TRMNL?
+            answer: No. Un TRMNL dura de 4 a 8 meses por carga si se actualiza cada 15 minutos (ajuste predeterminado) y se cuelga del anclaje trasero. Recárgalo por USB-C unas cuantas veces al año.
           switch:
-            question: Can I switch from Envoy without moving data?
-            answer: Yes. Booking reads the same Google or Microsoft room calendars, so your bookings stay where they are. You can run both until your Envoy contract ends.
+            question: ¿Puedo pasar de Envoy a Booking sin migrar datos?
+            answer: Sí. Booking lee los mismos calendarios de sala de Google o Microsoft, así que tus reservas se quedan donde están. Puedes usar los dos hasta que termine tu contrato con Envoy.
           calendars:
-            question: Which calendars work?
-            answer: Google (personal accounts and Workspace), Microsoft (Outlook, Exchange Online rooms and Microsoft Places workspaces) and any iCal feed.
+            question: ¿Qué calendarios son compatibles?
+            answer: Google (cuentas personales y Workspace), Microsoft (Outlook, salas de Exchange Online y espacios de trabajo de Microsoft Places) y cualquier calendario iCal.
       joan_alternative:
         meta_title: Alternativa a Joan para pantallas de salas de reuniones
         eyebrow: TRMNL Booking frente a Joan
@@ -3874,92 +3874,92 @@ es-ES:
             question: ¿Puedo probarlo antes de comprar un dispositivo?
             answer: Sí. Crea un dispositivo virtual gratis, conecta un calendario y mira cómo queda la pantalla de la sala antes de comprar nada. Todos los planes empiezan con %{trial_days} días de prueba gratis.
       robin_alternative:
-        meta_title: Robin Alternative for Meeting Room Displays
-        eyebrow: TRMNL Booking vs. Robin
-        title: Robin alternative for meeting room displays
-        description: Robin is a workplace platform for companies with 500 employees or more. TRMNL Booking is a simpler choice for teams of any size who just need live room schedules and walk-up booking on ePaper or LCD displays.
-        short_answer_description: Robin runs the whole workplace, and room displays are one part of it. TRMNL Booking does room displays and walk-up booking, and nothing else.
-        choose_robin: Choose Robin if you need
-        robin_one_platform: One platform to book desks, rooms, parking and lockers, and to manage visitors
-        robin_analytics: Workplace analytics with sensor and access control data
-        robin_requests: Catering, AV and IT requests attached to meetings
-        robin_large_company: A workplace platform for a company of 500 employees or more
-        trmnl_price: A price you can see before you talk to anyone
-        trmnl_displays: Displays from us, or screens you already own
-        quote: "“If you are looking for a point solution, such as software exclusively for room displays, there are better options out there for you.”"
-        quote_caption_html: Quoted from %{link}
-        quote_link: Robin's pricing page
-        any_screen_description: Robin sells no hardware, so room displays are a separate purchase. Booking runs on TRMNL's native ePaper displays, or on tablets and TVs you already own. Mix and match to fit your space.
-        side_by_side_title: Robin and TRMNL Booking compared.
-        side_by_side_description: Robin facts from Robin's public site, last checked %{date}.
+        meta_title: Alternativa a Robin para pantallas de salas de reuniones
+        eyebrow: TRMNL Booking frente a Robin
+        title: Una alternativa a Robin para salas de reuniones
+        description: Robin es una plataforma para gestionar oficinas en empresas de 500 empleados o más. TRMNL Booking es una opción más sencilla para equipos de cualquier tamaño que solo necesitan horarios de salas en directo y reservas desde la puerta, en pantallas ePaper o LCD.
+        short_answer_description: Robin gestiona toda la oficina y las pantallas de sala son solo una parte. TRMNL Booking se centra en las pantallas de sala y en reservar desde la puerta. Nada más.
+        choose_robin: Elige Robin si necesitas
+        robin_one_platform: Una sola plataforma para reservar puestos, salas, plazas de aparcamiento y taquillas, y gestionar visitas
+        robin_analytics: Análisis del uso de la oficina con datos de sensores y controles de acceso
+        robin_requests: Solicitudes de catering, AV e IT asociadas a cada reunión
+        robin_large_company: Una plataforma de gestión de oficinas para una empresa de 500 empleados o más
+        trmnl_price: Un precio que puedes consultar sin hablar con nadie
+        trmnl_displays: Nuestras pantallas o las que ya tienes
+        quote: "«Si buscas una herramienta para un uso concreto, como un programa solo para pantallas de sala, hay opciones que te encajarán mejor»."
+        quote_caption_html: Cita de %{link}
+        quote_link: la página de precios de Robin
+        any_screen_description: Robin no vende dispositivos, así que las pantallas de sala se compran por separado. Booking funciona en pantallas ePaper de TRMNL o en las tablets y TVs que ya tienes. Combínalas como mejor encaje en tu espacio.
+        side_by_side_title: Robin y TRMNL Booking, cara a cara.
+        side_by_side_description: Datos de la web pública de Robin, consultada el %{date}.
         rows:
-          robin_scope: 'Workplace platform: meetings, spaces, analytics and employee experience'
-          built_for: Built for
-          robin_built_for: Companies with 500 or more employees
-          trmnl_built_for: Any team, from one room
-          robin_calendars: Google and Microsoft
-          display_hardware: Display hardware
-          robin_display_hardware: Not sold by Robin, bought separately
-          robin_other_tools: Desks, parking, lockers, visitors, analytics and surveys
-          robin_buying: Contact form and a quote from the sales team
-          robin_billing: Annual subscription
-          trmnl_billing: Monthly or annual, per bookable resource
-        team_size_eyebrow: Team size
-        team_size_title: Built for one room, or a hundred.
-        team_size_description: Robin's pricing page sets a minimum company size. Booking has none.
+          robin_scope: "Gestión de oficinas: reuniones, espacios, análisis y experiencia del empleado"
+          built_for: Pensado para
+          robin_built_for: Empresas de 500 empleados o más
+          trmnl_built_for: Cualquier equipo, desde una sola sala
+          robin_calendars: Google y Microsoft
+          display_hardware: Pantallas
+          robin_display_hardware: Robin no las vende. Se compran aparte
+          robin_other_tools: Puestos, aparcamiento, taquillas, visitas, análisis y encuestas
+          robin_buying: Formulario de contacto y presupuesto del equipo comercial
+          robin_billing: Suscripción anual
+          trmnl_billing: Mensual o anual, por recurso reservable
+        team_size_eyebrow: Tamaño del equipo
+        team_size_title: Para una sala o para cien.
+        team_size_description: La página de precios de Robin fija un tamaño mínimo de empresa. Booking no tiene mínimo.
         team_size:
-          robin_designed_for: Designed for companies with 500 employees or more
-          robin_in_office: At least a third of them in the office regularly
-          robin_hybrid: More than 150 hybrid employees using an office
-          trmnl_no_minimum: No minimum team size
-          trmnl_one_room: One room on one screen is enough to start
-          trmnl_add_rooms: Add rooms one at a time, as you need them
-        buying_title: Start today, without a sales call.
-        buying_description: Robin publishes no plans, per-user rates or starting price. Booking's price is public, and you can start on your own.
+          robin_designed_for: Pensado para empresas de 500 empleados o más
+          robin_in_office: Al menos un tercio va a la oficina con regularidad
+          robin_hybrid: Más de 150 empleados en modalidad híbrida que usan la oficina
+          trmnl_no_minimum: Sin tamaño mínimo de equipo
+          trmnl_one_room: Una sala y una pantalla bastan para empezar
+          trmnl_add_rooms: Añade salas de una en una, según te hagan falta
+        buying_title: Empieza hoy, sin llamadas comerciales.
+        buying_description: Robin no publica sus planes, tarifas por usuario ni precio de partida. Booking tiene un precio público y puedes empezar por tu cuenta.
         buying_steps:
-          title: Buying Robin
-          contact_form: Fill in the contact form
-          sales_team: Talk to the sales team
-          quote: Get a quote for your organization
-          sign: Sign an annual subscription
-        pricing_eyebrow: Robin & TRMNL Booking Cost Comparison
-        pricing_title: Know the price before you buy.
-        pricing_description: Robin gives a price only after a sales call. TRMNL bills each room once, however many screens show it.
+          title: Cómo contratar Robin
+          contact_form: Rellena el formulario de contacto
+          sales_team: Habla con el equipo comercial
+          quote: Pide un presupuesto para tu empresa
+          sign: Firma una suscripción anual
+        pricing_eyebrow: Cuánto cuestan Robin y TRMNL Booking
+        pricing_title: Conoce el precio antes de comprar.
+        pricing_description: Robin te da un precio después de una llamada comercial. TRMNL solo te cobra una vez por cada sala, salga en las pantallas que salga.
         price_lines:
-          no_prices: 'Robin publishes no prices: no plans, per-user rates or starting price.'
-          contact_form: Its pricing page is a contact form. The sales team sends a quote.
-          billing: Subscriptions are billed annually.
-          no_hardware: Robin sells no hardware. Room displays are a separate purchase.
-        facts_retrieved: Robin facts retrieved from their website on %{date}.
-        unknown: Unknown
-        robin_cost_note: 'Robin: no public price, so a quote from Robin''s sales team is the only way to fill in this column.'
-        billing_note: Annual billing, over 36 months, before tax and shipping.
-        trade_in_description: Your room calendars stay in Google or Microsoft, so there is no data to move. Run Booking next to Robin, and we’ll cover the rest of your contract.
-        disclaimer_sources: We sell TRMNL. Robin facts on this page come from Robin's public site, checked on %{date}.
-        disclaimer_trademark: Robin is a trademark of its owner. TRMNL is not affiliated with Robin.
-        og_description: 'Compare Robin''s workplace platform with TRMNL Booking: live room schedules and QR walk-up booking for teams of any size, on TRMNL ePaper or a screen you already own.'
+          no_prices: "Robin no publica sus precios: ni planes, ni tarifas por usuario, ni precio de partida."
+          contact_form: Su página de precios es un formulario de contacto. El equipo comercial te envía un presupuesto.
+          billing: Las suscripciones se facturan anualmente.
+          no_hardware: Robin no vende dispositivos. Las pantallas de sala se compran aparte.
+        facts_retrieved: Datos de Robin consultados en su web el %{date}.
+        unknown: Sin datos
+        robin_cost_note: "Robin: no publica sus precios. Para completar esta columna hace falta un presupuesto de su equipo comercial."
+        billing_note: Pago anual durante 36 meses, sin impuestos ni envío.
+        trade_in_description: Tus calendarios de sala siguen en Google o Microsoft, así que no tienes que migrar datos. Usa Booking junto a Robin y cubrimos lo que quede de tu contrato.
+        disclaimer_sources: Vendemos TRMNL. Los datos sobre Robin que aparecen aquí proceden de su web pública, consultada el %{date}.
+        disclaimer_trademark: Robin es una marca de su titular. TRMNL no está afiliada a Robin.
+        og_description: "Compara la plataforma de Robin con TRMNL Booking: horarios en directo y reservas por QR en la puerta para equipos de cualquier tamaño, en una pantalla ePaper de TRMNL o en una que ya tengas."
         faq:
           public_price:
-            question: Do I need to talk to sales to get a price?
-            answer: No. Booking is $%{price} a month, or $%{annual_price} a year, for each bookable resource shown on a screen. Sign up online and start with a %{trial_days}-day free trial.
+            question: ¿Tengo que hablar con ventas para saber el precio?
+            answer: No. Booking cuesta $%{price} al mes o $%{annual_price} al año por cada recurso reservable que muestres en pantalla. Date de alta online y prueba gratis durante %{trial_days} días.
           monthly:
-            question: Can I pay month to month?
-            answer: Yes. Pay monthly or yearly, with no contract. A room on several displays is billed once.
+            question: ¿Puedo pagar mes a mes?
+            answer: Sí. Paga al mes o al año, sin contrato. Una sala en varias pantallas se factura una sola vez.
           team_size:
-            question: Is Booking only for large companies?
-            answer: No. There is no minimum team size. Start with one room, and add more when you need them.
+            question: ¿Booking es solo para grandes empresas?
+            answer: No. No hay un tamaño mínimo de equipo. Empieza con una sala y añade más cuando te hagan falta.
           displays:
-            question: Do I have to buy displays separately?
-            answer: No. Open any room or collection at its own private URL in a browser, on a tablet, TV or LCD screen. TRMNL ePaper is optional, and a one-time purchase if you want it.
+            question: ¿Tengo que comprar pantallas aparte?
+            answer: No. Abre la URL privada de cualquier sala o colección en el navegador de una tablet, TV o pantalla LCD. Las pantallas ePaper de TRMNL son opcionales y solo las pagas una vez.
           switch:
-            question: Can I switch from Robin without moving data?
-            answer: Yes. Booking reads the same Google or Microsoft room calendars, so your bookings stay where they are. You can run both until your Robin contract ends.
+            question: ¿Puedo pasar de Robin a Booking sin migrar datos?
+            answer: Sí. Booking lee los mismos calendarios de sala de Google o Microsoft, así que tus reservas se quedan donde están. Puedes usar los dos hasta que termine tu contrato con Robin.
           calendars:
-            question: Which calendars work?
-            answer: Google (personal accounts and Workspace), Microsoft (Outlook, Exchange Online rooms and Microsoft Places workspaces) and any iCal feed.
+            question: ¿Qué calendarios son compatibles?
+            answer: Google (cuentas personales y Workspace), Microsoft (Outlook, salas de Exchange Online y espacios de trabajo de Microsoft Places) y cualquier calendario iCal.
           visitor_booking:
-            question: Can visitors book a room?
-            answer: Anyone who scans the QR code on the display can book from their phone, with no TRMNL account or app. The booking goes straight into your calendar.
+            question: ¿Pueden los visitantes reservar una sala?
+            answer: Cualquiera puede escanear el código QR de la pantalla y reservar desde su móvil, sin cuenta de TRMNL ni app. La reserva va directamente a tu calendario.
       tablet_alternative:
         meta_title: iPad & Android Tablet Alternative for Meeting Room Displays
         eyebrow: iPad vs. Android tablet vs. ePaper
