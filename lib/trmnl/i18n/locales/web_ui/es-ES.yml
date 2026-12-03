@@ -3337,29 +3337,29 @@ es-ES:
         og_description: TRMNL Booking is $%{price} a room a month, with unlimited displays, no contracts and a %{trial_days}-day free trial.
         faq:
           trial:
-            question: Can I try Booking before I pay?
-            answer: 'Yes. Installing Booking and connecting your calendars costs nothing. Your %{trial_days}-day free trial starts when you put your first room on a screen: we ask for a card then, and charge nothing until the trial ends. Cancel before then and you pay nothing.'
+            question: ¿Puedo probar Booking antes de pagar?
+            answer: "Sí. Instalar Booking y conectar tus calendarios es gratis. La prueba gratis de %{trial_days} días empieza al poner tu primera sala en pantalla. Te pedimos una tarjeta en ese momento, pero no te cobramos hasta que termine la prueba. Si cancelas antes, no pagas nada."
           minimum_rooms:
-            question: Is there a minimum number of rooms?
-            answer: No. Start with one room on one screen. There is no minimum team size and no minimum term.
+            question: ¿Hay un mínimo de salas?
+            answer: No. Empieza con una sala y una pantalla. Sin mínimo de personas ni permanencia.
           display_limit:
-            question: Is there a limit on displays?
-            answer: 'No. Show a room on as many screens as you like: TRMNL ePaper at the door, tablets, TVs and hallway screens. A room counts once, however many screens show it.'
+            question: ¿Hay un límite de pantallas?
+            answer: "No. Muestra una sala en todas las pantallas que quieras: pantallas ePaper de TRMNL en la puerta, tablets, TVs y pantallas de pasillo. Cada sala cuenta una sola vez, uses las pantallas que uses."
           screen_updates:
-            question: How often do the screens update?
-            answer: In a browser, within a minute. On a TRMNL, we redraw each room every five minutes, and the screen also changes when a meeting starts or ends.
+            question: ¿Cada cuánto se actualizan las pantallas?
+            answer: En el navegador, en un minuto como máximo. En un TRMNL, la pantalla de cada sala se actualiza cada cinco minutos y también al empezar o terminar una reunión.
           volume_discounts:
-            question: Do you offer volume discounts?
-            answer: 'Booking costs the same for every room: $%{price} a month, or $%{annual_price} a year. TRMNL displays cost less from %{minimum} devices, and less again as you buy more.'
+            question: ¿Hay descuentos por volumen?
+            answer: "Booking cuesta lo mismo para todas las salas: $%{price} al mes o $%{annual_price} al año. Las pantallas TRMNL salen más baratas a partir de %{minimum} dispositivos. Cuantas más compres, menos pagas por unidad."
           cancel:
-            question: Can I cancel at any time?
-            answer: Yes. There is no contract and no cancellation fee. When you uninstall Booking, your subscription ends with the period you paid for.
+            question: ¿Puedo cancelar en cualquier momento?
+            answer: Sí. Sin contrato ni cargos de cancelación. Si desinstalas Booking, la suscripción termina al final del periodo que ya has pagado.
           room_definition:
-            question: What counts as a room?
-            answer: 'Any calendar you show on a screen: a meeting room, a desk, a parking space or a vehicle. A calendar you connect but do not show costs nothing.'
+            question: ¿Qué cuenta como una sala?
+            answer: "Cualquier calendario que pongas en pantalla: una sala de reuniones, un escritorio, una plaza de aparcamiento o un vehículo. Si conectas un calendario pero no lo pones en pantalla, no pagas por él."
           hardware:
-            question: Do I need TRMNL hardware?
-            answer: No. Booking also runs on tablets, TVs and any screen with a browser. TRMNL ePaper is a one-time purchase, if you want it.
+            question: ¿Necesito un dispositivo TRMNL?
+            answer: No. Booking también funciona en tablets, TVs y cualquier pantalla con navegador. Si quieres una pantalla ePaper de TRMNL, solo la pagas una vez.
       partners:
         partner_type: 'Partner type: %{type}'
         partner_type_prompt: 'Partner type (AV integrator, MSP, furniture dealer, other):'
