@@ -5609,92 +5609,92 @@ es-ES:
         volume_pricing_description: "%{minimum}+ MOQ from %{price}/unit. Competitive margins with non-competitive DTC pricing."
       og_description: Deploy ePaper displays across your organization. One-time purchase, lifetime cloud access, no monthly fees. Volume pricing from %{price}/device.
     og:
-      buy: Buy TRMNL OG — $139
+      buy: Comprar TRMNL OG · $139
       colors:
-        black: Black
-        clear: Clear
-        faux_wood: Faux Wood
-        gray: Gray
-        limited_edition: Limited Edition ($149-154)
+        black: Negro
+        clear: Transparente
+        faux_wood: Imitación madera
+        gray: Gris
+        limited_edition: Edición limitada ($149-154)
         sage: Sage
-        standard: Standard ($139)
-        title: Choose your color
-        white: White
+        standard: Estándar ($139)
+        title: Elige el color
+        white: Blanco
       comparison:
-        body: TRMNL X is our larger 10.3" display with 16 grayscale shades, 5GHz Wi-Fi, waterproofing, and gesture controls. If you need a bigger screen for a kitchen, hallway, or shared space, X might be the better fit.
-        compare: Compare OG and X
-        title: Wondering about TRMNL X?
-      cover_alt: TRMNL for Business
+        body: "TRMNL X es nuestro modelo de mayor tamaño: pantalla de 10,3 pulgadas, 16 tonos de gris, Wi-Fi de 5 GHz, resistencia al agua y control por gestos. Si buscas una pantalla más grande para la cocina, un pasillo o un espacio compartido, puede que TRMNL X te encaje mejor."
+        compare: Comparar OG y X
+        title: ¿Estás pensando en el TRMNL X?
+      cover_alt: TRMNL para empresas
       faq:
-        backlight_answer: No, OG doesn't have a backlight. It relies on ambient light like a printed page.
-        backlight_question: Is there a backlight for dark rooms?
-        fridge_answer: OG has a wall-mount hole but no built-in magnets. You can use adhesive magnetic strips or 3D-printed magnetic mounts (community designs available).
-        fridge_question: Can I mount OG on my fridge?
-        setup_answer: Most people are up and running in 10-15 minutes. The web dashboard walks you through connecting to Wi-Fi and choosing your first plugins.
-        setup_question: How long does setup take?
-        title: Frequently Asked Questions
-        wifi_answer: No, OG connects via 2.4GHz Wi-Fi only. If you need 5GHz, consider TRMNL X.
-        wifi_question: Does OG work with 5GHz Wi-Fi?
-      hero_description: TRMNL OG is a 7.5" ambient display that keeps you informed without taking over your workspace. Charge it every 4-5 months. Set it and forget it.
-      hero_title: The compact ePaper display for your desk.
-      meta_title: TRMNL OG | The Compact ePaper Display for Your Desk
+        backlight_answer: No, el OG no tiene retroiluminación. Aprovecha la luz ambiente, como una página impresa.
+        backlight_question: ¿Tiene retroiluminación para habitaciones oscuras?
+        fridge_answer: El OG tiene un orificio para colgarlo de la pared, pero no lleva imanes. Puedes usar tiras magnéticas adhesivas o un soporte magnético impreso en 3D. La comunidad comparte sus diseños.
+        fridge_question: ¿Puedo poner el OG en la nevera?
+        setup_answer: Casi todo el mundo lo tiene listo en 10-15 minutos. El panel web te guía para conectarlo al Wi-Fi y elegir tus primeros plugins.
+        setup_question: ¿Cuánto se tarda en configurarlo?
+        title: Preguntas frecuentes
+        wifi_answer: No, el OG solo se conecta a redes Wi-Fi de 2,4 GHz. Si necesitas 5 GHz, echa un vistazo al TRMNL X.
+        wifi_question: ¿Funciona el OG con Wi-Fi de 5 GHz?
+      hero_description: TRMNL OG es una pantalla ambiental de 7,5 pulgadas que te mantiene al día sin invadir tu escritorio. Cárgala cada 4-5 meses. Configúrala y olvídate.
+      hero_title: La pantalla ePaper compacta para tu escritorio.
+      meta_title: TRMNL OG | La pantalla ePaper compacta para tu escritorio
       pricing:
-        battery_upgrade: Battery upgrade (6+ months)
-        developer_license: Developer License (optional)
-        limited_edition: TRMNL OG Limited Edition
-        no_subscription_html: <strong class="font-medium">No subscription fees. Ever.</strong> All first-party plugins are free forever.
-        one_time: "%{price} one-time"
-        standard: TRMNL OG (Black / White / Clear)
-        title: Pricing
+        battery_upgrade: Batería de mayor capacidad (6 meses o más)
+        developer_license: Licencia de desarrollo (opcional)
+        limited_edition: TRMNL OG de edición limitada
+        no_subscription_html: <strong class="font-medium">Sin cuotas de suscripción. Nunca.</strong> Los plugins oficiales son gratis para siempre.
+        one_time: "%{price} en un solo pago"
+        standard: TRMNL OG (negro / blanco / transparente)
+        title: Precios
       specs:
-        battery: Battery
-        battery_value: 1,800 mAh (about 4 months) / 2,500 mAh upgrade (about 5 months), at a 15-minute refresh
-        build: Build
-        build_value: Premium soft-touch ABS plastic, chrome-plated steel kickstand
-        charging: Charging
-        connectivity: Connectivity
-        dimensions: Dimensions
-        display: Display
-        display_value: 7.5" ePaper, 800 × 480 pixels, 4 grayscale shades
-        mounting: Mounting
-        mounting_value: Built-in kickstand, wall-mount hole
-        refresh: Refresh
-        refresh_value: Configurable intervals (minimum 5 minutes)
-        title: Specifications
-        weight: Weight
-        weight_value: 165 grams (5.8 oz)
+        battery: Batería
+        battery_value: 1.800 mAh (unos 4 meses) / batería ampliada de 2.500 mAh (unos 5 meses), con actualizaciones cada 15 minutos
+        build: Materiales
+        build_value: Plástico ABS de tacto suave y alta calidad, con soporte de acero cromado
+        charging: Carga
+        connectivity: Conectividad
+        dimensions: Dimensiones
+        display: Pantalla
+        display_value: ePaper de 7,5 pulgadas, 800 × 480 píxeles, 4 tonos de gris
+        mounting: Montaje
+        mounting_value: Soporte integrado y orificio para colgarlo en la pared
+        refresh: Actualización
+        refresh_value: Intervalos configurables (mínimo 5 minutos)
+        title: Especificaciones
+        weight: Peso
+        weight_value: 165 gramos (5,8 oz)
       use_cases:
-        desk_companion: Desk companion
-        desk_companion_body: Stocks, news, or a rotating photo album while you work.
-        developer_tool: Developer tool
-        developer_tool_body: GitHub stats, build status, or custom API integrations.
-        image_placeholder: Image placeholder
-        minimalist_display: Minimalist display
-        minimalist_display_body: A single piece of information—today's date, a quote, a countdown.
-        personal_dashboard: Personal dashboard
-        personal_dashboard_body: Calendar, to-dos, weather at a glance. No opening apps.
-        title: How people use OG
+        desk_companion: En tu escritorio
+        desk_companion_body: Cotizaciones, noticias o un álbum de fotos que va cambiando mientras trabajas.
+        developer_tool: Para desarrollar
+        developer_tool_body: Estadísticas de GitHub, estado de las compilaciones o integraciones personalizadas con API.
+        image_placeholder: Espacio reservado para la imagen
+        minimalist_display: Pantalla minimalista
+        minimalist_display_body: "Una sola cosa: la fecha de hoy, una cita o una cuenta atrás."
+        personal_dashboard: Panel personal
+        personal_dashboard_body: Calendario, tareas y tiempo de un vistazo. Sin abrir apps.
+        title: Así se usa el OG
       whats_included:
-        available_separately: Available separately
-        case_opener: Case opener tool
-        device: TRMNL OG device
-        microfiber_cloth: Microfiber cloth
-        screen_protector: Screen protector
-        title: In the box
-        usb_cable: USB-C cable
+        available_separately: Disponible por separado
+        case_opener: Herramienta para abrir la carcasa
+        device: Dispositivo TRMNL OG
+        microfiber_cloth: Paño de microfibra
+        screen_protector: Protector de pantalla
+        title: Qué viene en la caja
+        usb_cable: Cable USB-C
       why_og:
-        battery: 4-5 month battery life
-        battery_body: Charge it twice a year
-        body: TRMNL OG was designed to sit on your desk without demanding attention or space. At 6.7" × 4.5", it's smaller than a paperback. The built-in metal kickstand props it up at the perfect angle. The wall-mount hole lets you hang it if desk space is tight.
-        compact: Compact and unobtrusive
-        compact_body: Fits anywhere without taking over
-        no_subscription: No subscription
-        no_subscription_body: One price, forever
+        battery: 4-5 meses de batería
+        battery_body: Cárgalo dos veces al año
+        body: TRMNL OG está pensado para tu escritorio, sin llamar la atención ni ocupar espacio. Mide 6,7 × 4,5 pulgadas, menos que un libro de bolsillo. El soporte metálico integrado lo deja en el ángulo justo. Si te falta sitio, puedes colgarlo de la pared.
+        compact: Compacto y discreto
+        compact_body: Cabe en cualquier sitio sin estorbar
+        no_subscription: Sin suscripción
+        no_subscription_body: Un solo pago, para siempre
         plugins: "%{plugin_count}+ plugins"
-        plugins_body: Calendar, weather, news, photos, and more
-        readability: ePaper readability
-        readability_body: Crisp in any lighting, easy on eyes
-        title: Small footprint. Big clarity.
+        plugins_body: Calendario, tiempo, noticias, fotos y más
+        readability: Una pantalla fácil de leer
+        readability_body: ePaper nítido con cualquier luz, agradable a la vista
+        title: Ocupa poco. Se lee de un vistazo.
     og_spec:
       meta_description: Review the display, power, connectivity, and physical specifications for %{name}.
       meta_title: "%{name} Technical Specifications"
