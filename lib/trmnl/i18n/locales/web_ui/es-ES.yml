@@ -3118,8 +3118,8 @@ es-ES:
         stale: Los datos del calendario llevan retraso. Reintentando…
         unavailable: Esta pantalla ya no está disponible.
       pricing:
-        billing_period: Periodo de facturación
-        annual_saving: Ahorra %{amount} por sala con la facturación anual
+        billing_period: Facturación
+        annual_saving: Ahorra %{amount} / sala con pago anual
         included: Incluido
         calendars: Tus calendarios
         calendars_hint: Todos los calendarios funcionan y cuestan lo mismo. Combínalos como quieras.
@@ -3133,15 +3133,15 @@ es-ES:
           envoy: Envoy vs. TRMNL
           tablets: Tabletas frente a TRMNL
         features:
-          room_status: Estado de las salas en tiempo real, que cambia cuando comienza o termina una reunión
-          walk_up_booking: Reservas al momento mediante código QR desde cualquier móvil
-          branding: Tu logotipo y los nombres de las salas en cada pantalla
+          room_status: El estado de cada sala se actualiza al empezar o terminar una reunión
+          walk_up_booking: Reserva al llegar con un código QR, desde cualquier móvil
+          branding: Tu logotipo y los nombres de tus salas en cada pantalla
           collections: Pantallas de pasillo que muestran varias salas a la vez
-          virtual_displays: Pantallas virtuales en las tabletas y televisores que ya tienes
-          monitoring: Niveles de batería y avisos por correo si un calendario deja de sincronizarse
-          setup: Configúralo tú mismo en unos minutos
-          support: Soporte por correo con personas reales
-          updates: Nuevas funciones a medida que las publicamos
+          virtual_displays: Pantallas virtuales en las tablets y TVs que ya tienes
+          monitoring: Nivel de batería y un aviso por correo si un calendario deja de sincronizarse
+          setup: Configúralo tú mismo en minutos
+          support: Te atienden personas de verdad por correo
+          updates: Nuevas funciones en cuanto salen
           room_changes: Añade o quita salas cuando quieras
         comparison_period: 10 salas durante 3 años, con facturación anual
         saves: Ahorra %{amount} con TRMNL
@@ -3285,11 +3285,11 @@ es-ES:
         setup_quote: "«Creo que tardé 10 minutos en configurar todo sin mirar la docu. Fue muy fácil y no tuve ninguna complicación. Las colecciones son intuitivas y geniales»."
         code_orange_quote: "«TRMNL tiene el equilibrio justo: es lo bastante abierto para trastear y no tenemos que encargarnos de gestionarlo»."
         talk_to_us: Contáctanos
-        start_free_trial: Start free trial
+        start_free_trial: Empezar la prueba gratis
         virtual_device_html: ¿No tienes TRMNL? %{link}.
         virtual_device_link: Empieza con un dispositivo virtual gratis
         monthly: Mensual
-        yearly: Yearly
+        yearly: Anual
         years:
           one: "%{count} año"
           other: "%{count} años"
@@ -3590,23 +3590,23 @@ es-ES:
             submit_label: Upload invoice
             thanks: We’ll check your invoice and set up your free months.
       plans:
-        trial_calendars: Connect the calendars you use today
-        trial_screens: Show rooms on a TRMNL, a tablet or a TV
-        trial_cancel: Cancel within %{days} days and pay nothing
-        eyebrow: One plan
-        per_room_month: "/ room / month"
-        per_room_year: "/ room / year"
-        saving: "%{amount} off"
-        unlimited_displays: Unlimited displays. Expand without increasing software costs.
-        platform_fee: Platform fee
-        per_display_fee: Per-display fee
-        calendar_connections: Calendar connections
-        get_started: Get started
-        trial_eyebrow: Free trial
+        trial_calendars: Conecta los calendarios que ya usas
+        trial_screens: Muestra tus salas en un TRMNL, una tablet o una TV
+        trial_cancel: Cancela en los primeros %{days} días y no pagarás nada
+        eyebrow: Un plan
+        per_room_month: "/ sala / mes"
+        per_room_year: "/ sala / año"
+        saving: "%{amount} de descuento"
+        unlimited_displays: Pantallas ilimitadas. Expande sin pagar extra por software.
+        platform_fee: Cuota de plataforma
+        per_display_fee: Cuota por pantalla
+        calendar_connections: Conexiones de calendario
+        get_started: Empezar
+        trial_eyebrow: Prueba gratis
         trial_length:
-          one: for %{count} day
-          other: for %{count} days
-        trial_description: Try every feature on your own rooms before you pay.
+          one: por %{count} día
+          other: por %{count} días
+        trial_description: Prueba todas las funciones en tus propias salas antes de pagar.
       pricing_calculator:
         resources_title: Recursos reservables
         resources_description: Salas de reuniones, zonas para reuniones rápidas, vehículos, plazas de aparcamiento, equipos y servicios. Si puedes organizarlo con tu calendario, puedes reservarlo y mostrarlo con TRMNL.
