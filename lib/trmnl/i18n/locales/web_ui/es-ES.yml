@@ -221,8 +221,8 @@ es-ES:
       stopped_emails_off_for: 'Activados para todos los plugins y mashups excepto:'
       api_key_revoke_confirm: "¿Revocar esta clave? Todo lo que dependa de ella dejará de funcionar."
       api_key_generate: Generate
-      offer_emails: Special offers
-      offer_emails_hint: Learn more about TRMNL hardware and services.
+      offer_emails: "Ofertas especiales"
+      offer_emails_hint: "Conoce mejor los dispositivos y servicios de TRMNL."
     update:
       success: Perfil actualizado correctamente
     reset_api_key:
@@ -356,24 +356,24 @@ es-ES:
       title: Lista de reproducción
       cta: Editar lista de reproducción
       pieces_of_content_displayed: Contenido mostrado
-      needs_configuration: Needs configuration
+      needs_configuration: "Por configurar"
       waiting_on_you:
-        one: 1 waiting on you
-        other: "%{count} waiting on you"
-      more_waiting: "+%{count} more"
+        one: "1 por configurar"
+        other: "%{count} por configurar"
+      more_waiting: "+%{count} más"
     plugins:
       title: Plugins
       cta: Ir a Plugins
       recently_published: Publicados recientemente
       connected_count: 'Plugins conectados: %{count}'
       feed_link: Canal RSS de nuevos plugins
-      ask_trmy: Not sure where to start? Let trmy help.
-      something_else: Something else…
+      ask_trmy: "¿No sabes por dónde empezar? Pregunta a trmy."
+      something_else: "Otra cosa…"
     shop:
       title: Tienda
       another_trmnl: "¿Necesitas otro TRMNL?"
-      gift_card: TRMNL gift card
-      gift_heading: Know anyone who'd love a TRMNL?
+      gift_card: "Tarjeta regalo de TRMNL"
+      gift_heading: "¿Conoces a alguien que quiera un TRMNL?"
     time_saved:
       title: Tiempo ahorrado
     discover_callout:
@@ -383,7 +383,7 @@ es-ES:
       afternoon_salutation: "¡Buenas tardes,"
       evening_salutation: "¡Buenas noches,"
     playlist_setup_progress:
-      configure: Configure
+      configure: "Configurar"
       configured_count: "%{configured} of %{total} configured"
       eyebrow: Playlist configuration
       needs_configuration: Needs configuration
@@ -847,19 +847,19 @@ es-ES:
             label: Not sure yet
             sub: Decide later
       rhythm:
-        eyebrow: Rhythm
-        text: When are you most alive?
-        sub: Morning people want the day laid out. Night owls want tomorrow already.
+        eyebrow: "Ritmo diario"
+        text: "¿Cuándo tienes más energía?"
+        sub: "Si madrugas, quieres saber qué te espera hoy. Si trasnochas, ya estás pensando en mañana."
         options:
           early_bird:
-            label: Early Bird
-            sub: Up before 7
+            label: "Madrugo"
+            sub: "En pie antes de las 7"
           night_owl:
-            label: Night Owl
-            sub: After midnight
+            label: "Trasnocho"
+            sub: "Después de medianoche"
           in_between:
-            label: Somewhere in between
-            sub: Balanced
+            label: "Algo intermedio"
+            sub: "Horario equilibrado"
       interests:
         eyebrow: Interests
         text: Pick everything that sounds like you.
@@ -954,7 +954,7 @@ es-ES:
     show:
       title: Discover Your Perfect TRMNL Setup
       step: Step
-      next: Next
+      next: "Siguiente"
       queue_error_title: We could not build the queue
       queue_error_message: Your answers are still here. Give it another try, or step back and tweak the setup.
       try_again: Try again
@@ -8283,9 +8283,9 @@ es-ES:
       today: Today
       earlier: Earlier
     composer:
-      label: Message
-      placeholder: Message trmy
-      send: Send
+      label: "Mensaje"
+      placeholder: "Escribe a trmy"
+      send: "Enviar"
       used_up:
         one: You've used today's free trmy messages. They come back in about an hour, or add AI credit to keep going now.
         other: You've used today's free trmy messages. They come back in about %{count} hours, or add AI credit to keep going now.
