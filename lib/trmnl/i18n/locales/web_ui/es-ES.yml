@@ -2305,9 +2305,9 @@ es-ES:
       recipe_degraded: Receta con problemas
       recipe_erroring: Receta detenida
       fork: Fork
-      instance: Instance %{id}
-      read_only: Read Only
-      recipe_master: Recipe Master
+      instance: Instancia %{id}
+      read_only: Solo lectura
+      recipe_master: Receta original
     api_endpoint_picker:
       adapted_from: Adaptado de
       api_page_html: Página de la API &rarr;
@@ -2318,8 +2318,8 @@ es-ES:
       outdated_warning: Puede que algunos endpoints estén desactualizados o requieran registrarse.
       search_placeholder: Buscar API (p. ej., tiempo, criptomonedas, noticias)…
     descriptions:
-      example: 'Example: %{example}'
-      more_options: "+ %{count} more"
+      example: "Ejemplo: %{example}"
+      more_options: "+ %{count} más"
     featured_image:
       description: Para el catálogo y las páginas de recetas.
       generate: Generar vista previa para el catálogo
@@ -2329,13 +2329,13 @@ es-ES:
       plugin_label: Imagen destacada del plugin
       remove_confirm: ¿Quitar la imagen destacada?
     featured_images:
-      generating: Generating marketplace preview…
+      generating: Generando vista previa para el catálogo…
       remove_featured_image:
-        error: Something went wrong removing the featured image.
-        nothing_to_remove: No featured image to remove.
-        success: Featured image removed.
+        error: No se ha podido quitar la imagen destacada.
+        nothing_to_remove: No hay ninguna imagen destacada que quitar.
+        success: Se ha quitado la imagen destacada.
       set_plugin_featured_image:
-        forbidden: You don't have permission to set the featured image for this plugin.
+        forbidden: No tienes permiso para cambiar la imagen destacada de este plugin.
     field:
       clear_location: Borrar ubicación
       import_selected: Importar selección
@@ -2362,14 +2362,14 @@ es-ES:
       destroy:
         success: Se ha revocado la clave de MCP.
     missing_markup_banner:
-      add_markup: Add markup
-      message: No layout yet — this plugin won't display until you add markup.
+      add_markup: Añadir markup
+      message: Aún no hay diseño. El plugin no se mostrará hasta que añadas el markup.
     multi_string_field:
-      add_another: Add another
-      add_another_label: Add another %{field} input
-      help: Enter values one per line. Commas are not allowed in individual values.
-      inputs_label: "%{field} inputs"
-      remove_input: Remove this input
+      add_another: Añadir otro
+      add_another_label: Añadir otro valor a %{field}
+      help: Introduce un valor por línea. Los valores no pueden contener comas.
+      inputs_label: "Valores de %{field}"
+      remove_input: Quitar este valor
     oauth_cards:
       authorize_with_account: Pulsa el botón de abajo para autorizar el acceso con tu cuenta.
       configuration_incomplete: Configuración de OAuth incompleta
@@ -2407,12 +2407,12 @@ es-ES:
     redirect:
       authorization_failed: Ha fallado la autorización. Vuelve a intentar conectar la cuenta.
     reset_health:
-      success: Plugin health reset successfully.
+      success: Se ha restablecido el estado del plugin.
     setting_field:
-      enable: Enable
-      loading: Loading...
-      yaml_valid: YAML looks good.
-      source_plugin_missing_html: Add %{link} first, then pick it here.
+      enable: Activar
+      loading: Cargando…
+      yaml_valid: El YAML es válido.
+      source_plugin_missing_html: Añade primero %{link} y luego selecciónalo aquí.
     recipe_source:
       changed_since_copy: La receta ha cambiado desde que la copiaste.
       differs_from_recipe: Tu copia es distinta de la receta.
@@ -2452,7 +2452,7 @@ es-ES:
         tidbyt_canvas: Lienzo de Tidbyt
         vestaboard_canvas: Lienzo de Vestaboard
     wall_picture:
-      share: Compartir en una pared
+      share: Compartir como foto
       hint: Crea una página pública que muestre esta pantalla en un TRMNL colgado en una pared. Puedes compartirla donde quieras.
       confirm_button: Crear página pública
       confirm: Se creará una página pública con esta pantalla. Cualquiera que tenga el enlace podrá verla y los buscadores podrán indexarla.

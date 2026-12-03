@@ -85,6 +85,7 @@
 - markups.visual_editor.variables
 - playlist_items.playlist_item.mashup
 - plugin_recipes.show.strategies.webhook
+- plugin_settings.row.fork
 - renders.notion.error_title_short
 - renders.place_of_the_day.square_km
 - signage.show.platforms.android_tv
