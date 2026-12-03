@@ -3410,16 +3410,16 @@ es-ES:
           mount_description: Comprueba que las pantallas se actualizan, que el Wi-Fi funciona y que el horario es correcto. Aclara quién se encarga de cada cosa.
           review_title: Revisar y ampliar
           review_description: Evalúa el esfuerzo de instalación y recoge opiniones de los usuarios. Después, planifica qué salas o sedes incorporar.
-        hero_desktop_alt: TRMNL ePaper room schedule display mounted outside an office meeting room
-        hero_mobile_alt: TRMNL ePaper room schedule display and the booking screen on a phone
+        hero_desktop_alt: Pantalla ePaper de TRMNL con el horario de una sala de reuniones, instalada junto a la puerta.
+        hero_mobile_alt: Pantalla ePaper de TRMNL con el horario de la sala y pantalla de reservas en un móvil.
         become_partner: Hazte partner
         book_demo: Reserva una demo en directo
         opportunity_eyebrow: La oportunidad
-        offer_eyebrow: Your offer
-        offer_title: What you sell, and who does what.
+        offer_eyebrow: Tu oferta
+        offer_title: Qué vendes y quién hace qué.
         public_pricing: Ver los precios de Booking
-        bundle: Bundle
-        who_does_what: Who does what
+        bundle: Qué incluye
+        who_does_what: Quién hace qué
         audiences_eyebrow: Para quién es
         audiences_title: Encaja en los proyectos que ya ofreces.
         audiences_description: Integradores, proveedores IT y distribuidores de equipamiento de oficina pueden ofrecer Booking a sus clientes de distintas formas.
@@ -3450,7 +3450,7 @@ es-ES:
         talk_partnership: Hablemos de colaborar
         schedule_demo: Reservar una demo en Atlanta
         resources_label: Recursos para partners
-        all_partner_types: All partner types
+        all_partner_types: Todos los tipos de partner
         product_overview: Resumen del producto
         technical_overview: Resumen técnico
         contact: Contacto
@@ -3489,15 +3489,15 @@ es-ES:
             opportunity_answer: Tus clientes quieren ver de un vistazo el horario de la sala, con el calendario que ya usan. Una pantalla estándar que se instala sin cableado encaja en reformas de salas, mudanzas y servicios gestionados de oficina.
           integrators:
             name: Integradores AV y UC
-            partner_type: AV integrator
-            title: Meeting Room Displays for AV & UC Integrators
-            og_description: 'Add battery-powered ePaper room scheduling displays to your AV projects: no new power or network runs, on the customer''s Wi-Fi and their Google or Microsoft room calendars.'
-            eyebrow: For AV & UC integrators
-            headline: Add room scheduling to every AV project, without new cable runs.
-            subhead: Put a battery-powered ePaper schedule at each meeting room door. It connects straight to the customer's Wi-Fi and shows their Google or Microsoft room calendars, so a retrofit needs no new power or network run to the door.
-            opportunity_title: Retrofits shouldn't stall on a cable run.
-            opportunity_problem: A powered panel at the door can add an electrician, a low-voltage run and facilities sign-off to a room refresh. Finished walls, glass and leased offices make that harder.
-            opportunity_answer: A battery display lets you add scheduling to the room AV quote without a separate infrastructure job.
+            partner_type: Integrador AV
+            title: "Pantallas para salas de reuniones: integradores AV y UC"
+            og_description: "Añade pantallas ePaper con batería a tus proyectos AV. Muestran los horarios de sala de Google o Microsoft en el Wi-Fi del cliente, sin tender cables de corriente ni de red."
+            eyebrow: Para integradores AV y UC
+            headline: Añade reservas a tus proyectos AV sin tirar más cables.
+            subhead: Pon en cada puerta una pantalla ePaper con batería. Se conecta directamente al Wi-Fi del cliente y muestra sus calendarios de sala de Google o Microsoft. Así puedes renovar la sala sin llevar corriente ni cable de red hasta la puerta.
+            opportunity_title: Que un cable no frene una reforma.
+            opportunity_problem: Una pantalla con cable junto a la puerta puede obligarte a llamar a un electricista, tirar cableado de baja tensión y pedir el visto bueno de mantenimiento. Si hay cristaleras, paredes ya acabadas u oficinas de alquiler, se complica.
+            opportunity_answer: Con una pantalla a batería, puedes incluir las reservas de sala en el presupuesto AV sin hacer una obra aparte.
             outcome: Completa más proyectos de salas con un sistema de reservas que apenas requiere infraestructura, sobre todo en reformas y en salas con cristaleras o paredes ya acabadas.
             bundle: Equipos AV, pantallas de reservas, instalación y soporte de primer nivel.
             roles: Tú instalas y pones en marcha el sistema. El equipo IT del cliente aprueba el acceso a la red y al calendario. Nosotros atendemos las incidencias que nos derivas.
@@ -3505,15 +3505,15 @@ es-ES:
             model_description: Tú presupuestas los equipos y los servicios del proyecto. Nosotros damos soporte al producto y sus integraciones.
           services:
             name: MSP y proveedores IT
-            partner_type: MSP / IT service provider
-            title: Meeting Room Displays for MSPs & IT Service Providers
-            og_description: 'Add battery-powered ePaper meeting room displays to your managed services: WPA2-Enterprise Wi-Fi, Google Workspace and Microsoft 365 room calendars, and no MDM.'
-            eyebrow: For MSPs & IT service providers
-            headline: Add meeting-room displays to your managed services.
-            subhead: Your customers already trust you with their Wi-Fi and their Google Workspace or Microsoft 365. Booking puts their room calendars on battery-powered ePaper displays that join WPA2-Enterprise networks and need no MDM.
-            opportunity_title: A workplace product that fits the services you already run.
-            opportunity_problem: Room displays usually mean tablets to enroll, lock down and keep powered, or panels that need new cabling.
-            opportunity_answer: Booking displays connect straight to the network you manage and read the calendars you already administer, so they fit into your onboarding, provisioning and support.
+            partner_type: MSP / proveedor IT
+            title: "Pantallas para salas de reuniones: MSP y proveedores IT"
+            og_description: "Añade pantallas ePaper con batería a tus servicios gestionados. Compatibles con Wi-Fi WPA2-Enterprise y calendarios de sala de Google Workspace y Microsoft 365. Sin MDM."
+            eyebrow: Para MSP y proveedores IT
+            headline: Añade pantallas para salas a tus servicios gestionados.
+            subhead: Tus clientes ya confían en ti para gestionar su Wi-Fi y su Google Workspace o Microsoft 365. Booking muestra sus calendarios de sala en pantallas ePaper con batería que se conectan a redes WPA2-Enterprise y no necesitan MDM.
+            opportunity_title: Una pantalla para salas que encaja en los servicios que ya gestionas.
+            opportunity_problem: Poner pantallas en las salas suele implicar dar de alta tablets, restringir su uso y mantenerlas enchufadas, o tender cables para instalar paneles.
+            opportunity_answer: Las pantallas de Booking se conectan directamente a la red que gestionas y leen los calendarios que ya administras. Así encajan en tus procesos de alta, configuración y soporte.
             outcome: Suma un producto físico a tus servicios gestionados de Wi-Fi y calendarios.
             bundle: Pantallas, conexión a la red, configuración de calendarios y soporte gestionado opcional.
             roles: Tú te encargas de dar de alta los dispositivos y del soporte de nivel 1. Nosotros damos soporte de nivel 2 y 3.
@@ -3521,15 +3521,15 @@ es-ES:
             model_description: Combinas la instalación de las pantallas con un contrato de servicio o de soporte.
           workspace:
             name: Distribuidores de mobiliario y equipamiento
-            partner_type: Furniture / workplace dealer
-            title: Meeting Room Displays for Furniture & Workplace Dealers
-            og_description: Finish every meeting room you furnish with a battery-powered ePaper schedule at the door. No cabling work, and the calendar setup is a separate IT handoff.
-            eyebrow: For furniture & workplace dealers
-            headline: Finish every meeting room with a schedule at the door.
-            subhead: Add a battery-powered ePaper room display to each furniture or fit-out project. You sell and mount it, with no cabling work. The customer's IT team or an IT partner connects it to their calendars.
-            opportunity_title: A finished room should show when it's free.
-            opportunity_problem: New and redesigned meeting spaces open with no clear way to see who has the room, and a powered panel brings electricians and IT into your project.
-            opportunity_answer: A battery display goes up with the furniture. The digital setup is a separate handoff, so your team never manages network or calendar access.
+            partner_type: Distribuidor de mobiliario o equipamiento de oficina
+            title: "Pantallas para salas de reuniones: distribuidores de mobiliario y equipamiento"
+            og_description: Remata cada sala que amuebles con una pantalla ePaper con batería junto a la puerta. Sin cableado, y con la configuración del calendario a cargo del equipo IT.
+            eyebrow: Para distribuidores de mobiliario y equipamiento
+            headline: Remata cada sala con el horario a la entrada.
+            subhead: Añade una pantalla ePaper con batería a cada proyecto de mobiliario o acondicionamiento. Tú la vendes y la montas, sin tirar cables. El equipo IT del cliente o un partner IT la conecta a sus calendarios.
+            opportunity_title: Una sala lista para usar debería mostrar cuándo está libre.
+            opportunity_problem: En salas nuevas o renovadas no siempre queda claro quién las tiene reservadas. Con una pantalla con cable, además, tienes que contar con electricistas y con el equipo IT.
+            opportunity_answer: "La pantalla con batería se monta junto con el mobiliario. La configuración digital va aparte: tu equipo no tiene que gestionar el acceso a la red ni al calendario."
             outcome: Haz que las salas que amueblas o renuevas sean más fáciles de usar, sin gestionar el cableado.
             bundle: Mobiliario para salas, pantallas, montaje y traspaso al equipo IT.
             roles: Tú vendes y montas las pantallas. El equipo IT del cliente, un MSP o nosotros nos ocupamos de la configuración.
