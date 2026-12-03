@@ -848,11 +848,11 @@ es-ES:
             sub: "Decidir más tarde"
       rhythm:
         eyebrow: "Ritmo"
-        text: "¿Cuándo estás más viva?"
+        text: "¿A qué hora tienes más energía?"
         sub: "A quienes madrugan les gusta tener el día organizado. Los noctámbulos ya están pensando en mañana."
         options:
           early_bird:
-            label: "Pájaro temprano"
+            label: "Madrugador"
             sub: "Arriba antes de 7"
           night_owl:
             label: "Noctámbulo"
@@ -905,7 +905,7 @@ es-ES:
         sub: "Si es compartido, mantendremos contenido familiar y evitaremos los alimentos privados de forma predeterminada."
         options:
           just_me:
-            label: "Sólo yo."
+            label: "Solo yo"
             sub: "Configuración en solitario"
           family:
             label: "Familia"
@@ -1253,7 +1253,7 @@ es-ES:
         continue: "Continuar"
         convert_to_flex: "Convertirse en Flex"
         convert_to_grid: "Convertir en Grid"
-        copy: "Copiado"
+        copy: "Copiar"
         corner_radius: "Radio de las esquinas"
         could_not_load_template_details: "No podía cargar detalles de plantillas"
         could_not_load_templates: "No podía cargar plantillas"
@@ -1406,7 +1406,7 @@ es-ES:
         noscript: Noscript
         not_yet_saved: "Aún no se ha salvado"
         numeric_style: "Estilo numérico"
-        object_fit: "Objeto Fit"
+        object_fit: "Ajuste del objeto"
         'off': "Fuera."
         'on': 'On'
         on_background: "Sobre el fondo"
@@ -1580,7 +1580,7 @@ es-ES:
       view_api_key: "Ver la tecla API"
     preview:
       get_started_html: "Comenzar con %{link}. O seleccionar un ejemplo de inicio rápido arriba."
-      placeholder: "Su vista previa en vivo aparecerá aquí."
+      placeholder: "Aquí verás la vista previa en tiempo real."
       the_design_system: "el sistema de diseño"
       variables_below: "Las variables de plantilla se pueden encontrar a continuación."
     visual_editor_shortcuts:
@@ -1900,8 +1900,8 @@ es-ES:
       discover: Descubrir
       you_may_also_like: También te puede gustar
       browse_all_recipes: Explorar todas las recetas
-      build_for_other_users: "Construir para otros usuarios"
-      discover_picks: "¿No está seguro de qué añadir? Obtener las selecciones para %{device}"
+      build_for_other_users: "Crear plugins para otros usuarios"
+      discover_picks: "¿No sabes qué añadir? Descubre recomendaciones para %{device}"
     search:
       placeholder: Buscar plugins
     my:
@@ -1914,9 +1914,9 @@ es-ES:
         submit_for_review: Enviar a revisión
         client_secret: "Secreto del cliente"
       form:
-        featured_image: "Imagen Destacada"
-        featured_image_hint: "Instala este plugin, luego establece tu pantalla actual como la imagen ofrecida desde la página de configuración del plugin."
-        name_placeholder: "Programa de metro"
+        featured_image: "Imagen destacada"
+        featured_image_hint: "Instala el plugin y elige su pantalla actual como imagen destacada desde los ajustes del plugin."
+        name_placeholder: "Horarios del metro"
     new:
       title: Crear plugin
       tagline: Otros usuarios podrán instalar tu plugin.
@@ -1955,25 +1955,25 @@ es-ES:
       install_oauth_choice:
         back_to_recipe: "Volver a la receta"
         description: "Esta receta utiliza la autenticación OAuth. Elige cómo te gustaría configurarla."
-        inherit_oauth: "Utilice la aplicación OAuth de la receta"
-        inherit_oauth_hint: "Opción más fácil. El autor de la receta ha configurado una aplicación OAuth para usted. Sólo tendrá que autorizar el acceso con tu cuenta."
+        inherit_oauth: "Usar la aplicación OAuth de la receta"
+        inherit_oauth_hint: "Es la opción más sencilla. El autor de la receta ya ha configurado una aplicación OAuth. Solo tienes que autorizar el acceso con tu cuenta."
         install: "Instalar la receta"
-        meta_title: "Instalar %{name} - Configuración OAuth"
-        own_oauth: "Utilice mi propia aplicación OAuth"
-        own_oauth_hint: "Más control. Usted necesitará crear su propia aplicación OAuth e ingresar las credenciales del cliente usted mismo."
+        meta_title: "Instalar %{name}: configuración de OAuth"
+        own_oauth: "Usar mi propia aplicación OAuth"
+        own_oauth_hint: "Tendrás más control, pero tendrás que crear tu propia aplicación OAuth e introducir las credenciales del cliente."
         title: "Configuración OAuth"
       lint_warnings:
         continue: "Continuar"
-        description: "NOVED Automated hints — pueden estar equivocados, y un ser humano todavía repasa cuidadosamente todo:"
+        description: "⚠️ Son avisos automáticos y pueden equivocarse. Una persona de nuestro equipo revisará todo igualmente:"
         title: "Revisa estos avisos antes de publicar"
       recipe_lander:
         available_settings: "Ajustes disponibles"
-        fork_warning: "Forking hace una copia de esta receta que usted puede editar. Las actualizaciones del autor ya no llegan a su copia por tu cuenta: los ajustes de su plugin muestran cuando la receta cambia, y usted puede tomar los cambios de allí."
+        fork_warning: "Crear un fork te permite editar tu propia copia de la receta. Los cambios del autor ya no se aplicarán automáticamente. Cuando cambie la receta, verás un aviso en los ajustes de tu plugin y podrás incorporar sus cambios desde allí."
     show:
       full_view_not_available: "Vista completa no disponible"
-      half_horizontal_view_not_available: "Media vista horizontal no disponible"
-      half_vertical_view_not_available: "Media vista vertical no disponible"
-      quadrant_view_not_available: "Vista cuadrante no disponible"
+      half_horizontal_view_not_available: "Vista de media pantalla horizontal no disponible"
+      half_vertical_view_not_available: "Vista de media pantalla vertical no disponible"
+      quadrant_view_not_available: "Vista de un cuarto de pantalla no disponible"
   plugin_recipes:
     connected: Receta conectada
     connections:
@@ -2306,17 +2306,17 @@ es-ES:
       recipe_erroring: Receta detenida
       fork: "Crear un fork"
       instance: "Instancia %{id}"
-      read_only: "Leer sólo"
-      recipe_master: "Maestro de Recetas"
+      read_only: "Solo lectura"
+      recipe_master: "Receta original"
     api_endpoint_picker:
-      adapted_from: "Adaptado desde"
-      api_page_html: "API Página &rarr;"
+      adapted_from: "Adaptado de"
+      api_page_html: "Página de la API &rarr;"
       back_to_search_html: "&larr; Volver a la búsqueda"
-      browse: "Examine APIs de terceros"
+      browse: "Explorar API de terceros"
       docs_html: "Documentación &rarr;"
-      example_endpoints: "Ejemplo de puntos finales"
-      outdated_warning: "Algunos puntos finales pueden estar obsoletos o requerir registro."
-      search_placeholder: "Buscar APIs (por ejemplo, tiempo, cripto, noticias)..."
+      example_endpoints: "Endpoints de ejemplo"
+      outdated_warning: "Puede que algunos endpoints estén desactualizados o requieran registro."
+      search_placeholder: "Buscar API (p. ej., tiempo, criptomonedas, noticias)…"
     descriptions:
       example: "Ejemplo: %{example}"
       more_options: "+%{count} más"
@@ -2337,22 +2337,22 @@ es-ES:
       set_plugin_featured_image:
         forbidden: "Usted no tiene permiso para establecer la imagen ofrecida para este plugin."
     field:
-      clear_location: "Ubicación clara"
-      import_selected: "Importación seleccionada"
+      clear_location: "Borrar ubicación"
+      import_selected: "Importar selección"
       no_photos_selected: "Aún no se han seleccionado fotos."
       perform: "Ejecutar"
-      photos_expire_on: "Google comparte estas fotos hasta %{date}, entonces usted elige de nuevo."
-      photos_expired: "Google dejó de compartir estas fotos. Escogelas de nuevo para traerlas de vuelta."
+      photos_expire_on: "Google comparte estas fotos hasta el %{date}. Después tendrás que volver a elegirlas."
+      photos_expired: "Google ha dejado de compartir estas fotos. Vuelve a seleccionarlas para recuperarlas."
       photos_selected: "Fotos seleccionadas actualmente."
-      pick_photos: "Elija fotos"
-      save_first: "(Ahorra este plugin primero)"
-      save_first_to_pick_photos: "Guardar este plugin primero, luego elegir fotos."
-      save_first_to_reveal: "Guardar este plugin primero para revelar su %{field}."
-      secret_is_set: "El secreto está listo. Deja en blanco para mantener el valor actual."
-      select_or_search: "Selecciona o busque..."
+      pick_photos: "Elegir fotos"
+      save_first: "(Guarda antes el plugin)"
+      save_first_to_pick_photos: "Guarda el plugin antes de elegir fotos."
+      save_first_to_reveal: "Guarda primero el plugin para ver tu %{field}."
+      secret_is_set: "El secreto ya está configurado. Deja el campo en blanco para mantener el valor actual."
+      select_or_search: "Selecciona o busca…"
       show_password: "Mostrar contraseña"
       stored: "Almacenado: %{value}"
-      xhr_endpoint_oauth_gap_html: "Este desplegable utiliza <code>endpoint</code>, que funciona en el navegador y no puede enviar su OAuth token. Para llamar a un API autenticado, utilice un <code>remoto:</code>bloque en su lugar."
+      xhr_endpoint_oauth_gap_html: "Este desplegable usa <code>endpoint</code>, que se ejecuta en el navegador y no puede enviar tu token de OAuth. Para llamar a una API que requiere autenticación, usa un bloque <code>remote:</code>."
     google_photos:
       import_session:
         no_picked_media: "No se han encontrado medios para este período de sesiones"
@@ -2372,38 +2372,38 @@ es-ES:
       remove_input: "Retire esta entrada"
     oauth_cards:
       authorize_with_account: "Haz clic a continuación para autorizar el acceso con tu cuenta."
-      configuration_incomplete: "Configuración OAuth Incomplete"
-      configuration_incomplete_hint: "Llenar en el ID del cliente, Secreto del cliente, Autorización URL, y Token URL en las configuraciones anteriores para habilitar OAuth."
+      configuration_incomplete: "Configuración de OAuth incompleta"
+      configuration_incomplete_hint: "Para habilitar OAuth, indica arriba el ID y el secreto del cliente, la URL de autorización y la URL del token."
       connection_settings: "Ajustes de conexión"
-      connection_settings_hint: "Requerido por %{provider} para conectarse a tu cuenta específica."
-      credentials_configured: "Sus credenciales OAuth están configuradas. Haz clic a continuación para autorizar el acceso."
-      link_account_optional: "Cuenta de enlace (opcional)"
-      link_account_optional_hint: "Conecta tu cuenta de %{plugin} para extraer datos de la nube, o salta esto y presiona los datos directamente usando el Push URL superior."
-      using_recipe_app: "Usando la aplicación OAuth de la receta"
+      connection_settings_hint: "%{provider} necesita estos datos para conectar tu cuenta."
+      credentials_configured: "Tus credenciales de OAuth están configuradas. Haz clic abajo para autorizar el acceso."
+      link_account_optional: "Vincular cuenta (opcional)"
+      link_account_optional_hint: "Conecta tu cuenta de %{plugin} para obtener datos de la nube. Si prefieres enviarlos directamente, omite este paso y usa la URL de envío de arriba."
+      using_recipe_app: "Se está usando la aplicación OAuth de la receta"
     oauth_connection_status:
-      authorization_url_error: "No pudimos construir una autorización URL de estos ajustes. Compruebe que la autorización URL anterior es un solo URL válido, y que cada campo de configuración de conexión que hace referencias tiene un valor."
-      broken: "OAuth conexión rota"
-      broken_hint: "El proveedor está rechazando nuestros intentos de refrescar su token de acceso, por lo que los fetches de datos y las deserciones de opciones están fallando. Reconectar para autorizar de nuevo."
+      authorization_url_error: "No se ha podido generar la URL de autorización. Comprueba que arriba has indicado una única URL válida y que todos los campos de conexión a los que hace referencia tienen un valor."
+      broken: "La conexión OAuth ha fallado"
+      broken_hint: "El proveedor rechaza la renovación del token de acceso. Por eso no se pueden obtener datos ni cargar las opciones de los desplegables. Vuelve a conectar la cuenta para autorizarla de nuevo."
       connect: "Conectar con OAuth"
       connected: "OAuth conectado"
       connected_hint_html: "Usa <code class=\"bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded\">{{ oauth_access_token }}</code> y <code class=\"bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded\">{{ oauth_client_id }}</code> en las cabeceras de consulta para autenticar las peticiones."
-      disconnect: "Desconexión OAuth"
+      disconnect: "Desconectar OAuth"
       disconnect_confirm: "¿Estás seguro de que quieres desconectar OAuth?"
-      not_connected: "OAuth No conectado"
+      not_connected: "OAuth no conectado"
       provider_error: "Error del proveedor:"
-      reconnect: "Reconectarse con OAuth"
+      reconnect: "Volver a conectar con OAuth"
     oauth_provider_select_field:
-      not_working: "¿El proveedor no trabaja?"
-      prompt: "-- Select Provider (o Custom) --"
-      report_broken: "Informe del proveedor roto"
+      not_working: "¿No funciona el proveedor?"
+      prompt: "-- Selecciona un proveedor (o Personalizado) --"
+      report_broken: "Notificar un problema con un proveedor"
       request_new: "Solicitar nuevo proveedor"
-      search_placeholder: "Proveedores de búsqueda..."
+      search_placeholder: "Buscar proveedores…"
     private_plugin_oauth:
       disconnect:
-        invalid_request: "Solicitud inválida"
+        invalid_request: "Solicitud no válida"
         success: "OAuth desconectado"
       redirect:
-        success: "OAuth conectado con éxito!"
+        success: "OAuth se ha conectado correctamente"
     redirect:
       authorization_failed: "La autorización falló. intenta conectar de nuevo."
     reset_health:
@@ -2415,18 +2415,18 @@ es-ES:
       source_plugin_missing_html: "Añadir %{link} primero, luego elija aquí."
     recipe_source:
       changed_since_copy: "La receta ha cambiado desde que la copiaste."
-      differs_from_recipe: "Su copia es diferente de la receta."
-      see_changes: "Mira lo que cambió"
+      differs_from_recipe: "Tu copia es distinta de la receta."
+      see_changes: "Ver qué ha cambiado"
     recipe_update:
-      title: "Cambios de receta"
-      back: "Volver a la configuración"
-      intro_since_copy: "Lo que la receta cambió desde que la copiaste. Tomar un cambio mantiene tus propias ediciones."
-      intro_differs: "Cómo su copia difiere de la receta."
-      up_to_date: "Su copia tiene cada cambio de la receta."
-      take_all: "Tome todos los cambios"
-      take: "Tome estos cambios"
-      replace: "Utilice la versión de la receta"
-      recipe_changes: "Lo que la receta cambió"
+      title: "Cambios en la receta"
+      back: "Volver a los ajustes"
+      intro_since_copy: "Esto es lo que ha cambiado en la receta desde que la copiaste. Puedes incorporar los cambios sin perder tus propias modificaciones."
+      intro_differs: "Estas son las diferencias entre tu copia y la receta."
+      up_to_date: "Tu copia ya incluye todos los cambios de la receta."
+      take_all: "Incorporar todos los cambios"
+      take: "Incorporar estos cambios"
+      replace: "Usar la versión de la receta"
+      recipe_changes: "Qué ha cambiado en la receta"
       your_changes: "¿Qué cambiaste?"
       no_line_changes: "No hay líneas que mostrar."
       own_unchanged: "No has cambiado este archivo."
@@ -3598,7 +3598,7 @@ es-ES:
         trial_screens: "Mostrar habitaciones en un TRMNL, tableta o TV"
         trial_cancel: "Cancelar dentro de los días %{days} y no pagues nada"
         eyebrow: "Un plan"
-        per_room_month: "/ habitación / mes"
+        per_room_month: "por sala y mes"
         per_room_year: "/ habitación / año"
         saving: "%{amount} apagado"
         unlimited_displays: "Pantallas ilimitadas. Ampliar sin aumentar los costes de software."
@@ -3631,7 +3631,7 @@ es-ES:
           fewer: "Menos habitaciones"
           more: "Más habitaciones"
           number: "Número de habitaciones"
-          slider: "Número de habitaciones slider"
+          slider: "Control del número de salas"
       ownership_cost_chart:
         summary: "Coste de propiedad por año: %{years}"
         year: "Año %{year}"
@@ -4133,7 +4133,7 @@ es-ES:
       pricing_estimates:
         busy: "Demasiadas estimaciones de costes ahora mismo. Intente de nuevo en unos minutos."
       subscription_calculator:
-        annual_breakdown: "%{quantity} ×%{price} al año"
+        annual_breakdown: "%{quantity} × %{price} al año"
     fleet:
       tagline: Duplica la pantalla y los ajustes de un dispositivo en muchas pantallas.
       check_ins:
@@ -4736,100 +4736,100 @@ es-ES:
       pay_again: Puedes volver a pagar con tarjeta o con otra cuenta aquí.
       sign_off: Un saludo,
       team: el equipo de TRMNL
-    greeting_hey: "Hey %{name},"
-    greeting_hey_without_name: "Hey,"
+    greeting_hey: "Hola, %{name}:"
+    greeting_hey_without_name: "Hola:"
     greeting_name_dash: "%{name} –"
-    sign_off_staying_focused: "para mantenerse enfocado,"
-    team_ryan: "Ryan y el equipo TRMNL"
+    sign_off_staying_focused: "Que nada te distraiga."
+    team_ryan: "Ryan y el equipo de TRMNL"
     booking_billing_starting:
-      body: "La reserva se convierte en una aplicación pagada en %{date} —%{days} desde ahora. Usted tiene %{resources} en pantallas, que serán $%{total} por mes (o 2 meses gratis por año)."
+      body: "Booking pasará a ser de pago el %{date}, dentro de %{days}. Tienes %{resources} en tus pantallas. El coste será de $%{total} al mes, o el equivalente a dos meses gratis si pagas anualmente."
       days:
         one: "%{count} día"
         other: "%{count} días"
       resources:
-        one: "%{count}"
+        one: "%{count} recurso"
         other: "%{count} recursos"
       set_up_billing: "Configurar la facturación"
       subject:
-        one: "La reserva se convierte en una aplicación pagada en %{count} día"
-        other: "La reserva se convierte en una aplicación pagada en días %{count}"
+        one: "Booking será de pago dentro de %{count} día"
+        other: "Booking será de pago dentro de %{count} días"
     byod_review_request:
-      ask: "Si estás despierto y corriendo, ¿te importaría compartir tu experiencia con nosotros?"
-      subject: "el equipo TRMNL realmente apreciaría sus comentarios"
-      thanks: "Gracias por recoger una licencia BYOD. Esperamos que tu dispositivo DIY vaya bien."
+      ask: "Si ya lo tienes en marcha, ¿nos cuentas qué tal te ha ido?"
+      subject: "Al equipo de TRMNL le encantaría conocer tu opinión"
+      thanks: "Gracias por comprar una licencia BYOD. Esperamos que vaya bien el montaje de tu dispositivo."
     byod_trial_expired:
-      body: "Su prueba gratuita TRMNL BYOD ha terminado y tu dispositivo se detiene. Actualice a una licencia de por vida para reactivarlo, o elimine tu cuenta y datos (su $1 se reembolsa en la eliminación)."
-      subject: "Su juicio TRMNL BYOD ha terminado"
-      upgrade_or_delete: "Actualizar o eliminar"
+      body: "Tu prueba gratuita de TRMNL BYOD ha terminado y tu dispositivo está en pausa. Compra una licencia de por vida para reactivarlo o elimina tu cuenta y tus datos. Si eliminas la cuenta, se te devolverá 1 $."
+      subject: "Tu prueba de TRMNL BYOD ha terminado"
+      upgrade_or_delete: "Comprar una licencia o eliminar la cuenta"
     byod_trial_reminder:
-      body: "Su prueba gratuita TRMNL BYOD termina en aproximadamente un día. Actualizar a una licencia de por vida para mantener el funcionamiento de tu dispositivo: su cuota de prueba de $1 se acredita hacia la licencia $%{price}."
-      subject: "Su prueba TRMNL BYOD termina mañana"
-      upgrade_now: "Actualización ahora"
+      body: "Tu prueba gratuita de TRMNL BYOD termina en aproximadamente un día. Compra una licencia de por vida para seguir usando tu dispositivo. Se descontará el dólar de la prueba de los $%{price} que cuesta la licencia."
+      subject: "Tu prueba de TRMNL BYOD termina mañana"
+      upgrade_now: "Comprar una licencia"
     invite_to_creator_fund:
-      body_html: "buenas noticias — su %{noun} publicado \"%{name} \" acaba de pasar el umbral de instalación que lo califica para una cuota de ingresos de la TRMNL%{link}."
+      body_html: "Buenas noticias: tu %{noun} «%{name}» ha superado el mínimo de instalaciones y ya puede optar al reparto de ingresos del %{link} de TRMNL."
       creator_fund: "Fondo para Creadores"
-      participate: "si quieres participar, sólo responde a este correo electrónico."
+      participate: "Si te interesa participar, solo tienes que responder a este correo."
       plugin: plugin
       recipe: "receta"
-      sign_off: "gracias por construir en TRMNL,"
-      subject: "felicitaciones - usted califica para el TRMNL Creator Fund"
+      sign_off: "Gracias por crear con TRMNL,"
+      subject: "¡Ya cumples los requisitos del Fondo para Creadores de TRMNL!"
     invite_to_discord:
-      api_docs: "Comenzar con todo lo anterior en nuestros docs API:"
-      discord: "Además, haz clic en el enlace de abajo para unirse a nuestro servidor de disco solamente desarrollador donde puede cambiar código e ideas con otros usuarios."
-      subject: "Invitación: Servidor de disco solamente para desarrolladores"
-      upgraded: "Gracias por actualizar tu dispositivo TRMNL a la edición de Desarrollador. Simplemente desbloqueó el acceso a plugins privados, plugins de terceros (instalar o crear), el token de acceso de tu dispositivo, y más."
+      api_docs: "Para empezar, consulta nuestra documentación de la API:"
+      discord: "Usa el enlace de abajo para unirte a nuestro servidor de Discord para desarrolladores y compartir código e ideas con otros usuarios."
+      subject: "Invitación al servidor de Discord para desarrolladores"
+      upgraded: "Gracias por pasar tu TRMNL a la edición para desarrolladores. Ya puedes usar plugins privados, instalar o crear plugins de terceros y acceder al token de tu dispositivo, entre otras cosas."
     low_battery_notification:
       battery_settings: "configuración de la batería del dispositivo"
-      body: "acabamos de detectar que tu dispositivo \"%{name}\" tiene una batería baja (%{voltage} V –%{percent}%), y debe ser cargado pronto."
-      subject: "Su TRMNL (%{name}) necesita ser cargado"
-      unsubscribe_html: "para detener estos correos electrónicos, apague \"Low Battery email notification\" en su %{link}."
+      body: "Hemos detectado que a tu dispositivo «%{name}» le queda poca batería (%{voltage} V, %{percent} %). Cárgalo pronto."
+      subject: "Tu TRMNL (%{name}) necesita cargarse"
+      unsubscribe_html: "Para dejar de recibir estos correos, desactiva el aviso de batería baja por correo en %{link}."
     plus_earning_approved:
-      landed: "Su presentación se registró —%{reward} acaba de aterrizar en tu cuenta."
-      runs_until_html: "TRMNL + corre hasta <strong>%{date}</strong>."
-      stack_more_html: "Apilar más en %{link}."
-      subject: "Te ganaste %{reward}"
+      landed: "Hemos aprobado tu solicitud. Ya tienes %{reward} en tu cuenta."
+      runs_until_html: "Tienes TRMNL+ hasta el <strong>%{date}</strong>."
+      stack_more_html: "Consigue más recompensas en %{link}."
+      subject: "Has conseguido %{reward}"
     plus_earning_rejected:
-      not_approved: "Vimos su presentación \"%{title}\" pero no podía aprobarlo."
-      not_approved_with_reason: "Vimos su presentación de %{title} pero no podía aprobarlo: %{reason}"
-      resubmit: "volver a presentar"
-      resubmit_html: "Las buenas noticias: la ranura está abierta de nuevo, por lo que puede %{link} con un enlace diferente en cualquier momento."
-      subject: "Acerca de su TRMNL + sumisión"
+      not_approved: "Hemos revisado tu solicitud «%{title}», pero no hemos podido aprobarla."
+      not_approved_with_reason: "Hemos revisado tu solicitud «%{title}», pero no hemos podido aprobarla: %{reason}"
+      resubmit: "volver a enviarla"
+      resubmit_html: "La opción de envío vuelve a estar disponible: puedes %{link} con otro enlace cuando quieras."
+      subject: "Sobre tu solicitud de TRMNL+"
     referral_code_used:
-      counted: "esta redención se contará con trmnl.com /cuenta una vez que se cumpla el pedido."
-      ordered: "felicitaciones. alguien acaba de ordenar un TRMNL con su código de referencia,%{code}."
-      subject: "su código de referencia TRMNL fue utilizado"
+      counted: "Verás este uso del código reflejado en trmnl.com/account cuando se complete el pedido."
+      ordered: "¡Enhorabuena! Alguien acaba de pedir un TRMNL con tu código de invitación, %{code}."
+      subject: "¡Han usado tu código de invitación de TRMNL!"
     send_content:
-      subject: "Contenido %{company_name} que acaba de solicitar (%{name})"
+      subject: "Contenido de %{company_name} que has solicitado (%{name})"
     send_friendly_id:
-      device_id_html: "aquí está su %{license_type} Device ID: <br>%{friendly_id}"
-      get_started_html: "empezar en %{link}"
-      greeting: "Oye, ahí."
+      device_id_html: "Este es el ID de tu dispositivo %{license_type}:<br>%{friendly_id}"
+      get_started_html: "Empieza en %{link}."
+      greeting: "Hola:"
       license_types:
         byod: byod
         native: "nativo"
         virtual: virtual
-      subject: "Su ID de dispositivo TRMNL"
+      subject: "El ID de tu dispositivo TRMNL"
     health_alert:
       error_message_label: "mensaje de error:"
-      google_photos_body: "su TRMNL perdió acceso a su selección de Google Photos — esto generalmente significa que la selección de fotos venció. tu cuenta todavía está conectada; sólo tiene que elegir sus fotos de nuevo."
-      greeting: "Hey %{name},"
-      manage_alerts: "gestione estas alertas en la configuración de %{noun}."
+      google_photos_body: "Tu TRMNL ha perdido el acceso a la selección de Google Fotos. Normalmente esto significa que la selección ha caducado. Tu cuenta sigue conectada; solo tienes que volver a elegir las fotos."
+      greeting: "Hola, %{name}:"
+      manage_alerts: "Puedes gestionar estos avisos en los ajustes de tu %{noun}."
       mashup: "Mashup"
-      open_settings: "configuración de %{noun}"
+      open_settings: "Abrir los ajustes de %{noun}"
       plugin: plugin
-      reselect_photos: "Reseleccione sus fotos"
-      sign_off: "—Ryan y el equipo TRMNL"
+      reselect_photos: "Volver a elegir las fotos"
+      sign_off: "Ryan y el equipo de TRMNL"
       states:
-        degraded: "degradados"
+        degraded: "funcionamiento parcial"
         erroring: "error"
-      subject: "su TRMNL%{noun} \"%{name} \" es %{state}"
-      subject_google_photos: "acción necesaria: reeleccione sus fotos TRMNL"
-      transitioned_html: "su %{noun} \" <strong>%{name}</strong>\" acaba de pasar a <strong>%{state}</strong>."
+      subject: "Tu %{noun} de TRMNL «%{name}» está en estado de %{state}"
+      subject_google_photos: "Tienes que volver a elegir las fotos de tu TRMNL"
+      transitioned_html: "Tu %{noun} «<strong>%{name}</strong>» ha pasado al estado <strong>%{state}</strong>."
     recipe_review_failed:
-      subject: "trmy no podía revisar %{name}"
+      subject: "trmy no ha podido revisar %{name}"
       greeting: Hi,
-      failed: "trmy, nuestro agente de revisión interna, no pudo revisar %{name}."
-      read: "Abra su opinión"
+      failed: "trmy, nuestro agente de revisión, no ha podido revisar %{name}."
+      read: "Ver la revisión"
       next: "Puedes enviarla cuando esté lista. Alguien de nuestro equipo la revisará."
   pages:
     flash_firmware:
@@ -4903,7 +4903,7 @@ es-ES:
       download_all: "Descargar todo"
     commercial:
       play_video: "Jugar vídeo"
-      video_alt: "TRMNL producto vídeo"
+      video_alt: "Vídeo del producto TRMNL"
     cta:
       title: "No más perscrolling"
       subtitle: "Tu alcance de atención te necesita."
@@ -5510,7 +5510,7 @@ es-ES:
         og_spec: "Paneles de escritorio · meses entre cargos · refrescos rápidos"
         order_summary_label: "Resumen del orden"
         per_device: "+%{price} / dispositivo"
-        per_unit: "%{price} /unit"
+        per_unit: "%{price} por unidad"
         preview_alt: "TRMNL OG en negro"
         preview_caption: "TRMNL OG · Negro"
         preview_label: "Acabado de caso seleccionado previsualización"
@@ -7333,22 +7333,22 @@ es-ES:
       claim_license: "¿Ya has comprado una licencia BYOD? Reclámala con tu número de pedido."
       no_trial_device: Tu cuenta no tiene ningún dispositivo de prueba BYOD que convertir.
       delete_account: "Eliminar mi cuenta y mis datos"
-      delete_account_confirm: "Esto elimina permanentemente tu cuenta, dispositivo, y todos los datos, y devuelve su $1. ¿Continúe?"
-      description_html: "Convierta en una licencia de por vida para %{price} (su cuota de prueba de $1 se acredita), o elimine tu cuenta y datos. Eliminar, o reclamar una licencia comprada en la tienda, devuelve los $1."
-      pay_html: "Paga %{amount}"
-      title: "Su prueba gratuita BYOD ha terminado"
+      delete_account_confirm: "Se eliminarán para siempre tu cuenta, tu dispositivo y todos tus datos, y se te devolverá 1 $. ¿Quieres continuar?"
+      description_html: "Pásate a una licencia de por vida por %{price} (se descuenta el dólar de la prueba) o elimina tu cuenta y tus datos. Si eliminas la cuenta o activas una licencia comprada en la tienda, se te devolverá ese dólar."
+      pay_html: "Pagar %{amount}"
+      title: "Tu prueba gratuita de BYOD ha terminado"
     convert:
       no_trial_device: Tu cuenta no tiene ningún dispositivo de prueba BYOD que convertir, así que no se te ha cobrado nada.
-      success: "Bienvenido a bordo: su licencia BYOD es permanente."
+      success: "Ya tienes una licencia BYOD permanente. ¡Te damos la bienvenida!"
     new:
-      description: "Un soporte de $1 reembolsable evita el spam."
-      go_to_dashboard: "Ve al tablero."
-      ineligible: "Usted ya tiene un BYOD prueba o licencia en esta cuenta."
-      pay_and_start_html: "Pay %{amount} &amp; iniciar el juicio"
-      payment_unavailable: "El pago no está disponible temporalmente. Inténtelo de nuevo en breve."
+      description: "Se aplica una retención reembolsable de 1 $ para evitar el spam."
+      go_to_dashboard: "Ir al panel de control"
+      ineligible: "Ya tienes una prueba o una licencia BYOD en esta cuenta."
+      pay_and_start_html: "Pagar %{amount} e iniciar la prueba"
+      payment_unavailable: "El pago no está disponible temporalmente. Vuelve a intentarlo en unos instantes."
       title:
-        one: "Prueba TRMNL gratis para %{count} día"
-        other: "Prueba TRMNL gratis para días %{count}"
+        one: "Prueba TRMNL gratis durante %{count} día"
+        other: "Prueba TRMNL gratis durante %{count} días"
   screen_picker:
     single_palette_hint: Este dispositivo solo tiene una paleta.
     classic: Clásico
@@ -7663,13 +7663,13 @@ es-ES:
     throttled: "espere unos minutos e inténtelo de nuevo."
   billing_portal:
     new:
-      incomplete: "suscríbete para continuar."
-      success: "Su suscripción Plus ahora está activa"
+      incomplete: "Suscríbete para continuar."
+      success: "Tu suscripción Plus ya está activa"
   byod_trial_banner:
     message_html:
-      one: "prueba gratuita: <strong>%{count} día izquierdo</strong>"
-      other: "prueba gratuita: <strong>%{count} días izquierdos</strong>"
-    upgrade: "Actualización para $%{price}"
+      one: "Prueba gratuita: <strong>queda %{count} día</strong>"
+      other: "Prueba gratuita: <strong>quedan %{count} días</strong>"
+    upgrade: "Actualizar por $%{price}"
   code_example:
     copied: "Copiado"
   form_section_modal:
@@ -7779,10 +7779,10 @@ es-ES:
     message: "Esta receta está actualmente degradada y no produce pantallas. Las copias instaladas no se actualizarán hasta que su autor lo arregle."
   registrations:
     create:
-      device_not_found: "Dispositivo no encontrado, ID amistoso debe ser 6 caracteres sin espacios."
+      device_not_found: "No se ha encontrado el dispositivo. El ID amigable debe tener 6 caracteres, sin espacios."
   users:
     enable_otp:
-      title: "Escríbase el código QR para habilitar 2FA"
+      title: "Escanea el código QR para activar la autenticación en dos pasos"
   loading_animation:
     one_moment: "Un momento."
     discover_queue:
@@ -8156,124 +8156,124 @@ es-ES:
       tasks_failed: "No se han podido obtener las tareas"
       tasks_replied: "No se han podido obtener las tareas: %{code}"
     basecamp:
-      no_todoset: "El proyecto Basecamp no tiene todos"
+      no_todoset: "El proyecto de Basecamp no tiene listas de tareas"
     bitcoin_wallet_balance:
-      invalid_address: "dirección inválida"
+      invalid_address: "Dirección no válida"
     calendar:
       companion_app_not_synced: "Abre la app TRMNL Companion en tu iPhone para sincronizar los calendarios"
       no_usable_ics_feeds: "No hay fuentes ICS válidas"
     chatgpt:
-      unavailable: "ChatGPT API no disponible"
+      unavailable: "La API de ChatGPT no está disponible"
     clicky:
       unavailable: "Estadísticas de Clicky no disponibles"
     dates:
-      birthday_invalid: "El cumpleaños no es una fecha válida"
-      date_format_invalid: "Date Format no es un formato válido"
-      end_date_invalid: "Fecha final no es una fecha válida"
-      end_date_required: "Fecha final se requiere"
-      start_date_invalid: "Fecha de inicio no es una fecha válida"
-      start_date_required: "Fecha de inicio es necesaria"
+      birthday_invalid: "La fecha de nacimiento no es válida"
+      date_format_invalid: "El formato de fecha no es válido"
+      end_date_invalid: "La fecha de finalización no es válida"
+      end_date_required: "Indica una fecha de finalización"
+      start_date_invalid: "La fecha de inicio no es válida"
+      start_date_required: "Indica una fecha de inicio"
     eight_sleep:
-      auth_unavailable: "Ocho horas de sueño indisponible"
-      metrics_unavailable: "Ocho métricas de sueño no disponibles"
-      unavailable: "Ocho duermes indisponibles"
+      auth_unavailable: "La autenticación de Eight Sleep no está disponible"
+      metrics_unavailable: "Los datos de Eight Sleep no están disponibles"
+      unavailable: "Eight Sleep no está disponible"
     email_meter:
       replied: "Email Meter respondió: %{error}"
     ethereum_wallet_balance:
-      exchange_rate_unavailable: "Tipo de cambio de base de monedas no disponible"
+      exchange_rate_unavailable: "El tipo de cambio de Coinbase no está disponible"
     fera:
-      metrics_unavailable: "Fera métricas no disponibles"
+      metrics_unavailable: "Las métricas de Fera no están disponibles"
       reviews_unavailable: "Reseñas de Fera no disponibles"
     fetch:
-      server_unreachable: "No podía llegar al servidor: %{reason}"
-      timeout: "El servidor no respondió a tiempo"
+      server_unreachable: "No se ha podido conectar con el servidor: %{reason}"
+      timeout: "El servidor no ha respondido a tiempo"
     homey:
-      no_homey: "No se encontró a Homey en esta cuenta de Athom."
+      no_homey: "No se ha encontrado ningún Homey en esta cuenta de Athom."
     hubspot:
       replied: "HubSpot respondió %{code}"
-      unavailable: "HubSpot API no disponible"
+      unavailable: "La API de HubSpot no está disponible"
     huckleberry:
-      child_not_found: "Niño no encontrado en esta cuenta de Huckleberry — re-seleccionarlo en ajustes"
-      login_rejected: "Huckleberry rechazó su login (%{reason})"
-      no_children: "No hay niños encontrados en esta cuenta de Huckleberry"
-      unavailable: "Huckleberry no disponible"
+      child_not_found: "No se ha encontrado el perfil del menor en esta cuenta de Huckleberry. Vuelve a seleccionarlo en los ajustes."
+      login_rejected: "Huckleberry ha rechazado el inicio de sesión (%{reason})"
+      no_children: "No hay perfiles de menores en esta cuenta de Huckleberry"
+      unavailable: "Huckleberry no está disponible"
     image_display:
-      address_required: "La dirección de imagen es necesaria"
-      replied: "La dirección de la imagen respondió %{code}"
+      address_required: "Indica la dirección de la imagen"
+      replied: "El servidor de la imagen ha devuelto el código %{code}"
     kickstarter:
       unavailable: "Kickstarter no disponible"
     language_learning:
-      language_missing: "El idioma no se establece"
+      language_missing: "No se ha seleccionado un idioma"
     letterboxd:
-      credentials_missing: "Letterboxd API credenciales no configuradas"
-      unavailable: "Letterboxd indisponible"
+      credentials_missing: "Las credenciales de la API de Letterboxd no están configuradas"
+      unavailable: "Letterboxd no está disponible"
     linkedin_page:
       replied: "LinkedIn respondió %{code}: %{message}"
       request_failed: "La solicitud de LinkedIn falló: %{reason}"
-      select_page: "Selecciona una página de LinkedIn en la configuración del plugin"
+      select_page: "Selecciona una página de LinkedIn en los ajustes del plugin"
     lunch_money:
-      token_invalid: "Almuerzo El acceso al dinero ya no es válido"
+      token_invalid: "El token de acceso de Lunch Money ya no es válido"
     poetry_today:
-      no_short_poem: "No hay poema lo suficientemente corto como para mostrar"
+      no_short_poem: "No hay ningún poema lo bastante corto para mostrarlo"
     private_plugin:
-      not_configured: "El plugin no está configurado — rellenar: %{fields}"
-      payload_too_large: "La carga útil grande recibida (bytes %{size}), debe ser inferior a 100kb. Solución: VM sin servidor, https://help.trmnl.com/en/articles/14130649-serverless"
-      transform_input_not_object: "La entrada de transformación debe ser un objeto JSON"
+      not_configured: "El plugin no está configurado. Rellena estos campos: %{fields}"
+      payload_too_large: "Se han recibido demasiados datos (%{size} bytes). El tamaño debe ser inferior a 100 kB. Usa Serverless VM: https://help.trmnl.com/en/articles/14130649-serverless"
+      transform_input_not_object: "Los datos de entrada de la transformación deben ser un objeto JSON"
     profit_well:
-      unavailable: "ProfitWell métricas no disponibles"
+      unavailable: "Las métricas de ProfitWell no están disponibles"
     readwise:
-      highlights_unavailable: "Readwise destaca indisponible"
-      token_invalid: "Token de lectura es inválido"
+      highlights_unavailable: "Los subrayados de Readwise no están disponibles"
+      token_invalid: "El token de Readwise no es válido"
     reddit:
-      no_posts: "No hay puestos de Reddit encontrados"
-      unavailable: "Reddit API no disponible"
+      no_posts: "No se han encontrado publicaciones en Reddit"
+      unavailable: "La API de Reddit no está disponible"
     rss_feed:
-      http_error: "Fuente de alimentación de alta velocidad HTTP%{code}"
-      invalid_url: "Fuente RSS URL no es un URL válido"
+      http_error: "La fuente RSS ha devuelto el código HTTP %{code}"
+      invalid_url: "La URL de la fuente RSS no es válida"
       no_usable_response: "La fuente RSS no ha devuelto una respuesta válida"
     screenshot:
-      url_required: "URL es necesario"
-      url_scheme: "URL debe comenzar con http:// o https://"
+      url_required: "Indica una URL"
+      url_scheme: "La URL debe empezar por http:// o https://"
     shopify:
-      credentials_refused: "Shopify rechazó la dirección de la tienda, ID de cliente o secreto de cliente"
-      store_not_found: "Tiendaify store not found, or the access token is invalid"
+      credentials_refused: "Shopify ha rechazado la dirección de la tienda, el ID de cliente o el secreto de cliente"
+      store_not_found: "No se ha encontrado la tienda de Shopify o el token de acceso no es válido"
     statuspage:
-      unreadable_feeds: "No podía leer una fuente de estado de %{feeds}."
+      unreadable_feeds: "No se ha podido leer la fuente de estado de %{feeds}."
     tempest_weather_station:
-      forecast_unavailable: "Pronóstico de temperatura no disponible"
-      location_invalid: "Inválido Tempest lat/lon"
-      location_required: "Latitud/Longitud es necesaria"
-      stations_unavailable: "Estaciones de temperatura no disponibles"
+      forecast_unavailable: "La previsión de Tempest no está disponible"
+      location_invalid: "La latitud o la longitud de Tempest no son válidas"
+      location_required: "Indica la latitud y la longitud"
+      stations_unavailable: "Las estaciones de Tempest no están disponibles"
     the_office:
-      unavailable: "La Oficina no está disponible"
+      unavailable: "La cita de The Office no está disponible"
     third_party_plugin:
-      markup_unavailable: "Marcado de enchufe no disponible"
+      markup_unavailable: "El código de marcado del plugin no está disponible"
     ticktick:
-      reconnect: "TickTick ya no acepta esta conexión. Reconnect TickTick en la configuración del plugin."
+      reconnect: "TickTick ya no acepta esta conexión. Vuelve a conectarlo desde los ajustes del plugin."
       replied: "TickTick respondió %{code}"
     todoist:
-      project_not_found: "Todoist ya no conoce el proyecto elegido. Elige tu proyecto Todoist de nuevo en la configuración del plugin."
-      reconnect: "Todoist ya no acepta esta conexión. Reconnect Todoist en la configuración del plugin."
+      project_not_found: "Todoist no encuentra el proyecto seleccionado. Vuelve a elegirlo en los ajustes del plugin."
+      reconnect: "Todoist ya no acepta esta conexión. Vuelve a conectarlo desde los ajustes del plugin."
       replied: "Todoist respondió %{code}"
       replied_with_error: "Todoist respondió %{code}: %{error}"
-      unavailable: "Tareas todoistas no disponibles"
+      unavailable: "Las tareas de Todoist no están disponibles"
     unsplash:
-      unavailable: "Imagen desplash no disponible"
+      unavailable: "La imagen de Unsplash no está disponible"
     upcoming_movies:
       unavailable: "Próximas películas no disponibles"
     weather:
-      api_unavailable: "El tiempo API no disponible"
-      forecast_unavailable: "El pronóstico del tiempo no disponible"
+      api_unavailable: "La API del tiempo no está disponible"
+      forecast_unavailable: "La previsión del tiempo no está disponible"
     wiki_random_article:
       no_featured_article: "Wikipedia no tiene artículo destacado para hoy"
     withings:
-      unavailable: "Conings API indisponible"
+      unavailable: "La API de Withings no está disponible"
     workflowy:
-      api_error: "Workflowy API error: %{code} -%{message}"
+      api_error: "Error de la API de Workflowy: %{code} - %{message}"
     google_search_console:
       replied: "Google respondió %{code}: %{message}"
-      request_failed: "La solicitud de la consola de búsqueda falló: %{reason}"
-      select_site: "Selecciona una propiedad Search Console en la configuración del plugin"
+      request_failed: "Ha fallado la solicitud a Search Console: %{reason}"
+      select_site: "Selecciona una propiedad de Search Console en los ajustes del plugin"
   assistants:
     chat_list:
       label: Chats
@@ -8483,10 +8483,10 @@ es-ES:
       tile_title: "¿No es cierto?"
       tile_description: "Pregunte a trmy para un plugin %{query}"
   signup:
-    find_friendly_id_html: "%{link}"
+    find_friendly_id_html: "¿No encuentras el código? %{link}."
     friendly_id_example: "%{friendly_id}, p. ej., 2D319E"
-    go_here: "Ven aquí."
-    select_time_zone: "Seleccionar zona horaria"
+    go_here: "Consúltalo aquí"
+    select_time_zone: "Selecciona tu zona horaria"
   wall_shares:
     show:
       title: "%{name} en un TRMNL"
@@ -8670,7 +8670,7 @@ es-ES:
           link: "Abrir Google Play"
         scan:
           title: "Escanear el código en la pantalla"
-          description: "Escanee el código QR con su teléfono, o escriba el código de 8 caracteres en %{url}."
+          description: "Escanea el código QR con el móvil o introduce el código de 8 caracteres en %{url}."
         choose:
           title: "Elija lo que muestra"
           description: "Su TV comienza con un menú de muestra. Agregue sus propios diseños y plugins desde su teléfono o portátil."
@@ -8691,7 +8691,7 @@ es-ES:
         code:
           title: "Su propio HTML"
           description: "Construya un plugin privado con HTML y Liquid. Envíe datos con un Webhook, o deje que TRMNL lo obtenga de su API."
-          link: "Lea la guía del plugin"
+          link: "Consulta la guía de plugins"
       features_eyebrow: "Construido para negocios"
       features_title: "Arréglalo una vez, sigue funcionando."
       features_description: "Un televisor no necesita atención después de la configuración. Haces cada cambio del tablero."
@@ -8710,7 +8710,7 @@ es-ES:
           description: "El televisor revisa los cambios cada minuto %{minutes}. Nadie necesita tocar el control remoto."
         color:
           title: "Full HD, color completo"
-          description: "TRMNL hace cada pantalla en 1920 × 1080 píxeles, en color completo."
+          description: "TRMNL genera cada pantalla a todo color y a 1920 × 1080 píxeles."
         fleet:
           title: "Cada TV en una cuenta"
           description: "Dar a cada TV su propio nombre y lista de reproducción, o mostrar las mismas pantallas en muchos televisores."
@@ -8780,7 +8780,7 @@ es-ES:
       month: "mes"
       year: "año"
       total_month:
-        one: "1 TV × $%{unit} = $%{total} mensuales"
+        one: "1 TV × $%{unit} = $%{total} al mes"
         other: "%{count} televisores × $%{unit} = $%{total} al mes"
       total_year:
         one: "1 TV × $%{unit} = $%{total} al año"
@@ -8788,7 +8788,7 @@ es-ES:
       first_charge: "Gratis hasta el %{date}. Ese día se hará el primer cargo."
       trial_ended: "Tu prueba gratuita terminó el %{date}. Los televisores mostrarán un aviso hasta que te suscribas."
       next_charge: "Próximo cargo: %{date}."
-      proration_note: "Si añades un televisor a mitad del periodo de facturación, la siguiente factura incluirá la parte proporcional de ese televisor."
+      proration_note: "Si añades un televisor antes de que termine el periodo de facturación, la siguiente factura incluirá la parte proporcional correspondiente a ese televisor."
     banner:
       trial:
         one: "1 TV · $%{total} al mes a partir del %{date}, cuando termine la prueba gratuita."
@@ -8798,8 +8798,8 @@ es-ES:
     show:
       title: "Suscripción de TV"
       description: "Cada televisor cuesta $%{monthly} al mes o $%{annual} al año. Puedes añadir o quitar televisores en cualquier momento y ajustaremos la factura."
-      subscribe_monthly: "Pagar mensualmente · $%{total}"
-      subscribe_annual: "Pagar anualmente · $%{total} (ahorra $%{saving})"
+      subscribe_monthly: "Pagar al mes · $%{total}"
+      subscribe_annual: "Pagar al año · $%{total} (ahorra $%{saving})"
       manage: "Gestionar facturación"
   last_seen: "visto por última vez %{ago}"
   never_checked_in: "Nunca se ha conectado"
