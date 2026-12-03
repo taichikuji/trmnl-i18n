@@ -7801,109 +7801,109 @@ es-ES:
     error:
       error: 'Error:'
     labels:
-      account_settings: Account Settings
-      api_key_setup: Set up your API key in %{link} to get started.
-      capability_api_search: Find a third-party API to poll
-      capability_markup: Build or edit markup across any size
-      capability_preview: Render previews with your real data
-      capability_refresh: Fetch and refresh merge variables
-      capability_validate: Validate Liquid & transform_js
-      capability_web_search: Look things up on the web
-      close_chat: Close chat
-      close_chat_failed: Failed to close chat.
-      close_chat_network_error: 'Network error — couldn''t close chat: %{error}'
-      closed_chats_load_failed: Couldn't load closed chats.
-      composer_placeholder: Describe your plugin layout or ask to edit markup...
-      continue_anyway: Continue anyway
-      create_chat_failed: Failed to create new chat.
-      create_chat_network_error: 'Network error — couldn''t create chat: %{error}'
+      account_settings: Ajustes de la cuenta
+      api_key_setup: Para empezar, configura tu clave de API en %{link}.
+      capability_api_search: Buscar una API externa de la que obtener datos
+      capability_markup: Crear o editar el marcado en cualquier tamaño
+      capability_preview: Generar vistas previas con tus datos reales
+      capability_refresh: Obtener y actualizar las variables de la plantilla
+      capability_validate: Validar Liquid y transform_js
+      capability_web_search: Buscar información en la web
+      close_chat: Cerrar chat
+      close_chat_failed: No se ha podido cerrar el chat.
+      close_chat_network_error: "Error de red al cerrar el chat: %{error}"
+      closed_chats_load_failed: No se han podido cargar los chats cerrados.
+      composer_placeholder: Describe el diseño de tu plugin o pide un cambio en el código de marcado…
+      continue_anyway: Continuar igualmente
+      create_chat_failed: No se ha podido crear un chat.
+      create_chat_network_error: "Error de red al crear el chat: %{error}"
       error_message: 'Error: %{message}'
-      history_load_failed: Couldn't load chat history. Send a message to start.
-      idle_hint: Starting fresh avoids re-processing old messages and saves on API costs.
-      idle_title: This chat has been idle for a while
-      loading: Loading…
-      network_error_message: 'Network error: %{error}'
-      new_chat: New chat
-      no_closed_sessions: No closed sessions
-      rename_chat: Rename chat
-      request_failed: Request failed
-      request_timed_out: Request timed out. The backend has been cancelled.
-      restore_chat_failed: Failed to restore chat.
-      restore_chat_network_error: 'Network error — couldn''t restore chat: %{error}'
+      history_load_failed: No se ha podido cargar el historial. Envía un mensaje para empezar.
+      idle_hint: Empezar un chat nuevo evita procesar mensajes antiguos otra vez y reduce el coste de la API.
+      idle_title: Este chat lleva un tiempo inactivo
+      loading: Cargando…
+      network_error_message: "Error de red: %{error}"
+      new_chat: Nuevo chat
+      no_closed_sessions: No hay chats cerrados
+      rename_chat: Cambiar nombre del chat
+      request_failed: No se ha podido completar la solicitud
+      request_timed_out: Se ha agotado el tiempo de espera. Se ha cancelado la solicitud en el servidor.
+      restore_chat_failed: No se ha podido recuperar el chat.
+      restore_chat_network_error: "Error de red al recuperar el chat: %{error}"
       save_targets_failed: Could not save targets.
-      server_returned_status: Server returned %{status}
-      something_went_wrong: Something went wrong. Please try again.
-      start_new_chat: Start new chat
-      tool_unknown_active: Using %{tool}
-      tool_unknown_past: Used %{tool}
-      waiting_for_response: Waiting for response...
+      server_returned_status: El servidor ha devuelto el estado %{status}
+      something_went_wrong: Algo ha ido mal. Vuelve a intentarlo.
+      start_new_chat: Empezar un chat nuevo
+      tool_unknown_active: Usando %{tool}
+      tool_unknown_past: Se ha usado %{tool}
+      waiting_for_response: Esperando respuesta…
     tools:
       ask_user:
-        active: Asking you
-        past: Asked you
+        active: Haciendo una pregunta
+        past: Pregunta enviada
       example_boards:
-        active: Reading example boards
-        past: Read example boards
+        active: Consultando tableros de ejemplo
+        past: Tableros de ejemplo consultados
       list_markup_sizes:
-        active: Listing sizes
-        past: Listed sizes
+        active: Consultando los tamaños disponibles
+        past: Tamaños consultados
       preview_markup:
-        active: Rendering preview
-        past: Rendered preview
+        active: Generando la vista previa
+        past: Vista previa generada
       pull_recipe_markup:
-        active: Pulling recipe
-        past: Pulled recipe
+        active: Cargando la receta
+        past: Receta cargada
       read_board:
-        active: Reading board
-        past: Read board
+        active: Leyendo el tablero
+        past: Tablero leído
       read_markup:
-        active: Reading markup
-        past: Read markup
+        active: Leyendo el código de marcado
+        past: Código de marcado leído
       refresh_data:
-        active: Refreshing data
-        past: Refreshed data
+        active: Actualizando datos
+        past: Datos actualizados
       screenshot_markup:
-        active: Taking screenshot
-        past: Took screenshot
+        active: Haciendo una captura
+        past: Captura hecha
       search_api_endpoints:
-        active: Searching endpoints
-        past: Searched endpoints
+        active: Buscando endpoints
+        past: Búsqueda de endpoints completada
       search_recipes:
-        active: Searching recipes
-        past: Searched recipes
+        active: Buscando recetas
+        past: Búsqueda de recetas completada
       show_board_variables:
-        active: Reading board variables
-        past: Read board variables
+        active: Leyendo las variables del tablero
+        past: Variables del tablero leídas
       show_integration:
-        active: Reading integration
-        past: Read integration
+        active: Consultando la integración
+        past: Integración consultada
       show_logs:
-        active: Reading logs
-        past: Read logs
+        active: Consultando los registros
+        past: Registros consultados
       show_merge_variables:
-        active: Reading merge variables
-        past: Read merge variables
+        active: Leyendo las variables de la plantilla
+        past: Variables de la plantilla leídas
       validate_liquid:
-        active: Validating Liquid
-        past: Validated Liquid
+        active: Validando Liquid
+        past: Liquid validado
       version_history:
-        active: Browsing history
-        past: Browsed history
+        active: Consultando el historial
+        past: Historial consultado
       web_extract:
-        active: Reading pages
-        past: Read pages
+        active: Leyendo páginas
+        past: Páginas leídas
       web_search:
-        active: Searching the web
-        past: Searched the web
+        active: Buscando en la web
+        past: Búsqueda web completada
       write_composition:
-        active: Writing board
-        past: Wrote board
+        active: Escribiendo el tablero
+        past: Tablero escrito
       write_markup:
-        active: Writing markup
-        past: Wrote markup
+        active: Escribiendo el código de marcado
+        past: Código de marcado escrito
       write_settings:
-        active: Updating settings
-        past: Updated settings
+        active: Actualizando ajustes
+        past: Ajustes actualizados
   devise:
     mailer:
       reset_password_instructions:
