@@ -4784,53 +4784,53 @@ es-ES:
       subject: Tu TRMNL (%{name}) necesita cargarse
       unsubscribe_html: Para dejar de recibir estos correos, desactiva «Notificación por correo de batería baja» en los %{link}.
     plus_earning_approved:
-      landed: Your submission checked out — %{reward} just landed on your account.
-      runs_until_html: TRMNL+ runs until <strong>%{date}</strong>.
-      stack_more_html: Stack more at %{link}.
-      subject: You earned %{reward}
+      landed: Hemos aprobado tu solicitud y ya tienes %{reward} en tu cuenta.
+      runs_until_html: TRMNL+ está activo hasta el <strong>%{date}</strong>.
+      stack_more_html: Consigue más recompensas en %{link}.
+      subject: Has conseguido %{reward}
     plus_earning_rejected:
-      not_approved: We looked at your "%{title}" submission but couldn't approve it.
-      not_approved_with_reason: 'We looked at your "%{title}" submission but couldn''t approve it: %{reason}'
-      resubmit: resubmit
-      resubmit_html: 'The good news: the slot is open again, so you can %{link} with a different link any time.'
-      subject: About your TRMNL+ submission
+      not_approved: Hemos revisado tu solicitud «%{title}», pero no hemos podido aprobarla.
+      not_approved_with_reason: "Hemos revisado tu solicitud «%{title}», pero no hemos podido aprobarla: %{reason}"
+      resubmit: volver a enviarla
+      resubmit_html: "La plaza vuelve a estar disponible: puedes %{link} con otro enlace cuando quieras."
+      subject: Sobre tu solicitud para TRMNL+
     referral_code_used:
-      counted: this redemption will be counted on trmnl.com/account once the order is fulfilled.
-      ordered: congrats. someone just ordered a TRMNL with your referral code, %{code}.
-      subject: cha-ching! your TRMNL referral code was used
+      counted: La recomendación se contabilizará en trmnl.com/account cuando se complete el pedido.
+      ordered: "¡Enhorabuena! Alguien acaba de pedir un TRMNL con tu código de recomendación: %{code}."
+      subject: ¡Han usado tu código de recomendación de TRMNL!
     send_content:
-      subject: "%{company_name} content you just requested (%{name})"
+      subject: "Contenido de %{company_name} que acabas de solicitar (%{name})"
     send_friendly_id:
-      device_id_html: here's your %{license_type} Device ID:<br>%{friendly_id}
-      get_started_html: get started at %{link}
-      greeting: hey there,
+      device_id_html: Este es el ID de tu dispositivo %{license_type}:<br>%{friendly_id}
+      get_started_html: Empieza en %{link}
+      greeting: "Hola:"
       license_types:
-        byod: byod
-        native: native
+        byod: BYOD
+        native: nativo
         virtual: virtual
-      subject: Your TRMNL device ID
+      subject: El ID de tu dispositivo TRMNL
     health_alert:
-      error_message_label: 'error message:'
-      google_photos_body: your TRMNL lost access to your Google Photos selection — this usually means the photo selection expired. your account is still connected; you just need to pick your photos again.
-      greeting: hey %{name},
-      manage_alerts: manage these alerts in your %{noun} settings.
+      error_message_label: "Mensaje de error:"
+      google_photos_body: "Tu TRMNL ha perdido el acceso a las fotos que seleccionaste en Google Fotos. Esto suele ocurrir cuando caduca la selección. Tu cuenta sigue conectada: solo tienes que volver a elegir las fotos."
+      greeting: "Hola, %{name}:"
+      manage_alerts: Puedes gestionar estos avisos en los ajustes de tu %{noun}.
       mashup: mashup
-      open_settings: open %{noun} settings
+      open_settings: Abrir los ajustes del %{noun}
       plugin: plugin
-      reselect_photos: reselect your photos
-      sign_off: "—Ryan and the TRMNL team"
+      reselect_photos: Volver a elegir las fotos
+      sign_off: "Ryan y el equipo de TRMNL"
       states:
-        degraded: degraded
-        erroring: erroring
-      subject: your TRMNL %{noun} "%{name}" is %{state}
-      subject_google_photos: 'action needed: reselect your TRMNL photos'
-      transitioned_html: your %{noun} "<strong>%{name}</strong>" just transitioned to <strong>%{state}</strong>.
+        degraded: presenta problemas
+        erroring: está dando errores
+      subject: Tu %{noun} de TRMNL «%{name}» %{state}
+      subject_google_photos: "Vuelve a elegir las fotos de tu TRMNL"
+      transitioned_html: Acabamos de detectar que tu %{noun} «<strong>%{name}</strong>» <strong>%{state}</strong>.
     recipe_review_failed:
-      subject: trmy couldn't review %{name}
-      greeting: Hi,
-      failed: trmy, our internal review agent, couldn't review %{name}.
-      read: Open your review
-      next: You can still submit it when you're ready, and a person on our team will look at it.
+      subject: trmy no ha podido revisar «%{name}»
+      greeting: "Hola:"
+      failed: trmy, nuestro agente de revisión interno, no ha podido revisar «%{name}».
+      read: Abrir la revisión
+      next: Puedes enviar la receta cuando esté lista. Una persona de nuestro equipo la revisará.
   pages:
     flash_firmware:
       linux_warning: El flasheo desde Linux suele fallar porque Chrome no puede abrir el puerto serie. Añade tu usuario al grupo dialout (sudo usermod -aG dialout $USER), cierra sesión y vuelve a iniciarla antes de reintentarlo. Si sigue sin funcionar, utiliza Chrome o Edge en un Mac o PC con Windows.

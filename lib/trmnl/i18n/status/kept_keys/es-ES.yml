@@ -91,3 +91,7 @@
 - timelines.activity.checkin.firmware
 - timelines.trace.units.minutes
 - timelines.trace.values.no
+- user_mailer.health_alert.mashup
+- user_mailer.health_alert.plugin
+- user_mailer.invite_to_creator_fund.plugin
+- user_mailer.send_friendly_id.license_types.virtual
