@@ -7548,103 +7548,103 @@ es-ES:
       too_many_combinations: Too many combinations (%{count}). Max %{max} — pick fewer views or devices.
   analytics:
     creator_fund:
-      age: Age
-      author_pool: Plugin Author Pool
-      author_share: Author Share
-      eligibility: Eligibility
-      impressions: Impressions
-      minimum_usage: "%{count} total connections"
-      payout_factors: Payout Factors
-      presence: Presence
+      age: Antigüedad
+      author_pool: Fondo para autores de plugins
+      author_share: Parte del autor
+      eligibility: Requisitos
+      impressions: Impresiones
+      minimum_usage: "%{count} conexiones en total"
+      payout_factors: Factores que influyen en el pago
+      presence: Presencia
       qualifying_plugins:
-        one: "%{count} qualifying plugin"
-        other: "%{count} qualifying plugins"
-      total_allocation: Total Allocation
-      what_is_this: What is this?
+        one: "%{count} plugin que cumple los requisitos"
+        other: "%{count} plugins que cumplen los requisitos"
+      total_allocation: Asignación total
+      what_is_this: ¿Qué es esto?
     feedback_body:
-      empty: No uninstall feedback yet.
-      recent_comments: Recent comments
+      empty: Aún no hay comentarios de desinstalación.
+      recent_comments: Comentarios recientes
       removed_after:
-        one: typically removed after ~%{count} day
-        other: typically removed after ~%{count} days
-      removed_within_a_day: typically removed after less than a day
+        one: Se suele desinstalar al cabo de ~%{count} día
+        other: Se suele desinstalar al cabo de ~%{count} días
+      removed_within_a_day: Se suele desinstalar en menos de un día
       uninstalls:
-        one: "%{count} uninstall"
-        other: "%{count} uninstalls"
+        one: "%{count} desinstalación"
+        other: "%{count} desinstalaciones"
     health:
-      affected_html: "%{number} affected"
-      error_detail: Error detail
-      error_messages: Error Messages
-      hidden: Hidden (%{count})
-      hide: Hide this message
+      affected_html: "%{number} con problemas"
+      error_detail: Detalles del error
+      error_messages: Mensajes de error
+      hidden: Ocultos (%{count})
+      hide: Ocultar este mensaje
       instances:
-        one: "%{count} instance"
-        other: "%{count} instances"
+        one: "%{count} instancia"
+        other: "%{count} instancias"
       issues:
-        one: "%{count} issue"
-        other: "%{count} issues"
-      issues_across: "%{issues} across %{instances}"
-      last_seen_html: last %{time}
-      no_errors: No active error messages, you're a legend.
-      reset_confirm: Are you sure? This will reset the parent and child instances to a 'healthy' state and remove all error messages.
-      show_again: Show again
-      show_more: Show more
-      title: Live Instances
+        one: "%{count} incidencia"
+        other: "%{count} incidencias"
+      issues_across: "%{issues} en %{instances}"
+      last_seen_html: "Última vez: %{time}"
+      no_errors: No hay errores activos. ¡De lujo!
+      reset_confirm: ¿Seguro? Se marcarán como correctas la instancia principal y sus instancias secundarias y se eliminarán todos los mensajes de error.
+      show_again: Volver a mostrar
+      show_more: Mostrar más
+      title: Instancias activas
     hidden_errors:
       create:
-        success: Hidden. It will not appear here or be emailed to you.
+        success: Mensaje oculto. No aparecerá aquí ni se te enviará por correo.
       destroy:
-        success: Shown again.
+        success: Se vuelve a mostrar.
     index:
-      creator_fund: Creator Fund
-      meta_title: Analytics
-      title: Plugin Analytics
+      creator_fund: Fondo para Creadores
+      meta_title: Estadísticas
+      title: Estadísticas de plugins
     overview:
-      title: At a Glance
+      title: De un vistazo
     payout_by_plugin:
-      below_threshold: "%{count} below threshold"
-      current: current
-      during_period: during this period
-      eligible: eligible
-      ineligible: ineligible
-      ineligible_hint: needs %{count} more connections
-      live_days: "%{count} live days"
-      needs_more: needs %{count} more
-      of_community: "%{percent}% of community"
-      payout: Payout
-      pending: pending
-      pending_hint: Over the threshold — included in the next payout run
-      pending_next_payout: "%{count} pending next payout"
+      below_threshold: "%{count} por debajo del umbral"
+      current: actual
+      during_period: durante este periodo
+      eligible: cumple los requisitos
+      ineligible: no cumple los requisitos
+      ineligible_hint: le faltan %{count} conexiones
+      live_days: "%{count} días publicado"
+      needs_more: le faltan %{count}
+      of_community: "%{percent}% de la comunidad"
+      payout: Pago
+      pending: pendiente
+      pending_hint: Supera el umbral y se incluirá en el próximo pago
+      pending_next_payout: "%{count} pendientes de incluir en el próximo pago"
       plugin: Plugin
-      points_captured: points captured
-      ranked: 'ranked #%{rank} in your portfolio'
-      score: Score
-      selected_plugin: Selected Plugin
-      selected_plugin_detail: Selected Plugin Detail
-      title: Payout by Plugin
+      points_captured: puntos conseguidos
+      ranked: "puesto %{rank} en tu catálogo"
+      score: Puntuación
+      selected_plugin: Plugin seleccionado
+      selected_plugin_detail: Detalles del plugin seleccionado
+      title: Pago por plugin
     plugin_entry:
-      installs: "%{count} installs"
-      installs_and_forks: "%{installs} installs, %{forks} forks"
-      installs_hint: Installs render your current markup and settings, so your edits reach them. Forks are editable copies, taken once and never updated.
-      reset_errors: Reset Errors
-      sizes_hint: Screens running it at each size. A screen showing it more than one way appears in each, so these are counted separately from installs and forks.
-      sizes_html: Sizes &mdash; %{sizes}
+      installs: "%{count} instalaciones"
+      installs_and_forks: "%{installs} instalaciones, %{forks} forks"
+      installs_hint: Las instalaciones usan tu código de marcado y tus ajustes actuales, así que reciben tus cambios. Los forks son copias editables que se crean una vez y no reciben actualizaciones de tu plugin.
+      reset_errors: Restablecer errores
+      sizes_hint: Pantallas que muestran el plugin en cada tamaño. Si una pantalla lo muestra en varios tamaños, cuenta en cada uno. Estos recuentos van aparte de las instalaciones y los forks.
+      sizes_html: Tamaños &mdash; %{sizes}
     plugin_installs:
-      all_plugins: All Plugins
-      title: Installs over Time
+      all_plugins: Todos los plugins
+      title: Evolución de las instalaciones
     states:
-      degraded: Degraded
-      erroring: Erroring
-      healthy: Healthy
+      degraded: Degradado
+      erroring: Con errores
+      healthy: Correcto
     stats:
-      connections: Connections
-      pageviews: Pageviews (last 2 days)
-      published_plugins: Published Plugins
+      connections: Conexiones
+      pageviews: Vistas de página (últimos 2 días)
+      published_plugins: Plugins publicados
     total_installs:
-      title: Total Connections
+      title: Total de conexiones
     uninstall_feedback:
-      title: Uninstall Feedback
-      window: "· Last %{count} days"
+      title: Comentarios de desinstalación
+      window: "· Últimos %{count} días"
   application:
     throttled: Too many attempts. Please wait a few minutes and try again.
   billing_portal:
@@ -7830,7 +7830,7 @@ es-ES:
       request_timed_out: Se ha agotado el tiempo de espera. Se ha cancelado la solicitud en el servidor.
       restore_chat_failed: No se ha podido recuperar el chat.
       restore_chat_network_error: "Error de red al recuperar el chat: %{error}"
-      save_targets_failed: Could not save targets.
+      save_targets_failed: No se ha podido guardar la selección.
       server_returned_status: El servidor ha devuelto el estado %{status}
       something_went_wrong: Algo ha ido mal. Vuelve a intentarlo.
       start_new_chat: Empezar un chat nuevo

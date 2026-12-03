@@ -1,4 +1,6 @@
 - account.sharing.email_placeholder
+- ai_assistant.error.error
+- ai_assistant.labels.error_message
 - apps.chess.styles.crawl
 - apps.room_booking.common.provider_names.google
 - apps.room_booking.common.provider_names.ical
