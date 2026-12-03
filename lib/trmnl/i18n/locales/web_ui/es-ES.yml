@@ -8041,91 +8041,91 @@ es-ES:
       checking: Checking your order…
   quotes:
     cancel:
-      body: We will stop emailing you about this quote. You can request a new one any time.
-      details_label: Anything else we should know? (optional)
-      keep_quote: Keep my quote
-      reason_label: Why? (optional)
-      reason_placeholder: Pick a reason
-      submit: Cancel quote
-      title: Cancel quote %{number}?
+      body: Dejaremos de enviarte correos sobre este presupuesto. Puedes pedir otro cuando quieras.
+      details_label: ¿Algo más que debamos saber? (opcional)
+      keep_quote: Conservar mi presupuesto
+      reason_label: ¿Por qué? (opcional)
+      reason_placeholder: Elige un motivo
+      submit: Cancelar presupuesto
+      title: ¿Cancelar el presupuesto %{number}?
       reasons:
-        bought_elsewhere: Bought elsewhere
-        budget: Budget
-        just_exploring: Just exploring
-        other: Other
-        timing: Timing
+        bought_elsewhere: Ya lo compré en otro sitio
+        budget: No me encaja el precio
+        just_exploring: Solo estaba mirando
+        other: Otro motivo
+        timing: No es el momento
     expired:
-      body: This quote expired on %{date}. Quotes are valid for 30 days from the date of issue.
-      contact_us: Contact Us
-      request_new_quote: Request a New Quote
-      title: Quote Expired
+      body: Este presupuesto caducó el %{date}. Los presupuestos son válidos durante 30 días desde su emisión.
+      contact_us: Contacta con nosotros
+      request_new_quote: Pedir otro presupuesto
+      title: Presupuesto caducado
     show:
-      accept_quote: Accept Quote
-      accepted_checkout: Quote accepted. Your pricing is held at checkout.
-      accepted_sales: Quote accepted. Our sales team will follow up with next steps for card payment.
-      amount: Amount
-      calculated_at_checkout: Calculated at checkout
-      cancelled: This quote was cancelled. Need a new one?
-      confirm_acceptance: Confirm quote acceptance
-      confirm_prompt: Accept %{number} for %{total}? We’ll follow up with card checkout.
-      contact_sales: Contact sales
-      contact_us: Contact Us
-      continue_to_checkout: Continue to Checkout
-      date_label: 'Date:'
-      description: Description
-      discount_note_html: Discount code <span class="font-mono font-medium">%{code}</span> — single use, expires %{date}. Shipping and tax are added at checkout.
-      discount_per_unit: "-%{amount}/unit"
-      download_pdf: Download PDF
-      free: Free
-      no_longer_need: No longer need this quote?
-      order: Order
-      parties: Parties
-      pay_by_card_html: Ready to pay by card? Accept below and we’ll follow up with checkout. Need to pay by PO or wire? %{link}.
-      prepared_by: Prepared By
-      prepared_for: Prepared For
-      product_line: "%{products} ePaper Displays"
-      quantity: Qty
-      quote: Quote
-      quote_accepted: Quote accepted!
-      quote_number_label: 'Quote #:'
-      reference: 'PO / Ref: %{reference}'
-      request_new_quote: Request a New Quote
-      shipping: Shipping
+      accept_quote: Aceptar presupuesto
+      accepted_checkout: Presupuesto aceptado. El precio se mantiene al pagar.
+      accepted_sales: Presupuesto aceptado. Nuestro equipo de ventas te indicará cómo pagar con tarjeta.
+      amount: Importe
+      calculated_at_checkout: Se calcula al pagar
+      cancelled: Este presupuesto se ha cancelado. ¿Necesitas otro?
+      confirm_acceptance: Confirma que aceptas el presupuesto
+      confirm_prompt: ¿Aceptar %{number} por %{total}? Te enviaremos las instrucciones para pagar con tarjeta.
+      contact_sales: Contactar con ventas
+      contact_us: Contacta con nosotros
+      continue_to_checkout: Continuar al pago
+      date_label: "Fecha:"
+      description: Descripción
+      discount_note_html: Código de descuento <span class="font-mono font-medium">%{code}</span> · De un solo uso, caduca el %{date}. Los gastos de envío y los impuestos se añaden al pagar.
+      discount_per_unit: "-%{amount} / unidad"
+      download_pdf: Descargar PDF
+      free: Gratis
+      no_longer_need: ¿Ya no necesitas este presupuesto?
+      order: Pedido
+      parties: Datos de las partes
+      pay_by_card_html: ¿Vas a pagar con tarjeta? Acepta el presupuesto y te indicaremos cómo pagar. ¿Necesitas usar una orden de compra o una transferencia? %{link}.
+      prepared_by: Preparado por
+      prepared_for: Preparado para
+      product_line: "Pantallas ePaper %{products}"
+      quantity: Cant.
+      quote: Presupuesto
+      quote_accepted: ¡Presupuesto aceptado!
+      quote_number_label: "N.º de presupuesto:"
+      reference: "N.º de pedido o referencia: %{reference}"
+      request_new_quote: Pedir otro presupuesto
+      shipping: Envío
       subtotal: Subtotal
-      tax: Tax
-      tax_id: 'Tax / VAT ID: %{tax_id}'
+      tax: Impuestos
+      tax_id: "NIF o número de IVA: %{tax_id}"
       total: Total
-      unit_price: Unit Price
-      valid_until_label: 'Valid until:'
-      validity_note: This quote is valid for 30 days from the date of issue.
-      volume_discount: Volume Discount (%{units} units)
-      yes_accept: Yes, accept
-      pdf_pending: PDF is being generated. Please try again shortly.
+      unit_price: Precio unitario
+      valid_until_label: "Válido hasta:"
+      validity_note: Este presupuesto es válido durante 30 días desde su emisión.
+      volume_discount: Descuento por volumen (%{units} unidades)
+      yes_accept: Sí, aceptar
+      pdf_pending: Se está generando el PDF. Vuelve a intentarlo en breve.
       accept_labels:
-        accepting: Accepting…
-        continue_to_checkout: Continue to Checkout
-        failed: Something went wrong. Please try again.
-        turnstile_blocked: Security verification could not load. It may be blocked by an ad blocker or your network — reload the page, or use Contact sales above and we'll finish this for you.
-        turnstile_loading: Security verification is still loading. Give it a moment and try again.
+        accepting: Aceptando…
+        continue_to_checkout: Continuar al pago
+        failed: Algo ha ido mal. Vuelve a intentarlo.
+        turnstile_blocked: No se ha podido cargar la verificación de seguridad. Puede que la bloquee tu red o un bloqueador de anuncios. Recarga la página o usa «Contactar con ventas» arriba y lo terminamos nosotros.
+        turnstile_loading: La verificación de seguridad aún se está cargando. Espera un momento y vuelve a intentarlo.
     lead_time:
-      custom: Custom lead time — we'll confirm on your quote
-      four_to_six_days: Ships in 4–6 days
-      one_to_two_days: Ships in 1–2 days
-      two_to_four_days: Ships in 2–4 days
+      custom: Plazo a medida. Lo confirmaremos en el presupuesto.
+      four_to_six_days: Envío en 4–6 días
+      one_to_two_days: Envío en 1–2 días
+      two_to_four_days: Envío en 2–4 días
     accept:
-      accepted_checkout: Quote accepted. Continue to checkout to pay by card.
-      expired: This quote has expired
-      not_acceptable: Quote cannot be accepted
-      not_found: Quote not found
-      quote_expired: Quote has expired
-      too_many_requests: Too many requests. Try again later.
+      accepted_checkout: Presupuesto aceptado. Continúa para pagar con tarjeta.
+      expired: Este presupuesto ha caducado
+      not_acceptable: No se puede aceptar el presupuesto
+      not_found: No se ha encontrado el presupuesto
+      quote_expired: El presupuesto ha caducado
+      too_many_requests: Demasiadas solicitudes. Vuelve a intentarlo más tarde.
     create:
-      sent: Quote sent! Check your email for your invoice link.
-      too_many_requests: Too many requests. Please try again later.
+      sent: ¡Presupuesto enviado! El enlace a la factura está en tu correo.
+      too_many_requests: Demasiadas solicitudes. Vuelve a intentarlo más tarde.
     errors:
-      minimum_quantity: Total quantity must be at least 10 devices
-      not_enough_stock: We can ship %{sellable} %{name}, not %{quantity}.
-    page_expired: This page has expired. Reload and try again.
+      minimum_quantity: La cantidad total debe ser de al menos 10 dispositivos
+      not_enough_stock: Solo podemos enviar %{sellable} unidades de %{name}, no %{quantity}.
+    page_expired: Esta página ha caducado. Recárgala y vuelve a intentarlo.
   plugin_errors:
     ai_dashboard:
       no_screen: La IA no ha generado ninguna pantalla. Solo ha devuelto texto o razonamiento.
