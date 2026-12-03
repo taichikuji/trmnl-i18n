@@ -138,6 +138,7 @@
 - pages.font_family.glyph_tables.regular
 - pages.font_family.outline_type.regular
 - pages.footer.framework
+- pages.hackathon.meta_title
 - pages.og.why_og.plugins
 - pages.room_tour.plugins.google_calendar
 - pages.x.comparison.no

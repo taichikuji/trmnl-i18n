@@ -4877,22 +4877,22 @@ es-ES:
       x_screen_frozen: Si la pantalla no cambia en 2 minutos o ya estaba bloqueada antes de instalar el firmware, puede que el X siga en modo de instalación. Deja conectado el cable, espera 2 minutos y pulsa el botón de abajo.
     home:
       hero:
-        title: Checking one thing on your phone never costs just one thing
-        description: Glance at it on your way past. Technology that knows its place.
-      meta_title: ePaper dashboard to stay focused
+        title: En el móvil nunca miras una sola cosa
+        description: Échale un vistazo al pasar. Tecnología que no te reclama atención.
+      meta_title: Un panel ePaper para no perder el foco
     asset_colors:
-      title: Colors
-      description: Primary brand colors used on the TRMNL website.
+      title: Colores
+      description: Colores principales de la marca en la web de TRMNL.
     asset_item:
-      download_asset: Download this asset
+      download_asset: Descargar este recurso
     asset_section:
-      download_all: Download all
+      download_all: Descargar todo
     commercial:
-      play_video: Play video
-      video_alt: TRMNL product video
+      play_video: Reproducir vídeo
+      video_alt: Vídeo de producto de TRMNL
     cta:
-      title: No more doomscrolling
-      subtitle: Your attention span needs you.
+      title: Se acabó el doomscroll
+      subtitle: Recupera tu atención.
     byod_wizard:
       step_device: Dispositivo
       step_options: Opciones
@@ -4912,25 +4912,25 @@ es-ES:
       subtitle: Elige lo que más se parezca a tu caso.
       start_over: Volver a empezar
     future_proof_and_open_source:
-      title: Future-proof and open source
-      hackers_welcome: Hackers welcome
-      build_plugins_html: Build custom plugins in %{link}, for yourself or others in our public marketplace.
-      build_plugins_link: "< 5 minutes"
-      explore_ecosystem: Explore the ecosystem
+      title: Preparado para el futuro. De código abierto.
+      hackers_welcome: Si te gusta trastear, este es tu sitio
+      build_plugins_html: Crea plugins a medida en %{link}, para ti o para compartirlos en nuestro catálogo público.
+      build_plugins_link: "menos de 5 minutos"
+      explore_ecosystem: Explorar el ecosistema
     hero:
-      title: Clarity, at a glance
-      subtitle: TRMNL is an ePaper companion that helps you stay focused.
+      title: Todo claro, de un vistazo
+      subtitle: TRMNL es una pantalla ePaper que te ayuda a concentrarte.
     hero_products:
-      image_alt: TRMNL ePaper displays
+      image_alt: Pantallas ePaper de TRMNL
     privacy_first:
-      title: Privacy first
-      your_data: Your device, your data.
-      architecture: TRMNL's architecture prevents outsiders (including us) from accessing your local network.
-      one_way_html: We achieve this through 1 way communication between client and server, versus the other way around. %{link}.
-      learn_how_it_works: Learn how it works
-      hacker: Hacker?
-      close_menu: Close menu
-      diagram_alt: Diagram of TRMNL one-way communication from client to server
+      title: La privacidad, primero
+      your_data: Tu dispositivo. Tus datos.
+      architecture: La arquitectura de TRMNL impide que terceros, incluidos nosotros, accedamos a tu red local.
+      one_way_html: "Solo hay 1 sentido de comunicación: del cliente al servidor, nunca al revés. %{link}."
+      learn_how_it_works: Descubre cómo funciona
+      hacker: ¿Hacker?
+      close_menu: Cerrar menú
+      diagram_alt: Diagrama de la comunicación unidireccional de TRMNL, del cliente al servidor
     product_tech_specs:
       screen: Pantalla
       screen_value: Pantalla EPD (ePaper) de 7,5 pulgadas y 1 bit
@@ -4946,12 +4946,12 @@ es-ES:
       weight_value: 5,8 onzas (165 gramos)
       move_around: Mover la vista
     room_booking:
-      room_occupancy: Room occupancy indicators
-      booking_with_trmnl: Booking with TRMNL
-      integrations: Industry standard integrations
-      title: Workplace ready
-      subtitle: 'A solution for managing meeting rooms & bookable resources, at a fraction of the cost:'
-      meet_booking: Meet TRMNL Booking
+      room_occupancy: Indicadores de ocupación de salas
+      booking_with_trmnl: Reservas con TRMNL
+      integrations: Integraciones con los servicios habituales
+      title: Listo para la oficina
+      subtitle: "Gestiona las salas de reuniones y los recursos que se pueden reservar por una fracción del coste:"
+      meet_booking: Conoce TRMNL Booking
     room_tour:
       steps:
         intro:
@@ -5010,18 +5010,18 @@ es-ES:
         running_here: En esta pantalla
         scroll_hint: "%{down} Desplázate o usa %{left} %{right}"
     stay_focused:
-      title: Stay focused
-      subtitle: Meet the world's first dedicated screen for things that matter.
+      title: No pierdas el foco
+      subtitle: Conoce la primera pantalla del mundo dedicada a lo que importa.
     testimonials:
-      title_html: Trusted by<br>calm creators
+      title_html: La elección de quienes crean<br>sin distracciones
     trmy:
       show_more_moods:
-        one: Show %{count} more mood
-        other: Show %{count} more moods
-      show_fewer_moods: Show fewer moods
+        one: Ver %{count} estilo más
+        other: Ver %{count} estilos más
+      show_fewer_moods: Ver menos estilos
     videos:
-      title: Still not sure?
-      subtitle: Check out in-depth video coverage by our team and others.
+      title: ¿Aún no lo tienes claro?
+      subtitle: Mira los vídeos que hemos hecho nosotros y otros creadores para verlo con más detalle.
     welcome_byod:
       know_what_doing: ¿Ya sabes cómo va?
       skip_html: Ve directamente al %{link}.
@@ -5046,17 +5046,17 @@ es-ES:
       wake_html: Para sacar tu TRMNL del modo de reposo, pulsa el botón trasero (OG) o toca el centro de la barra táctil (X). Para ver más opciones, %{link}.
       go_here: consulta esta guía
     what_is_it:
-      connect_apps: Connect popular apps
-      and_counting: and counting
-      native_plugins: Native plugins
-      community_plugins: Community plugins
-      library: Our growing library supports work and personal needs, from your calendar to upcoming movies.
-      build_playlist: Build a playlist
-      layouts_alt: Example TRMNL dashboard layouts
-      layouts: Choose from 8 layouts to build the perfect dashboard. Create groups for different periods of the day. Just point and click.
-      charge: Charge every 4-8 months
-      charge_alt: TRMNL battery lasts 4-8 months per charge
-      no_fuss: You don't want to maintain another device. TRMNL adds value without any fuss. It even puts itself to sleep.
+      connect_apps: Conecta las apps que más usas
+      and_counting: y subiendo
+      native_plugins: Plugins oficiales
+      community_plugins: Plugins de la comunidad
+      library: El catálogo sigue creciendo, tanto para el trabajo como para casa. Desde tu calendario hasta los próximos estrenos.
+      build_playlist: Crea una lista de reproducción
+      layouts_alt: Ejemplos de diseños de paneles TRMNL
+      layouts: Elige entre 8 diseños para montar tu panel. Crea grupos para distintos momentos del día. Todo a golpe de clic.
+      charge: Cárgalo cada 4-8 meses
+      charge_alt: La batería de TRMNL dura 4-8 meses por carga
+      no_fuss: No quieres otro dispositivo del que ocuparte. TRMNL te ayuda sin darte trabajo. Hasta entra en reposo solo.
     about:
       meta_title: Quiénes somos
       established_html: TRMNL OG<br>Desde 2023
@@ -5092,28 +5092,28 @@ es-ES:
         profile_link: "%{name} en %{network}"
       og_description: Conoce al equipo de TRMNL, que trabaja en una tecnología con menos distracciones.
     animation_3d_examples:
-      auto_once: Auto Once
-      auto_loop: Auto Loop
-      auto_boomerang: Auto Boomerang
-      scroll: Scroll
-      scroll_mobile: Scroll (mobile version of animation)
+      auto_once: Una vez, automáticamente
+      auto_loop: Bucle automático
+      auto_boomerang: Ida y vuelta automática
+      scroll: Al desplazarte
+      scroll_mobile: Al desplazarte (versión móvil de la animación)
     bounties:
-      meta_title: Bounties
-      title: TRMNL Bounty Program
-      subtitle: Contribute to the vision for cash or crypto.
-      how_it_works: How it works
-      step_find: Find a bounty below
-      step_claim: Reply "claim" on the GitHub Issue to reserve in for 72 hours
-      step_progress: Within 72 hours, share progress or it will be released
-      request_bounty: Request a Bounty
-      view_all: View All
-      view_completed: View Completed
-      og_description: Get paid to make TRMNL better.
+      meta_title: Recompensas
+      title: Programa de recompensas de TRMNL
+      subtitle: Ayuda a desarrollar TRMNL y cobra en dinero o criptomonedas.
+      how_it_works: Cómo funciona
+      step_find: Elige una recompensa de la lista
+      step_claim: Responde «claim» en la incidencia de GitHub para reservarla durante 72 horas
+      step_progress: Comparte tus avances en un plazo de 72 horas o la tarea volverá a quedar libre
+      request_bounty: Solicitar una recompensa
+      view_all: Ver todas
+      view_completed: Ver las completadas
+      og_description: Cobra por mejorar TRMNL.
     brand:
-      meta_title: Brand Assets
-      meta_description: Download TRMNL logos, badges, and brand colors for use in your projects and publications.
-      title: Brand Assets
-      thank_you: Thank you for using
+      meta_title: Recursos de marca
+      meta_description: Descarga los logotipos, distintivos y colores de TRMNL para tus proyectos y publicaciones.
+      title: Recursos de marca
+      thank_you: Gracias por usar
     byod:
       meta_title: Monta tu propio dispositivo
       daylight_description: Pantalla reflectante LivePaper con Android. En teoría, se puede configurar con la app de BOOX.
@@ -5184,24 +5184,24 @@ es-ES:
       og_description: Termina de configurar tu TRMNL.
     hackathon:
       meta_title: Hackathons
-      submit_title: Submit your work
-      submit_subtitle: Share your hackathon entry with the TRMNL team.
-      entering_label: Which hackathon are you entering?
-      code_hint: This will be a code name like "dumbphone"
-      plugin_label: Select your plugin for the judges
-      plugin_hint: A basic quality check will be completed first, then your work will be submitted
-      please_select: Please select...
-      please_wait: Please wait...
-      submit: Submit
-      join_title: Join a hackathon
-      join_subtitle: Start building on TRMNL for cash and prizes, no purchase necessary.
-      joining_label: Which hackathon are you joining?
-      email_label: What's your email?
-      email_hint: We'll use this to communicate during the entry period
-      claim_device: Claim a Device
-      log_in_prompt_html: Looking to submit your work? %{link} and come back to this page.
-      log_in: Log in
-      og_description: Start building or submit your work.
+      submit_title: Envía tu proyecto
+      submit_subtitle: Envía tu proyecto del hackathon al equipo de TRMNL.
+      entering_label: ¿En qué hackathon quieres presentar tu proyecto?
+      code_hint: Es un nombre en clave, como «dumbphone».
+      plugin_label: Elige el plugin que quieres presentar al jurado
+      plugin_hint: Primero se hará una comprobación básica de calidad. Después se enviará el proyecto.
+      please_select: Selecciona una opción…
+      please_wait: Espera un momento…
+      submit: Enviar
+      join_title: Apúntate a un hackathon
+      join_subtitle: Crea con TRMNL y opta a premios en metálico y otros regalos. No hace falta comprar nada.
+      joining_label: ¿A qué hackathon quieres apuntarte?
+      email_label: ¿Cuál es tu correo electrónico?
+      email_hint: Lo usaremos para ponernos en contacto contigo durante el periodo de participación.
+      claim_device: Vincular un dispositivo
+      log_in_prompt_html: ¿Quieres enviar tu proyecto? %{link} y vuelve a esta página.
+      log_in: Inicia sesión
+      og_description: Empieza a crear o envía tu proyecto.
     mac_troubleshoot:
       meta_title: Dirección MAC sin registrar
       title: Registra tu dispositivo
@@ -5235,35 +5235,35 @@ es-ES:
       submit: Consultar estado
       checking: Consultando tu pedido…
     search_insights:
-      meta_title: Search Insights
-      page_title: Search Insights | %{company_name}
-      title: Search Insights
-      description: What TRMNL users search for but can't find. Build a plugin to fill the gap!
-      search_term: Search Term
-      demand: Demand
-      users_searched: "%{band} users searched"
-      empty: No unmet search demand right now. Check back soon!
-      footnote: Showing queries with 5+ unique users in the last 30 days.
-      build_plugin: Build a plugin
-      og_description: See what plugins users want but can't find. Build what's missing.
-      og_title: What TRMNL Users Are Searching For
+      meta_title: Tendencias de búsqueda
+      page_title: Tendencias de búsqueda | %{company_name}
+      title: Tendencias de búsqueda
+      description: Lo que los usuarios de TRMNL buscan y no encuentran. ¡Crea un plugin para cubrir ese hueco!
+      search_term: Término de búsqueda
+      demand: Demanda
+      users_searched: "%{band} usuarios lo han buscado"
+      empty: Ahora mismo no hay búsquedas sin cubrir. Vuelve pronto.
+      footnote: Búsquedas de 5 usuarios distintos o más en los últimos 30 días.
+      build_plugin: Crear un plugin
+      og_description: Descubre qué plugins busca la gente y aún no existen. Crea el que falta.
+      og_title: Qué buscan los usuarios de TRMNL
     tour:
-      meta_title: A screen for every room
-      eyebrow: A dedicated screen for what matters
-      title_html: One TRMNL per room, each with <em class="text-sage-600 dark:text-sage-300">its own job.</em>
-      subtitle: TRMNL is a low-power ePaper companion. Place one in every room and feed it the glanceable content that belongs there — calendar, weather, transit, the next thing to cook. Always on. Never a feed.
-      take_tour: Take the tour
-      theme_preference: Tour theme preference
-      apartment_alt: Isometric cutaway of an apartment with a TRMNL in every room
-      how_title: Same device, different job in every room.
-      how_description: Each TRMNL runs a playlist of plugins you choose. Connect a source, drop it on a device, and it just shows up — refreshed on a schedule, rendered in crisp ePaper.
-      connect_title: Connect a source
-      connect_description: Calendar, weather, RSS, transit, GitHub, stocks — 60+ native and community plugins, no code required.
-      playlist_title: Build a playlist
-      playlist_description: Stack a few plugins per device and TRMNL rotates them on a schedule that fits the room.
-      glance_title: Glance, don't scroll
-      glance_description: It updates over low-power Wi-Fi and sits there — no notifications, no infinite feed, no battery anxiety.
-      og_description: 'Take a room-by-room tour: one TRMNL per room, each with its own job.'
+      meta_title: Una pantalla para cada habitación
+      eyebrow: Una pantalla para lo que importa
+      title_html: Un TRMNL en cada habitación, cada uno <em class="text-sage-600 dark:text-sage-300">con su función.</em>
+      subtitle: "TRMNL es una pantalla ePaper de bajo consumo. Pon una en cada habitación y muestra lo que necesitas allí: el calendario, el tiempo, el transporte o qué toca cocinar. Siempre encendida. Sin feed."
+      take_tour: Ver la visita
+      theme_preference: Tema de la visita
+      apartment_alt: Vista isométrica del interior de un piso con un TRMNL en cada habitación
+      how_title: El mismo dispositivo. Un uso distinto en cada habitación.
+      how_description: Cada TRMNL muestra una lista con los plugins que tú elijas. Conecta una fuente y añádela al dispositivo. Aparecerá en ePaper, con toda su nitidez y con la frecuencia que marques.
+      connect_title: Conecta una fuente
+      connect_description: Calendario, tiempo, RSS, transporte, GitHub, bolsa. Más de 60 plugins oficiales y de la comunidad, sin programar.
+      playlist_title: Crea una lista de reproducción
+      playlist_description: Añade varios plugins por dispositivo y TRMNL los irá alternando con el horario que mejor vaya en esa habitación.
+      glance_title: Mira de un vistazo. Sin scroll.
+      glance_description: Se actualiza por Wi-Fi de bajo consumo. Y ahí se queda. Sin notificaciones, sin feed infinito, sin vivir pendiente de la batería.
+      og_description: "Visita un piso habitación por habitación. Un TRMNL en cada una, cada uno con su función."
     b2b:
       cta:
         body: Cuéntanos qué estás montando. Te respondemos en 24 horas.
@@ -5699,8 +5699,8 @@ es-ES:
       meta_description: Consulta las especificaciones de pantalla, alimentación, conectividad y dimensiones de %{name}.
       meta_title: "Especificaciones técnicas de %{name}"
     pricing_table:
-      meta_title: TRMNL B2B Pricing Sheet - Volume Discounts & Transparent Pricing
-      og_description: TRMNL B2B Pricing Sheet - Volume discounts and transparent pricing.
+      meta_title: Tarifa para empresas de TRMNL | Descuentos por volumen y precios claros
+      og_description: "Tarifa para empresas de TRMNL: descuentos por volumen y precios claros."
     x:
       comparison:
         best_for: Ideal para
@@ -5782,13 +5782,13 @@ es-ES:
       meta_title: "Especificaciones técnicas de %{name}"
     chrome:
       show:
-        description: The TRMNL New Tab browser extension allows you to bring TRMNL's calm, distraction-free environment to your new tab experience for clarity and focus.
-        install: Install the Chrome extension
-        meta_description: The TRMNL New Tab browser extension allows you to bring TRMNL's calm, distraction-free environment to your new tab page for clarity and focus.
-        meta_title: TRMNL New Tab browser extension
-        screenshot_dark_alt: Screenshot of TRMNL Chrome Extension in Dark Mode
-        screenshot_light_alt: Screenshot of TRMNL Chrome Extension in Light Mode
-        title: Install the TRMNL extension for Chrome
+        description: TRMNL New Tab lleva el entorno tranquilo y sin distracciones de TRMNL a cada pestaña nueva del navegador.
+        install: Instalar la extensión de Chrome
+        meta_description: Con TRMNL New Tab, cada pestaña nueva del navegador mantiene el estilo limpio y sin distracciones de TRMNL.
+        meta_title: Extensión de navegador TRMNL New Tab
+        screenshot_dark_alt: Captura de la extensión TRMNL para Chrome en modo oscuro
+        screenshot_light_alt: Captura de la extensión TRMNL para Chrome en modo claro
+        title: Instala la extensión de TRMNL para Chrome
     design:
       colors:
         color_scales: Escalas de color
@@ -6110,7 +6110,7 @@ es-ES:
         footer_left: Gracias por pararte a mirar de cerca ♡
         formats: Formatos
         sizes: Tamaños
-        title: Colofón
+        title: Créditos
         weights: Pesos
         weights_value: Regular (400) / Negrita (700)
         year: Año
@@ -6134,7 +6134,7 @@ es-ES:
           atl_airport_identity: Identidad del aeropuerto ATL
           atl_departures: Salidas de ATL
           atl_flight_timetable: Horarios de vuelos en ATL
-          colophon: Colofón
+          colophon: Créditos
           cuts_in_tandem: Variantes en combinación
           font_architecture: Estructura de la tipografía
           font_features: Funciones tipográficas
@@ -6329,7 +6329,7 @@ es-ES:
         title: Ejemplos de uso
       section_colophon:
         description: Quién la hizo, qué incluye y cómo usarla
-        title: Colofón
+        title: Créditos
       section_marker:
         chapter: Capítulo
       section_technical:
@@ -6368,20 +6368,20 @@ es-ES:
       terms: Condiciones
       digital_signage: Señalización digital
     nav:
-      case_studies: Case Studies
-      close_menu: Close menu
-      for_business: For Business
-      open_menu: Open menu
+      case_studies: Casos de éxito
+      close_menu: Cerrar menú
+      for_business: Para empresas
+      open_menu: Abrir menú
     flash_firmware_custom:
       og_description: Instala firmware personalizado en un dispositivo TRMNL con el asistente de instalación.
     m2:
-      og_description: A new way to Mashup. Coming soon.
+      og_description: Otra forma de combinar plugins con Mashup. Próximamente.
     pdfs:
-      generation_failed: Failed to generate PDF. Please try again.
+      generation_failed: No se ha podido generar el PDF. Vuelve a intentarlo.
       og_pdf:
-        og_description: TRMNL OG - The original ePaper display for your desk.
+        og_description: TRMNL OG · La pantalla ePaper original para tu escritorio.
       x_pdf:
-        og_description: TRMNL X - The next generation ePaper display.
+        og_description: TRMNL X · La pantalla ePaper de nueva generación.
   github_syncs:
     alerts:
       connection_failed: 'Error de conexión con GitHub: %{detail}'
