@@ -38,6 +38,7 @@
 - assistants.home_card_gallery.names.blog_posts
 - assistants.home_card_gallery.plugin_label
 - blog
+- compositions.editor_labels.ctrl_plus
 - compositions.form.color
 - compositions.form.variables
 - custom_plugins.simple_calendar.bengali.month_labels.1
@@ -95,6 +96,7 @@
 - custom_plugins.simple_calendar.indian.month_labels.7
 - custom_plugins.simple_calendar.indian.month_labels.8
 - custom_plugins.simple_calendar.indian.month_labels.9
+- dashboard.playlist_setup_progress.plugin_fallback
 - devices.edit.firmware
 - devices.index.virtual
 - discovery.badges.top_10
@@ -147,6 +149,7 @@
 - plugin_settings.row.fork
 - renders.notion.error_title_short
 - renders.place_of_the_day.square_km
+- shared.header.logo
 - signage.show.platforms.android_tv
 - timelines.activity.checkin.firmware
 - timelines.trace.units.minutes

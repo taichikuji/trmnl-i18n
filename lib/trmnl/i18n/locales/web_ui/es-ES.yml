@@ -384,19 +384,19 @@ es-ES:
       evening_salutation: "¡Buenas noches,"
     playlist_setup_progress:
       configure: "Configurar"
-      configured_count: "%{configured} of %{total} configured"
-      eyebrow: Playlist configuration
-      needs_configuration: Needs configuration
-      needs_values: Needs values for %{fields}
+      configured_count: "%{configured} de %{total} configurados"
+      eyebrow: Configuración de la lista de reproducción
+      needs_configuration: Por configurar
+      needs_values: Faltan valores para %{fields}
       plugin_fallback: Plugin
-      show_all: Show all (%{count})
-      show_less: Show less
-      title: Finish configuring your playlist
+      show_all: Ver todo (%{count})
+      show_less: Ver menos
+      title: Termina de configurar tu lista
     trmy_invite:
-      title: Try the Assistant
-      body: Ask for a plugin, mashup, or a fix in plain words.
-      cta: Ask trmy
-      dismiss: Dismiss
+      title: Prueba el asistente
+      body: Pide un plugin, un mashup o un arreglo con tus propias palabras.
+      cta: Preguntar a trmy
+      dismiss: Cerrar
   date:
     formats:
       day_month_long: "%A, %-d de %B"
@@ -4515,44 +4515,44 @@ es-ES:
       agent_panel: Agente
       toggle_agent: Mostrar u ocultar el agente
       resize_agent_panel: Cambiar el tamaño del panel del agente
-      add_bitmap_layer: Add bitmap layer
-      add_fill: Add fill
-      add_text_layer: Add text layer
-      color_controls: Color controls
-      composition_actions: Composition actions
-      edit_composition_for: Edit composition for %{name}
-      history_actions: History actions
-      no_variables_match: No variables match this search. Try a different name or keyword.
-      opacity: Opacity
-      pane_orientation_controls: Pane orientation controls
-      place_ellipsis: Place...
-      preview_mode: Preview mode
-      remove_fill: Remove fill
-      search: Search
-      select_a_layer: Select a layer to edit its settings.
-      show_raw_json: Show raw JSON
-      tools: Tools
-      x_position: X position
-      y_position: Y position
-      too_large_to_preview: Too large to show here. You can still insert it into your markup.
-      too_large_for_tree: Too large to show as a tree. The start of its JSON is below, and you can still insert it into your markup.
+      add_bitmap_layer: Añadir capa de mapa de bits
+      add_fill: Añadir relleno
+      add_text_layer: Añadir capa de texto
+      color_controls: Controles de color
+      composition_actions: Acciones de la composición
+      edit_composition_for: Editar composición de %{name}
+      history_actions: Acciones del historial
+      no_variables_match: No hay variables que coincidan. Prueba con otro nombre o palabra.
+      opacity: Opacidad
+      pane_orientation_controls: Controles de orientación de los paneles
+      place_ellipsis: Colocar…
+      preview_mode: Modo de vista previa
+      remove_fill: Quitar relleno
+      search: Buscar
+      select_a_layer: Selecciona una capa para editar sus ajustes.
+      show_raw_json: Mostrar JSON en bruto
+      tools: Herramientas
+      x_position: Posición X
+      y_position: Posición Y
+      too_large_to_preview: Es demasiado grande para mostrarlo aquí, pero puedes insertarlo en el código de marcado.
+      too_large_for_tree: Es demasiado grande para mostrarlo como árbol. Abajo tienes el principio del JSON. Puedes insertarlo en el código de marcado.
     editor_labels:
-      composition_not_ready: Composition is not ready yet.
-      could_not_load_selected_image: Could not load the selected image.
-      could_not_read_selected_file: Could not read the selected file.
+      composition_not_ready: La composición aún no está lista.
+      could_not_load_selected_image: No se ha podido cargar la imagen seleccionada.
+      could_not_read_selected_file: No se ha podido leer el archivo seleccionado.
       ctrl_plus: Ctrl+
-      ctrl_shift_plus: Ctrl+Shift+
-      disable_led_preview: Disable LED preview
-      export_failed: Export failed
-      image_too_large: Image is %{width}×%{height}. Maximum supported size is %{max_width}×%{max_height}.
-      sent: Sent!
-      show_layer: Show layer
-      unable_to_load_preset_image: Unable to load preset image.
-      unable_to_place_image: Unable to place image. Please try a different file.
-      unable_to_read_pixels: Unable to read pixels from image.
-      unlock_layer: Unlock layer
-      visibility_controlled_by_condition: Visibility is controlled by condition
-      webp_export_unsupported: WebP export is not supported in this browser
+      ctrl_shift_plus: Ctrl+Mayús+
+      disable_led_preview: Desactivar vista previa del LED
+      export_failed: No se ha podido exportar
+      image_too_large: La imagen mide %{width}×%{height}. El tamaño máximo admitido es %{max_width}×%{max_height}.
+      sent: ¡Enviado!
+      show_layer: Mostrar capa
+      unable_to_load_preset_image: No se ha podido cargar la imagen predefinida.
+      unable_to_place_image: No se ha podido colocar la imagen. Prueba con otro archivo.
+      unable_to_read_pixels: No se han podido leer los píxeles de la imagen.
+      unlock_layer: Desbloquear capa
+      visibility_controlled_by_condition: La visibilidad depende de una condición
+      webp_export_unsupported: Este navegador no permite exportar en WebP
   shared:
     impersonator:
       managing: Gestionando %{name}
@@ -4566,51 +4566,51 @@ es-ES:
       none: No hay resultados para «%{query}». Prueba con una palabra más corta.
     command_palette:
       hints:
-        press: Press
-        to_browse: to browse
-        to_close: to close
-        to_toggle: to toggle
-        open_or_show_all_html: Open %{enter} · Show all %{tab}
-        open_or_switch_html: Open %{enter} · Switch %{tab}
-        switch_html: Switch %{enter} · %{tab}
-      no_plugins_installed: No plugins installed yet
-      close: Close command palette
-      no_plugins: No plugins installed yet
-      no_results: No results found
-      search: Search
-      search_placeholder: Search...
-      title: Command Palette
-      top_result: Top Result
+        press: Pulsa
+        to_browse: para moverte
+        to_close: para cerrar
+        to_toggle: para alternar
+        open_or_show_all_html: Abrir %{enter} · Ver todo %{tab}
+        open_or_switch_html: Abrir %{enter} · Cambiar %{tab}
+        switch_html: Cambiar %{enter} · %{tab}
+      no_plugins_installed: Aún no hay plugins instalados
+      close: Cerrar paleta de comandos
+      no_plugins: Aún no hay plugins instalados
+      no_results: No hay resultados
+      search: Buscar
+      search_placeholder: Buscar…
+      title: Paleta de comandos
+      top_result: Mejor resultado
       items:
-        account_description: Manage account settings
-        add_device_description: Pair a new device with your TRMNL account
-        dashboard_description: Manage your TRMNL
-        devices_description: View and manage devices
-        framework_docs: Framework Docs
-        framework_docs_description: Browse TRMNL Framework docs
-        playlists: Playlists
-        playlists_description: Organize content
-        plugin_instance: Instance %{id}
-        plugins_description: Browse and open your plugins
+        account_description: Gestiona los ajustes de tu cuenta
+        add_device_description: Vincula un dispositivo a tu cuenta de TRMNL
+        dashboard_description: Gestiona tu TRMNL
+        devices_description: Consulta y gestiona tus dispositivos
+        framework_docs: Documentación del Framework
+        framework_docs_description: Consulta la documentación del Framework de TRMNL
+        playlists: Listas de reproducción
+        playlists_description: Organiza el contenido
+        plugin_instance: Instancia %{id}
+        plugins_description: Explora y abre tus plugins
         trmy: trmy
-        trmy_description: Ask for a plugin, a fix or a change in plain words
-        ask_trmy: Ask trmy “%{query}”
-        ask_trmy_description: Starts a new chat with what you typed
+        trmy_description: Pide un plugin, un arreglo o un cambio con tus propias palabras
+        ask_trmy: "Preguntar a trmy: «%{query}»"
+        ask_trmy_description: Abre un chat nuevo con lo que has escrito
       sections:
-        navigation: Navigation
+        navigation: Navegación
     blog_post_show:
-      duplicate: Duplicate
+      duplicate: Duplicar
     rss_feeds:
-      announcements: 'TRMNL: Announcements'
+      announcements: "TRMNL: Avisos"
       plugins: 'TRMNL: Plugins'
-      posts: 'TRMNL: Posts'
+      posts: "TRMNL: Publicaciones"
     header:
       logo: Logo
     nav:
-      contact: Contact
-      sidebar: Sidebar
+      contact: Contacto
+      sidebar: Barra lateral
     theme_preference:
-      system: System
+      system: Sistema
   account_invitations:
     show:
       title: Te han invitado
@@ -7274,41 +7274,41 @@ es-ES:
   integration_page:
     use_recipe: Usar la receta de la comunidad
     cta:
-      body: Our growing library supports work and personal needs, from your daily calendar to upcoming movies. New tools are added weekly.
-      title: Connect your favorite apps
-    customizable_options: Customizable options
-    enable: Enable this plugin
+      body: El catálogo sigue creciendo, tanto para el trabajo como para casa. Desde tu calendario hasta los próximos estrenos. Añadimos herramientas cada semana.
+      title: Conecta tus apps favoritas
+    customizable_options: Opciones personalizables
+    enable: Activar este plugin
     hero:
-      description: Your favorite tools, all the juice, without the squeeze.
-      learn_more: Learn More
+      description: Todo lo bueno de tus herramientas favoritas, sin complicarte.
+      learn_more: Más información
       title: Plugins
-    icon_alt: "%{name} TRMNL plugin"
+    icon_alt: "Plugin %{name} para TRMNL"
     list:
-      intro_html: Our growing library of official plugins and community %{link} supports work and personal needs, from your daily calendar to upcoming movies. New tools are added weekly.
-      plugins_available: plugins available
-      recipes_link: recipes
-    meta_title: "%{name} Plugin"
-    newly_added: Newly Added
-    popular_plugins: Popular Plugins
-    preview_alt: "%{name} plugin preview"
+      intro_html: El catálogo de plugins oficiales y %{link} de la comunidad sigue creciendo, tanto para el trabajo como para casa. Desde tu calendario hasta los próximos estrenos. Añadimos herramientas cada semana.
+      plugins_available: plugins disponibles
+      recipes_link: recetas
+    meta_title: "Plugin %{name}"
+    newly_added: Recién añadidos
+    popular_plugins: Plugins populares
+    preview_alt: "Vista previa del plugin %{name}"
     ranking: NO. %{rank} MOST POPULAR PLUGIN
     request:
-      body: Request a plugin - the TRMNL team is here to help.
-      card_description: Contribute to our roadmap!
-      card_name: Something else?
-      title: Can't find what you want?
+      body: Pide un plugin. El equipo de TRMNL está para ayudarte.
+      card_description: ¡Ayúdanos a decidir qué viene después!
+      card_name: ¿Buscas otra cosa?
+      title: ¿No encuentras lo que buscas?
     results:
-      community_recipes: Community recipes
+      community_recipes: Recetas de la comunidad
     scroll_gallery:
-      details_unavailable: Plugin details not available
+      details_unavailable: Detalles del plugin no disponibles
       user_count:
-        one: "%{users} user"
-        other: "%{users} users"
-    similar_plugins: Similar Plugins
-    catalog_og_description: Connect your favorite tools to stay focused.
-    og_description: "%{name} on TRMNL. %{description}."
-    paged_og_description: Browse page %{page} of TRMNL integrations for ePaper displays.
-    paged_og_title: Integrations - Page %{page}
+        one: "%{users} usuario"
+        other: "%{users} usuarios"
+    similar_plugins: Plugins parecidos
+    catalog_og_description: Conecta tus herramientas favoritas y mantén la concentración.
+    og_description: "%{name} en TRMNL. %{description}."
+    paged_og_description: Explora la página %{page} de integraciones de TRMNL para pantallas ePaper.
+    paged_og_title: Integraciones · Página %{page}
   byod_trials:
     ended:
       claim_license: "¿Ya has comprado una licencia BYOD? Reclámala con tu número de pedido."
