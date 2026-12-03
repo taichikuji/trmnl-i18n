@@ -1264,150 +1264,150 @@ es-ES:
         dark: Oscuro
         dark_mode_override: Forzar el modo oscuro
         days_ago: "hace %{count} d"
-        decrement: Decrement
-        default: Default
-        del_key: Del
-        delete: Delete
-        description: Description
-        deselect_or_cancel: Deselect or cancel
-        design: Design
-        dimensions: Dimensions
-        direction: Direction
+        decrement: Reducir
+        default: Predeterminado
+        del_key: Supr
+        delete: Eliminar
+        description: Descripción
+        deselect_or_cancel: Quitar la selección o cancelar
+        design: Diseño
+        dimensions: Dimensiones
+        direction: Dirección
         display: Display
-        dither: Dither
-        divider: Divider
-        document: Document
-        dots: Dots
+        dither: Tramado
+        divider: Separador
+        document: Documento
+        dots: Puntos
         drill_in: Drill in
         drill_out: Drill out
-        duplicate: Duplicate
+        duplicate: Duplicar
         echo: Echo
-        element_tree: Element tree
-        elements: Elements
-        emphasis: Emphasis
-        emphasis_1: Emphasis 1
-        emphasis_2: Emphasis 2
-        emphasis_3: Emphasis 3
-        end: End
+        element_tree: Árbol de elementos
+        elements: Elementos
+        emphasis: Énfasis
+        emphasis_1: Énfasis 1
+        emphasis_2: Énfasis 2
+        emphasis_3: Énfasis 3
+        end: Final
         error: Error
         error_count:
           one: "%{count} error"
-          other: "%{count} errors"
-        failed_to_load_templates: Failed to load templates.
-        fill: Fill
-        filled: Filled
-        fit_value: Fit Value
-        fixed_columns: Fixed columns
+          other: "%{count} errores"
+        failed_to_load_templates: No se han podido cargar las plantillas.
+        fill: Relleno
+        filled: Con relleno
+        fit_value: Ajustar valor
+        fixed_columns: Columnas fijas
         flex: Flex
-        font_size: Font Size
-        format_value: Format Value
+        font_size: Tamaño de letra
+        format_value: Dar formato al valor
         foundation: Foundation
-        gap: Gap
-        gauge_large: Gauge (large)
-        gauge_small: Gauge (small)
+        gap: Separación
+        gauge_large: Medidor (grande)
+        gauge_small: Medidor (pequeño)
         general: General
-        gray: Gray
-        grid: Grid
-        group_as_flex: Group as flex
-        group_header: Group Header
-        group_to_flex: Group to Flex
-        group_to_grid: Group to Grid
-        hidden: Hidden
-        horiz: Horiz
+        gray: Gris
+        grid: Cuadrícula
+        group_as_flex: Agrupar en Flex
+        group_header: Encabezado de grupo
+        group_to_flex: Pasar el grupo a Flex
+        group_to_grid: Pasar el grupo a cuadrícula
+        hidden: Oculto
+        horiz: Horiz.
         horizontal: Horizontal
-        hours_ago: "%{count}h ago"
-        image: Image
-        increment: Increment
-        indexed: Indexed
-        inherit: Inherit
-        inline: Inline
-        inline_style: Inline Style
-        item: Item
-        just_now: just now
-        justify: Justify
+        hours_ago: "hace %{count} h"
+        image: Imagen
+        increment: Aumentar
+        indexed: Indexado
+        inherit: Heredar
+        inline: En línea
+        inline_style: Estilo en línea
+        item: Elemento
+        just_now: ahora mismo
+        justify: Justificar
         key_alt: Alt
-        key_backspace: Backspace
-        key_command: Command
+        key_backspace: Retroceso
+        key_command: Comando
         key_control: Control
         key_ctrl: Ctrl
-        key_delete: Delete
-        key_down: Down
-        key_enter: Enter
-        key_escape: Escape
-        key_left: Left
-        key_option: Option
-        key_return: Return
-        key_right: Right
-        key_shift: Shift
-        key_space: Space
-        key_tab: Tab
+        key_delete: Supr
+        key_down: Flecha abajo
+        key_enter: Intro
+        key_escape: Esc
+        key_left: Flecha izquierda
+        key_option: Opción
+        key_return: Retorno
+        key_right: Flecha derecha
+        key_shift: Mayús
+        key_space: Espacio
+        key_tab: Tabulador
         key_up: Up
-        label: Label
-        landscape: Landscape
-        large: Large
+        label: Etiqueta
+        landscape: Horizontal
+        large: Grande
         last_saved_at: Last saved at %{absolute}
-        layout: Layout
-        layout_unavailable: Layout unavailable
-        layouts: Layouts
-        light: Light
-        line_chartkick: Line (Chartkick)
+        layout: Diseño
+        layout_unavailable: Diseño no disponible
+        layouts: Diseños
+        light: Claro
+        line_chartkick: Líneas (Chartkick)
         line_count:
-          one: "%{count} line"
-          other: "%{count} lines"
-        lines: Lines
-        link: Link
-        liquid_block: Liquid Block
+          one: "%{count} línea"
+          other: "%{count} líneas"
+        lines: Líneas
+        link: Enlace
+        liquid_block: Bloque Liquid
         liquid_named: 'Liquid: %{name}'
-        liquid_syntax: Liquid Syntax
-        liquid_syntax_element: This is Liquid syntax. Edit it in the code panel below.
-        liquid_template: Liquid Template
-        liquid_template_element: This element is from a Liquid template. Edit it in the Shared code panel.
-        liquid_template_element_named: This element is defined in the Liquid template "%{name}". Edit it in the Shared code panel.
-        loading_preview: Loading preview...
-        loading_template: Loading template...
-        loading_templates: Loading templates...
+        liquid_syntax: Sintaxis Liquid
+        liquid_syntax_element: Es código Liquid. Edítalo en el panel de código de abajo.
+        liquid_template: Plantilla Liquid
+        liquid_template_element: Este elemento viene de una plantilla Liquid. Edítalo en el panel de código compartido.
+        liquid_template_element_named: Este elemento se define en la plantilla Liquid «%{name}». Edítalo en el panel de código compartido.
+        loading_preview: Cargando vista previa…
+        loading_template: Cargando plantilla…
+        loading_templates: Cargando plantillas…
         log_count:
-          one: "%{count} log"
-          other: "%{count} logs"
-        loop: Loop
-        margin: Margin
-        marquee_select: Marquee select
-        max_columns: Max columns
-        max_h: Max H
-        max_height: Max height
-        max_w: Max W
+          one: "%{count} registro"
+          other: "%{count} registros"
+        loop: Bucle
+        margin: Margen
+        marquee_select: Seleccionar con un recuadro
+        max_columns: Máx. de columnas
+        max_h: Alto máx.
+        max_height: Altura máxima
+        max_w: Ancho máx.
         meta: Meta
-        min_h: Min H
-        min_track: Min track
-        min_w: Min W
-        minutes_ago: "%{count}m ago"
-        mixed: Mixed
-        modulation: Modulation
+        min_h: Alto mín.
+        min_track: Tamaño mínimo de pista
+        min_w: Ancho mín.
+        minutes_ago: "hace %{count} min"
+        mixed: Mixto
+        modulation: Modulación
         modulation_lines: "%{name} Lines"
-        mouse_click: Click
+        mouse_click: Clic
         mouse_click_lowercase: click
-        mouse_drag: Drag
-        mouse_drag_and_drop: Drag and drop
-        mouse_drag_lowercase: drag
-        mouse_right_click: Right-click
-        move_or_reorder: Move or reorder
-        multi_series_line: Multi-series line
-        network_error: Network error
+        mouse_drag: Arrastrar
+        mouse_drag_and_drop: Arrastrar y soltar
+        mouse_drag_lowercase: arrastrar
+        mouse_right_click: Clic derecho
+        move_or_reorder: Mover o reordenar
+        multi_series_line: Líneas con varias series
+        network_error: Error de red
         'no': 'No'
-        no_editable_settings: No editable settings
-        no_elements_yet: No elements yet
-        no_gap: No Gap
-        no_issues: No issues
-        no_snapshots: No snapshots
-        no_templates_available: No templates available
-        no_templates_found: No templates found.
-        no_wrap: No Wrap
-        none: None
+        no_editable_settings: No hay ajustes que editar
+        no_elements_yet: Aún no hay elementos
+        no_gap: Sin separación
+        no_issues: Sin problemas
+        no_snapshots: Sin versiones
+        no_templates_available: No hay plantillas disponibles
+        no_templates_found: No se han encontrado plantillas.
+        no_wrap: Sin salto de línea
+        none: Ninguno
         noscript: Noscript
-        not_yet_saved: Not yet saved
-        numeric_style: Numeric Style
-        object_fit: Object Fit
-        'off': 'Off'
+        not_yet_saved: Aún sin guardar
+        numeric_style: Estilo de los números
+        object_fit: Ajuste de imagen
+        'off': "Desactivado"
         'on': 'On'
         on_background: On background
         on_black: On black
