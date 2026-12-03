@@ -2136,19 +2136,19 @@ es-ES:
     create:
       success: Plugin creado y añadido a tu
       playlist: lista
-      plugin_not_found: Plugin not found.
+      plugin_not_found: No se ha encontrado el plugin.
     destroy:
       success: Plugin eliminado
     handle_canceled_consent: Consentimiento cancelado, por favor inténtelo de nuevo
     update:
       success: Configuración del plugin actualizada con éxito
       required_fields_missing: Rellena %{fields} para terminar de configurar este plugin.
-      oauth_disconnected: Settings saved. OAuth was disconnected because scopes changed. Please reconnect.
+      oauth_disconnected: Se han guardado los ajustes. Como han cambiado los permisos, se ha interrumpido la conexión por OAuth. Vuelve a conectarla.
       removed_options_in_use:
-        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
-        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
+        one: "Se han guardado los cambios. 1 instalación sigue usando los valores que has quitado: %{values}. Su pantalla podría dejar de funcionar si la plantilla ya no admite esos valores."
+        other: "Se han guardado los cambios. %{count} instalaciones siguen usando los valores que has quitado: %{values}. Sus pantallas podrían dejar de funcionar si la plantilla ya no admite esos valores."
     add_to_playlist:
-      added_to_device: Added to %{device}'s playlist
+      added_to_device: Añadido a la lista de reproducción de «%{device}»
     refresh_already_in_progress: Ya hay una actualización en curso. Tu pantalla se actualizará en breve.
     remote_select:
       awaiting_connection: Conecta tu cuenta en la sección OAuth de arriba y recarga esta página.
@@ -2165,7 +2165,7 @@ es-ES:
     index:
       no_plugin_settings_found: Todavía no has configurado este plugin.
       analytics: Estadísticas
-      meta_title: "%{plugin} Plugin Settings"
+      meta_title: "Ajustes del plugin %{plugin}"
       page_title: Plugins | %{company}
     health_status_banner:
       short_heading: Estadísticas del plugin
@@ -2273,17 +2273,17 @@ es-ES:
       empty: Todavía no has consultado a trmy.
       rate_limited: Has solicitado demasiadas revisiones hoy. Vuelve a intentarlo mañana.
       back: Volver al plugin
-      modal_title_required: trmy reviews each recipe before you submit
-      modal_intro_required: trmy, our internal review agent, runs your plugin through the trmnlp tests on TRMNL OG and TRMNL X, in landscape and portrait. Once trmy finds nothing that holds it back, you can submit, and a person on our support team takes it from there. trmy replies on a page here, and we email you the link, usually within an hour.
-      gate_closed: Ask trmy to review your latest version first. You can submit once trmy finds nothing that holds your recipe back, or once you tell us why you'd keep something as it is.
-      changed_since: You changed your recipe after this review. Ask trmy again before you submit.
-      passed: trmy found nothing that holds your recipe back. You can submit it now.
-      held: trmy asks for the changes above before you submit. Make them and ask again, or tell us below why you'd keep something as it is.
-      justification_label: Why keep it as it is?
-      justification_placeholder: The X text is smaller on purpose, so the whole week fits on one screen.
-      justification_submit: Save my reason
-      your_reason: Your reason. You can submit now, and our team reads it with your recipe.
-      failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
+      modal_title_required: trmy revisa cada receta antes de que la envíes
+      modal_intro_required: trmy, nuestro agente interno de revisión, ejecuta las pruebas de trmnlp con tu plugin en TRMNL OG y TRMNL X, tanto en horizontal como en vertical. Cuando no detecte ningún problema que bloquee el envío, podrás enviar la receta. Una persona de nuestro equipo de soporte continuará la revisión. trmy dejará su respuesta en una página de esta web y te enviaremos el enlace por correo, normalmente en menos de una hora.
+      gate_closed: Pide primero a trmy que revise la última versión de tu receta. Podrás enviarla cuando trmy no detecte ningún problema que bloquee el envío o cuando nos expliques por qué prefieres dejar algo como está.
+      changed_since: Has cambiado la receta desde esta revisión. Pide otra revisión a trmy antes de enviarla.
+      passed: trmy no ha encontrado nada que impida el envío. Ya puedes enviar la receta.
+      held: trmy te pide que hagas los cambios indicados arriba antes de enviar la receta. Hazlos y solicita otra revisión, o explica abajo por qué prefieres dejar algo como está.
+      justification_label: ¿Por qué prefieres dejarlo como está?
+      justification_placeholder: En TRMNL X, el texto es más pequeño a propósito para que quepa toda la semana en una sola pantalla.
+      justification_submit: Guardar mi explicación
+      your_reason: Tu explicación. Ya puedes enviar la receta. Nuestro equipo la leerá al revisar tu receta.
+      failed_too_large: trmy no ha podido revisar la receta porque contiene más de %{size} kB de texto y supera el límite que puede comprobar. Reduce el tamaño y solicita otra revisión, o envíala cuando esté lista para que la revise una persona de nuestro equipo.
     data_flow:
       title: Flujo de datos
       markup: Código de marcado
@@ -2309,25 +2309,25 @@ es-ES:
       read_only: Read Only
       recipe_master: Recipe Master
     api_endpoint_picker:
-      adapted_from: Adapted from
-      api_page_html: API Page &rarr;
-      back_to_search_html: "&larr; Back to search"
-      browse: Browse third-party APIs
-      docs_html: Docs &rarr;
-      example_endpoints: Example Endpoints
-      outdated_warning: Some endpoints may be outdated or require registration.
-      search_placeholder: Search APIs (e.g. weather, crypto, news)...
+      adapted_from: Adaptado de
+      api_page_html: Página de la API &rarr;
+      back_to_search_html: "&larr; Volver a la búsqueda"
+      browse: Explorar API de terceros
+      docs_html: Documentación &rarr;
+      example_endpoints: Ejemplos de endpoints
+      outdated_warning: Puede que algunos endpoints estén desactualizados o requieran registrarse.
+      search_placeholder: Buscar API (p. ej., tiempo, criptomonedas, noticias)…
     descriptions:
       example: 'Example: %{example}'
       more_options: "+ %{count} more"
     featured_image:
-      description: For marketplace and recipe pages.
-      generate: Generate marketplace preview
-      generating: Generating preview…
-      label: Featured Image
-      plugin_description: Preview shown to users before they install your plugin.
-      plugin_label: Plugin Featured Image
-      remove_confirm: Remove featured image?
+      description: Para el catálogo y las páginas de recetas.
+      generate: Generar vista previa para el catálogo
+      generating: Generando vista previa…
+      label: Imagen destacada
+      plugin_description: Vista previa que verán los usuarios antes de instalar el plugin.
+      plugin_label: Imagen destacada del plugin
+      remove_confirm: ¿Quitar la imagen destacada?
     featured_images:
       generating: Generating marketplace preview…
       remove_featured_image:
