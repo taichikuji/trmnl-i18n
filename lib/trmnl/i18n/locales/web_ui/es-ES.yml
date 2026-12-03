@@ -3303,17 +3303,15 @@ es-ES:
         pledge_later_rooms: Every room you add later is billed at the same price.
         pledge_billing: It holds on monthly and on yearly billing.
         pledge_resubscribe: If you cancel and subscribe again later, the price on that day applies.
-        eyebrow: TRMNL Booking pricing
-        title: The simplest pricing model on the block.
-        intro_plan: 'One plan, %{price} a room a month. It covers unlimited displays: TRMNL ePaper at the door, the tablets and TVs you already own, and hallway screens that show every room at once.'
-        intro_start: Start with one room and add more as you go. You don't need to know next year's numbers today.
-        no_contracts: No contracts
-        no_hidden_charges: No hidden charges
-        no_sales_call: No sales call
-        new_to_booking_html: |-
-          New to TRMNL Booking? It shows each room&#39;s calendar on a screen by the door, and anyone can book a free room with a QR code.
-          %{link}.
-        see_how_it_works: See how it works
+        eyebrow: Precios de TRMNL Booking
+        title: Un precio fácil de entender.
+        intro_plan: "Un plan, %{price} al mes por sala. Pantallas ilimitadas: las ePaper de TRMNL junto a la puerta, las tablets y TVs que ya tienes y las pantallas del pasillo que muestran todas las salas a la vez."
+        intro_start: Empieza con una sala y añade más conforme te hagan falta. No tienes por qué saber hoy cuántas vas a necesitar el año que viene.
+        no_contracts: Sin contratos
+        no_hidden_charges: Sin cargos ocultos
+        no_sales_call: Sin llamadas comerciales
+        new_to_booking_html: "¿Primera vez con TRMNL Booking? Te muestra el calendario de cada sala en una pantalla junto a la puerta, y cualquiera puede reservar una sala libre con un código QR.\n%{link}."
+        see_how_it_works: Ver cómo funciona
         pledge_eyebrow: The Price Lock Pledge
         pledge_title: Your price never goes up.
         pledge_description: The price you subscribe at is your price for as long as you stay subscribed. If we change our prices, the change is for new customers only.
