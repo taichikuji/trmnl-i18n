@@ -149,6 +149,7 @@
 - pages.x.comparison.no
 - playlist_items.playlist_item.mashup
 - plugin_recipes.show.strategies.webhook
+- plugin_settings.data_flow.markup
 - plugin_settings.row.fork
 - quotes.show.subtotal
 - quotes.show.total

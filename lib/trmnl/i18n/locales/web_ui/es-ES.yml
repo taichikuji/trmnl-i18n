@@ -1175,7 +1175,7 @@ es-ES:
         title_bar: Barra de título con información del plugin y detalles de la instancia.
         value: Muestra los datos con un formato uniforme.
       edit_plugin_settings: Editar los ajustes del plugin
-      feature_agent_description: Describe lo que quieres. La IA escribe y edita el código de marcado.
+      feature_agent_description: Describe lo que quieres. La IA escribe y edita el markup.
       feature_agent_title: Agente de código
       feature_grid_description: Todos tus diseños a la vez. Desplázate, acerca la vista y pasa de uno a otro al instante.
       feature_grid_title: Vista previa de varios diseños
@@ -1192,8 +1192,8 @@ es-ES:
       feature_sliders_description: Consulta y cambia todos los ajustes del Framework desde el editor, sin tocar el código.
       feature_sliders_title: Edición visual de propiedades
       force_refresh_plugin_data: Forzar la actualización de los datos del plugin
-      half_horizontal: Media horizontal
-      half_vertical: Media vertical
+      half_horizontal: Mitad horizontal
+      half_vertical: Mitad vertical
       history_and_save: Historial y guardado
       instance_fallback: Instancia %{id}
       labels:
@@ -1202,7 +1202,7 @@ es-ES:
         alignment: Alineación
         alt_text: Texto alternativo
         appearance: Aspecto
-        apply_template_to_all_views: Aplica esta plantilla a todas las vistas de marcado.
+        apply_template_to_all_views: Aplica esta plantilla a todas las vistas de markup.
         arrangement: Distribución
         aspect_ratio: Relación de aspecto
         assign: Asignar
@@ -1546,7 +1546,7 @@ es-ES:
     ai_assistant_inline:
       model_locked: TRMNL ha establecido tu modelo de IA
       composition_prefill: Adapta este plugin a Vestaboard
-      composition_empty_state: Crea un tablero de Vestaboard a partir de tu código de marcado y los datos en tiempo real.
+      composition_empty_state: Crea un tablero de Vestaboard a partir de tu markup y los datos en tiempo real.
       composition_placeholder: Pide un cambio en el tablero…
       ai_assistance_settings: Ajustes del asistente de IA
       chat_tabs: Pestañas de chat
@@ -1569,7 +1569,7 @@ es-ES:
       clone_replace_key_html: Sustituye %{placeholder} por tu clave de API de TRMNL antes de ejecutar el comando.
       clone_title: 1. Clona el plugin
       copy_command: Copiar comando
-      intro_html: "%{trmnlp} es una herramienta de línea de comandos para crear plugins de TRMNL en local. Edita el código de marcado con cualquier editor y pruébalo en el navegador. Cuando el plugin esté en GitHub, cada commit en %{branch} lo desplegará en TRMNL."
+      intro_html: "%{trmnlp} es una herramienta de línea de comandos para crear plugins de TRMNL en local. Edita el markup con cualquier editor y pruébalo en el navegador. Cuando el plugin esté en GitHub, cada commit en %{branch} lo desplegará en TRMNL."
       preview_body_html: En la nueva carpeta %{folder}, inicia el servidor de desarrollo y abre %{address}. La vista previa se actualiza cada vez que guardas.
       preview_title: 2. Pruébalo en local
       push_body: El proyecto clonado ya es un repositorio Git con un flujo de integración continua. Crea un repositorio en GitHub y sube el proyecto.
@@ -1611,19 +1611,19 @@ es-ES:
       code_agent_hint: Cuéntale al agente de código tu idea
       design_system_link: el sistema de diseño
       insert_variable: Insertar
-      empty_state_hint_html: Escribe código de marcado en el editor o busca componentes y diseños en %{design_system}.
+      empty_state_hint_html: Escribe markup en el editor o busca componentes y diseños en %{design_system}.
       examples: Ejemplos
       full: Completa
-      half_horizontal: Media horizontal
-      half_horizontal_short: Media H
-      half_vertical: Media vertical
-      half_vertical_short: Media V
+      half_horizontal: Mitad horizontal
+      half_horizontal_short: Mitad H
+      half_vertical: Mitad vertical
+      half_vertical_short: Mitad V
       layout_mode: Modo de diseño
       no_examples: No hay ejemplos en esta pestaña.
       no_plugins_match: No hay plugins que coincidan
       plugin_docs: Documentación del plugin
       premade_templates_hint: Empieza con una plantilla
-      preview_title: "Vista previa del editor de marcado: %{layout}"
+      preview_title: "Vista previa del editor de markup: %{layout}"
       quadrant: Cuadrante
       remove_transform: Eliminar script de transformación
       remove_transform_confirm: ¿Eliminar definitivamente el script de transformación del servidor? No se puede deshacer.
@@ -1639,7 +1639,7 @@ es-ES:
       view_size: Tamaño de la vista
       view_tabs: Pestañas de vista
       visual_preview_title: "Vista previa del editor visual: %{layout}"
-      write_markup_hint: Escribe el código de marcado en el panel Código
+      write_markup_hint: Escribe el markup en el panel Código
       zoom_in_hint: Amplía la vista para empezar
       phone_panel: Mostrar la vista previa o el código
       phone_panel_preview: Vista previa
@@ -1971,8 +1971,8 @@ es-ES:
         fork_warning: "Al hacer un fork, creas una copia de la receta que puedes editar. Los cambios del autor ya no llegan solos a tu copia: en los ajustes de tu plugin verás cuándo cambia la receta y podrás incorporar esos cambios desde allí."
     show:
       full_view_not_available: Vista completa no disponible
-      half_horizontal_view_not_available: Media horizontal no disponible
-      half_vertical_view_not_available: Media vertical no disponible
+      half_horizontal_view_not_available: Mitad horizontal no disponible
+      half_vertical_view_not_available: Mitad vertical no disponible
       quadrant_view_not_available: Vista de cuadrante no disponible
   plugin_recipes:
     connected: Receta conectada
@@ -2191,7 +2191,7 @@ es-ES:
       not_working_placeholder: Cuéntale al autor qué no ha funcionado para que pueda mejorarlo.
     mcp_key:
       title: Clave de API de MCP
-      description: Utiliza esta clave para conectar agentes de IA (Claude Desktop, etc.) y gestionar el código de marcado de este plugin.
+      description: Utiliza esta clave para conectar agentes de IA (Claude Desktop, etc.) y gestionar el markup de este plugin.
       copy_title: Copiar clave completa al portapapeles
       revoke: Revocar clave
       revoke_confirm: "¿Revocar esta clave de MCP? Los agentes conectados perderán el acceso."
@@ -2233,8 +2233,8 @@ es-ES:
       retry: Reintentar
       sizes: Tamaños
       full: Completa
-      half_horizontal: Media horizontal
-      half_vertical: Media vertical
+      half_horizontal: Mitad horizontal
+      half_vertical: Mitad vertical
       quadrant: Cuadrante
     test_request:
       button: Probar solicitud
@@ -2286,7 +2286,7 @@ es-ES:
       failed_too_large: trmy no ha podido revisar la receta porque contiene más de %{size} kB de texto y supera el límite que puede comprobar. Reduce el tamaño y solicita otra revisión, o envíala cuando esté lista para que la revise una persona de nuestro equipo.
     data_flow:
       title: Flujo de datos
-      markup: Código de marcado
+      markup: Markup
     ai_transform:
       no_route: Añade una clave de API en Cuenta → Agente o conecta un dispositivo TRMNL para ejecutar las instrucciones de este plugin.
       api_key_refused: "%{provider} ha rechazado tu clave de API. Revísala en Cuenta → Agente."
@@ -2362,8 +2362,8 @@ es-ES:
       destroy:
         success: Se ha revocado la clave de MCP.
     missing_markup_banner:
-      add_markup: Añadir código de marcado
-      message: Aún no hay diseño. El plugin no se mostrará hasta que añadas el código de marcado.
+      add_markup: Añadir markup
+      message: Aún no hay diseño. El plugin no se mostrará hasta que añadas el markup.
     multi_string_field:
       add_another: Añadir otro
       add_another_label: Añadir otro valor a %{field}
@@ -2444,10 +2444,10 @@ es-ES:
           other: Se han aplicado los cambios de la receta a %{count} archivos.
       files:
         markup_full: Pantalla completa
-        markup_half_horizontal: Media horizontal
-        markup_half_vertical: Media vertical
+        markup_half_horizontal: Mitad horizontal
+        markup_half_vertical: Mitad vertical
         markup_quadrant: Cuadrante
-        markup_shared: Código de marcado compartido
+        markup_shared: Markup compartido
         transform_js: Script de transformación
         tidbyt_canvas: Lienzo de Tidbyt
         vestaboard_canvas: Lienzo de Vestaboard
@@ -2561,9 +2561,9 @@ es-ES:
             recipe_overview:
               too_few_words: necesita al menos %{count} palabras o debe dejarse en blanco
             base:
-              invalid_markup_size: "Tamaño de marcado no válido: %{file}"
+              invalid_markup_size: "Tamaño del markup no válido: %{file}"
               link_account_first: Vincula tu cuenta antes de continuar.
-              read_only_recipe_install: Esta receta se ha instalado en modo de solo lectura. Haz un fork para editar los ajustes o el código de marcado.
+              read_only_recipe_install: Esta receta se ha instalado en modo de solo lectura. Haz un fork para editar los ajustes o el markup.
               recipe_has_installs: No se puede eliminar la receta mientras haya instalaciones que la usen.
               recipe_master_undeletable: No se puede eliminar la receta.
           async_polling_callback_url_missing: El sondeo asíncrono necesita {{ callback_url }} en la URL de sondeo para que tu servidor sepa dónde enviar los datos.
@@ -4534,8 +4534,8 @@ es-ES:
       tools: Herramientas
       x_position: Posición X
       y_position: Posición Y
-      too_large_to_preview: Es demasiado grande para mostrarlo aquí, pero puedes insertarlo en el código de marcado.
-      too_large_for_tree: Es demasiado grande para mostrarlo como árbol. Abajo tienes el principio del JSON. Puedes insertarlo en el código de marcado.
+      too_large_to_preview: Es demasiado grande para mostrarlo aquí, pero puedes insertarlo en el markup.
+      too_large_for_tree: Es demasiado grande para mostrarlo como árbol. Abajo tienes el principio del JSON. Puedes insertarlo en el markup.
     editor_labels:
       composition_not_ready: La composición aún no está lista.
       could_not_load_selected_image: No se ha podido cargar la imagen seleccionada.
@@ -6077,7 +6077,7 @@ es-ES:
         cta_description: Crea interfaces a medida con nuestras plantillas y la vista previa en directo.
         cta_title: ¿Listo para crear tu primer plugin?
         description_agents_html: ¿Prefieres usar tu propio editor? Conecta Claude, ChatGPT o Cursor a nuestro %{mcp_server_link} y añade nuestras %{agent_skills_link} para que tu IA cree plugins igual que la nuestra.
-        description_editor_html: Con los plugins privados puedes crear, probar y desplegar aplicaciones a medida. Con el editor de marcado, las plantillas con {{ variable }} y la vista previa en directo puedes diseñar pantallas para ePaper en minutos, solo con HTML. Nuestro %{design_system_link} admite también CSS y JS personalizados.
+        description_editor_html: Con los plugins privados puedes crear, probar y desplegar aplicaciones a medida. Con el editor de markup, las plantillas con {{ variable }} y la vista previa en directo puedes diseñar pantallas para ePaper en minutos, solo con HTML. Nuestro %{design_system_link} admite también CSS y JS personalizados.
         description_hosting_html: Guárdate lo que crees o compártelo en nuestro catálogo. Tú decides. Procesa los datos en nuestros servidores o %{encrypt_link} en los tuyos y descífralos en el propio dispositivo.
         design_system: sistema de diseño
         encrypt: cífralos
@@ -6738,7 +6738,7 @@ es-ES:
         no_screen_generation: el plugin no genera pantallas
         skip_screen_generation: el plugin ha decidido no generar la pantalla
         skip_display: el plugin ha decidido no mostrarse
-        markup_incomplete: código de marcado incompleto
+        markup_incomplete: markup incompleto
         render_crash_backoff: en pausa tras varios fallos del navegador durante la generación
         completed_after_deadline: terminó después de que venciera el plazo
         data_fetch_error: no se han podido obtener datos de la fuente
@@ -6746,7 +6746,7 @@ es-ES:
         invalid_url: la URL de origen no es válida
         access_token_expired: 'el token de acceso ha caducado: vuelve a conectar el plugin'
         transform_error: ha fallado la transformación de datos
-        liquid_syntax_error: el código de marcado contiene un error de sintaxis
+        liquid_syntax_error: el markup contiene un error de sintaxis
         size_too_large: la respuesta era demasiado grande
         render_timeout: no había ningún espacio de generación disponible antes del plazo
         dead_session: la sesión del navegador terminó durante la generación
@@ -6771,8 +6771,8 @@ es-ES:
   doorkeeper:
     scopes:
       read: Leer tus dispositivos, registros, listas de reproducción, ajustes de plugins y archivos privados de plugins
-      write: Modificar tus dispositivos, listas de reproducción, ajustes de plugins y código de marcado
-      content: Modificar tu código de marcado, ajustes de plugins, listas de reproducción y mashups, instalar recetas y enviar imágenes
+      write: Modificar tus dispositivos, listas de reproducción, ajustes de plugins y markup
+      content: Modificar tu markup, ajustes de plugins, listas de reproducción y mashups, instalar recetas y enviar imágenes
       devices: Modificar los ajustes de tus dispositivos e identificar un dispositivo
       delete: Eliminar ajustes de plugins y elementos de listas de reproducción, y vaciar la lista de reproducción de un dispositivo
       openid: Iniciar sesión en tu nombre
@@ -7607,7 +7607,7 @@ es-ES:
     plugin_entry:
       installs: "%{count} instalaciones"
       installs_and_forks: "%{installs} instalaciones, %{forks} forks"
-      installs_hint: Las instalaciones usan tu código de marcado y tus ajustes actuales, así que reciben tus cambios. Los forks son copias editables que se crean una vez y no reciben actualizaciones de tu plugin.
+      installs_hint: Las instalaciones usan tu markup y tus ajustes actuales, así que reciben tus cambios. Los forks son copias editables que se crean una vez y no reciben actualizaciones de tu plugin.
       reset_errors: Restablecer errores
       sizes_hint: Pantallas que muestran el plugin en cada tamaño. Si una pantalla lo muestra en varios tamaños, cuenta en cada uno. Estos recuentos van aparte de las instalaciones y los forks.
       sizes_html: Tamaños &mdash; %{sizes}
@@ -7786,7 +7786,7 @@ es-ES:
       account_settings: Ajustes de la cuenta
       api_key_setup: Para empezar, configura tu clave de API en %{link}.
       capability_api_search: Buscar una API externa de la que obtener datos
-      capability_markup: Crear o editar el marcado en cualquier tamaño
+      capability_markup: Crear o editar el markup en cualquier tamaño
       capability_preview: Generar vistas previas con tus datos reales
       capability_refresh: Obtener y actualizar las variables de la plantilla
       capability_validate: Validar Liquid y transform_js
@@ -7795,7 +7795,7 @@ es-ES:
       close_chat_failed: No se ha podido cerrar el chat.
       close_chat_network_error: "Error de red al cerrar el chat: %{error}"
       closed_chats_load_failed: No se han podido cargar los chats cerrados.
-      composer_placeholder: Describe el diseño de tu plugin o pide un cambio en el código de marcado…
+      composer_placeholder: Describe el diseño de tu plugin o pide un cambio en el markup…
       continue_anyway: Continuar igualmente
       create_chat_failed: No se ha podido crear un chat.
       create_chat_network_error: "Error de red al crear el chat: %{error}"
@@ -7839,8 +7839,8 @@ es-ES:
         active: Leyendo el tablero
         past: Tablero leído
       read_markup:
-        active: Leyendo el código de marcado
-        past: Código de marcado leído
+        active: Leyendo el markup
+        past: Markup leído
       refresh_data:
         active: Actualizando datos
         past: Datos actualizados
@@ -7881,8 +7881,8 @@ es-ES:
         active: Escribiendo el tablero
         past: Tablero escrito
       write_markup:
-        active: Escribiendo el código de marcado
-        past: Código de marcado escrito
+        active: Escribiendo el markup
+        past: Markup escrito
       write_settings:
         active: Actualizando ajustes
         past: Ajustes actualizados
