@@ -3173,7 +3173,7 @@ es-ES:
         settings_updated: Ajustes guardados.
       landing:
         meta_title: Pantallas de horarios y sistema de reservas para salas de reuniones
-        ical_feeds: iCal feeds
+        ical_feeds: Calendarios iCal
         testimonials:
           almond_board: En el Almond Board of California tenemos reuniones. ¡MUCHAS reuniones! Con Booking fue muy sencillo poner pantallas a la entrada de nuestras salas para que los invitados encuentren la sala correcta. ¡Ryan y su equipo han sido fantásticos!
           valley_legal: Usamos pantallas TRMNL a la entrada de nuestras salas de conferencias para mostrar las reservas en tiempo real. Las de recepción se actualizan solas con la agenda del día y los avisos. Queda profesional y funciona sin tener que tocar nada.
@@ -3197,26 +3197,26 @@ es-ES:
         management_description: Para mostrar el horario de una sala se suelen usar tabletas encendidas todo el día, con cables por medio, recargas constantes y suscripciones caras. TRMNL ofrece una alternativa sencilla y de bajo consumo para gestionar espacios de trabajo.
         wireless_title: Instalación sin cables
         wireless_description: Coloca la pantalla directamente en un cristal, en la puerta de la sala o en una pared de pladur, sin taladrar ni tender cableado PoE. La batería dura meses entre cargas.
-        glare_title: Zero glare, 180° visibility
-        glare_description: Crisp ePaper screens read like printed signs from across the hall under bright office fluorescent lights or direct sunlight, with zero distracting blue light.
-        ghost_meetings_title: Stop ghost meetings
-        ghost_meetings_description: Free up empty rooms with easy check-ins and on-the-spot mobile reservations, ensuring your meeting room booking system stays in sync with real-world room usage.
-        displays_eyebrow: Meeting room displays
-        displays_title: Spot availability from across the hall.
-        displays_description: 'Booking makes things simple: see the current meeting, when it ends, who booked it and attendance details, without opening a phone. Our battery-friendly ePaper screens update every few minutes to keep office room booking accurate.'
-        displays_alt: TRMNL meeting room schedule display showing occupied status and current meeting details
-        walk_up_eyebrow: Booking on the spot
-        walk_up_title: Scan to instantly reserve from any phone.
-        walk_up_description: Scan the on-screen QR code, pick a time slot or future date, and the room is yours. Zero friction, no logins, and no apps to download. Bookings sync instantly with Google or Microsoft calendars to prevent double bookings.
-        walk_up_alt: Conference room reservation system walk-up QR code booking screen on mobile
-        hallway_eyebrow: Office hallway display
-        hallway_title: Multiple room schedules on one screen.
-        hallway_description: Show every meeting room, conference room, hot desk or vehicle on a single display. Group resources into collections of up to %{grid_size} in a grid or %{list_size} in a list. One QR code lets visitors choose which space to reserve.
-        hallway_alt: Multi-room office hallway display showing conference room availability grid
-        browser_eyebrow: Any screen with a browser
-        browser_title: Already have a TV or tablet? Use it too.
-        browser_description: Open any room or collection at its own private URL on an LCD screen, TV or tablet. You're only billed once for the room, not the number of displays.
-        browser_alt: Meeting room schedule open in a browser on a tablet, with the booking QR code
+        glare_title: Sin reflejos. Visibilidad de 180°.
+        glare_description: Las pantallas ePaper se leen como un cartel impreso desde el otro lado del pasillo, con fluorescentes de oficina o a pleno sol. Sin luz azul que distraiga.
+        ghost_meetings_title: Adiós a las reuniones fantasma
+        ghost_meetings_description: Libera las salas que se han reservado pero están vacías. Confirmar que has llegado es fácil y puedes reservar al momento desde el móvil. Así, el calendario refleja qué salas se están usando de verdad.
+        displays_eyebrow: Pantallas para salas de reuniones
+        displays_title: Mira qué salas están libres desde el otro lado del pasillo.
+        displays_description: "Con Booking ves la reunión en curso, cuándo termina, quién la reservó y los detalles de asistencia, sin sacar el móvil. Nuestras pantallas ePaper de bajo consumo se actualizan cada pocos minutos para que las reservas estén al día."
+        displays_alt: Pantalla TRMNL con una sala ocupada y los detalles de la reunión en curso
+        walk_up_eyebrow: Reservas al momento
+        walk_up_title: Escanea y reserva al instante desde cualquier móvil.
+        walk_up_description: Escanea el código QR de la pantalla, elige una hora o una fecha y la sala es tuya. Sin iniciar sesión ni descargar apps. Las reservas se sincronizan al instante con los calendarios de Google o Microsoft para evitar duplicados.
+        walk_up_alt: Pantalla de reserva de salas desde el móvil mediante un código QR
+        hallway_eyebrow: Pantallas para el pasillo
+        hallway_title: Los horarios de varias salas, en una pantalla.
+        hallway_description: Muestra salas, puestos compartidos o vehículos en una sola pantalla. Agrupa hasta %{grid_size} recursos por colección en cuadrícula o %{list_size} en lista. Con un solo código QR, los visitantes eligen qué espacio reservar.
+        hallway_alt: Pantalla de pasillo con una cuadrícula que muestra qué salas de reuniones están libres
+        browser_eyebrow: Cualquier pantalla con navegador
+        browser_title: ¿Ya tienes una TV o tablet? Úsala también.
+        browser_description: Abre la URL privada de cualquier sala o colección en una pantalla LCD, una TV o una tablet. Solo pagas una vez por la sala, da igual cuántas pantallas uses.
+        browser_alt: Horario de una sala abierto en el navegador de una tablet, con el código QR para reservar
         how_it_works_eyebrow: Cómo funciona
         how_it_works_title: Configúralo en minutos.
         how_it_works_description: Tres pasos, sin llamadas comerciales.
@@ -3245,7 +3245,7 @@ es-ES:
         try_it_title: Pruébalo en tu sala más reservada.
         try_it_description_html: Instala Booking, conecta un calendario y pon una sala en pantalla.<br>Los primeros %{days} días son gratis.
         install_booking: Instalar Booking
-        og_description: Smart ePaper meeting room schedule displays and conference room booking system. Show real-time calendar availability, prevent double-bookings, and book rooms with QR codes.
+        og_description: Pantallas ePaper y reservas de salas de reuniones. Muestra qué salas están libres en tiempo real, evita reservas duplicadas y reserva por QR.
         faq:
           visitor_account:
             question: ¿Los visitantes necesitan una cuenta de TRMNL para reservar?
@@ -3280,7 +3280,7 @@ es-ES:
           virtual_device:
             question: ¿Puedo probarlo sin un TRMNL?
             answer: Sí. Crea un dispositivo virtual gratis, instala Booking y comprueba cómo se ven tus salas en pantalla antes de comprar nada.
-        software_application_description: Smart ePaper conference room schedule displays and meeting room booking system for Google Workspace and Microsoft 365.
+        software_application_description: Pantallas ePaper y sistema de reservas para salas de reuniones, con Google Workspace y Microsoft 365.
       marketing:
         setup_quote: "«Creo que tardé 10 minutos en configurar todo sin mirar la docu. Fue muy fácil y no tuve ninguna complicación. Las colecciones son intuitivas y geniales»."
         code_orange_quote: "«TRMNL tiene el equilibrio justo: es lo bastante abierto para trastear y no tenemos que encargarnos de gestionarlo»."
@@ -3536,49 +3536,49 @@ es-ES:
             model_title: Recomendación y prescripción
             model_description: Presentas Booking al cliente y, si quieres, te encargas del montaje y la instalación. La configuración técnica va aparte.
       trade_ins:
-        eyebrow: Trade-in offers
-        title: Make the switch & we’ll sweeten the deal.
-        email_hint: We’ll reply here once we check your files.
-        file_types: PDF, JPEG, PNG, WebP or HEIC.
+        eyebrow: Ofertas para cambiar a Booking
+        title: Cámbiate a Booking. Te lo ponemos fácil.
+        email_hint: Te responderemos aquí cuando hayamos revisado tus archivos.
+        file_types: PDF, JPEG, PNG, WebP o HEIC.
         file_limit_multiple:
-          one: Up to %{count} file, %{size} each.
-          other: Up to %{count} files, %{size} each.
-        file_limit_single: Up to %{size}.
-        drop_hint: Drag & drop, or click to choose.
-        tap_hint: Tap to choose.
-        uploading: Uploading…
-        thanks_title: Unshackled.
-        thanks_reply_html: We’ll write to %{email}.
-        throttled: Too many uploads from your network. Try again in an hour.
+          one: Hasta %{count} archivo de %{size}.
+          other: Hasta %{count} archivos de %{size} cada uno.
+        file_limit_single: Hasta %{size}.
+        drop_hint: Arrastra los archivos o haz clic para elegirlos.
+        tap_hint: Toca para elegir.
+        uploading: Subiendo archivos…
+        thanks_title: Ya has dado el paso.
+        thanks_reply_html: Te escribiremos a %{email}.
+        throttled: Se han subido demasiados archivos desde tu red. Vuelve a intentarlo en una hora.
         offers:
           joan_subscription:
-            title: Already paying for Joan Workplace?
-            description: Get TRMNL Booking free for the time remaining on your contract with Joan, up to 12 months. We’ll also throw in volume pricing on our devices at any quantity.
-            call_to_action: Convert existing Joan subscription
-            files_label: Copy of your Joan subscription invoice
-            submit_label: Upload invoice
-            thanks: We’ll check your invoice and set up your free months.
+            title: ¿Ya pagas por Joan Workplace?
+            description: Usa TRMNL Booking gratis durante el tiempo que te quede de contrato con Joan, hasta 12 meses. Además, te aplicamos el descuento por volumen en nuestros dispositivos, compres los que compres.
+            call_to_action: Cambiar desde Joan
+            files_label: Copia de la factura de tu suscripción a Joan
+            submit_label: Subir factura
+            thanks: Revisaremos tu factura y activaremos tus meses gratis.
           joan_device:
-            title: Already have Joan hardware?
-            description: We'll share instructions to run TRMNL natively on your Joan display, or credit you a free resource year for sending a photo of retired Joan devices.
-            call_to_action: Claim free resource-year
-            files_label: Photo(s) of TRMNL mogging Joan
-            submit_label: Upload photo(s)
-            thanks: We’ll check your photos and add your free resource-year.
+            title: ¿Ya tienes una pantalla Joan?
+            description: Te explicamos cómo usar TRMNL de forma nativa en tu pantalla Joan o, si nos mandas una foto de los dispositivos Joan que hayas retirado, te damos un año gratis para un recurso.
+            call_to_action: Pedir un año gratis
+            files_label: Fotos de TRMNL ganándole la partida a Joan
+            submit_label: Subir fotos
+            thanks: Revisaremos tus fotos y te añadiremos un año gratis para un recurso.
           robin_subscription:
-            title: Already paying for Robin?
-            description: Get TRMNL Booking free for the time remaining on your contract with Robin, up to 12 months. We’ll also throw in volume pricing on our devices at any quantity.
-            call_to_action: Convert existing Robin subscription
-            files_label: Copy of your Robin subscription invoice
-            submit_label: Upload invoice
-            thanks: We’ll check your invoice and set up your free months.
+            title: ¿Ya pagas por Robin?
+            description: Usa TRMNL Booking gratis durante el tiempo que te quede de contrato con Robin, hasta 12 meses. Además, te aplicamos el descuento por volumen en nuestros dispositivos, compres los que compres.
+            call_to_action: Cambiar desde Robin
+            files_label: Copia de la factura de tu suscripción a Robin
+            submit_label: Subir factura
+            thanks: Revisaremos tu factura y activaremos tus meses gratis.
           envoy_subscription:
-            title: Already paying for Envoy?
-            description: Get TRMNL Booking free for the time remaining on your contract with Envoy, up to 12 months. We’ll also throw in volume pricing on our devices at any quantity.
-            call_to_action: Convert existing Envoy subscription
-            files_label: Copy of your Envoy subscription invoice
-            submit_label: Upload invoice
-            thanks: We’ll check your invoice and set up your free months.
+            title: ¿Ya pagas por Envoy?
+            description: Usa TRMNL Booking gratis durante el tiempo que te quede de contrato con Envoy, hasta 12 meses. Además, te aplicamos el descuento por volumen en nuestros dispositivos, compres los que compres.
+            call_to_action: Cambiar desde Envoy
+            files_label: Copia de la factura de tu suscripción a Envoy
+            submit_label: Subir factura
+            thanks: Revisaremos tu factura y activaremos tus meses gratis.
       plans:
         trial_calendars: Conecta los calendarios que ya usas
         trial_screens: Muestra tus salas en un TRMNL, una tablet o una TV
@@ -4077,45 +4077,45 @@ es-ES:
             question: ¿Cuesta más mostrar una sala en varias pantallas?
             answer: No. Booking cuesta $%{price} al mes o $%{annual_price} al año por cada recurso reservable. Una sala en una pantalla ePaper y en una tablet cuenta una sola vez.
       pricing_estimate:
-        page_title: TRMNL Booking cost estimate
-        cost_estimate: Cost estimate
+        page_title: Presupuesto de TRMNL Booking
+        cost_estimate: Presupuesto
         rooms:
-          one: "%{count} room"
-          other: "%{count} rooms"
+          one: "%{count} sala"
+          other: "%{count} salas"
         years:
-          one: "%{count} year"
-          other: "%{count} years"
-        title: TRMNL Booking for %{rooms} over %{years}
-        subtitle_yearly: Hardware you buy once, and the Booking subscription billed yearly, in US dollars.
-        subtitle_monthly: Hardware you buy once, and the Booking subscription billed monthly, in US dollars.
-        total_for: Total for %{years}
-        per_room_per_month: Per room, per month
-        first_year: First year
-        then_per_year: then %{amount} a year
-        capital_expenditure: Capital expenditure
+          one: "%{count} año"
+          other: "%{count} años"
+        title: TRMNL Booking para %{rooms} durante %{years}
+        subtitle_yearly: Hardware de pago único y suscripción a Booking con facturación anual, en dólares estadounidenses.
+        subtitle_monthly: Hardware de pago único y suscripción a Booking con facturación mensual, en dólares estadounidenses.
+        total_for: Total en %{years}
+        per_room_per_month: Por sala y mes
+        first_year: Primer año
+        then_per_year: después, %{amount} al año
+        capital_expenditure: Inversión inicial
         hardware: Hardware
-        hardware_description: Purchase once. Own outright. Reuse in future years.
-        hardware_item: "%{count} × %{name} at %{price}"
-        no_hardware: 'No hardware: the rooms show on screens you already own'
-        operating_expenditure: Operating expenditure
+        hardware_description: Lo compras una sola vez. Es tuyo y puedes reutilizarlo en años posteriores.
+        hardware_item: "%{count} × %{name} a %{price} por unidad"
+        no_hardware: "Sin hardware nuevo: muestra las salas en las pantallas que ya tienes"
+        operating_expenditure: Gastos recurrentes
         software: Software
-        software_description: Recurring subscription. Predictable ongoing cost.
-        subscription_yearly: 'Booking: %{rooms} × %{price} a year × %{years}'
-        subscription_monthly: 'Booking: %{rooms} × %{price} a month × %{months} months'
-        platform_fee: Platform fee
-        per_display_fee: Per-display fee
-        calendar_connections: Calendar connections
-        cost_by_year: Cost of ownership by year
-        cost_per_room: Cost per room
-        cost_per_room_breakdown: "%{total} ÷ %{rooms} = %{per_room} a room over %{years}: %{hardware} of hardware and %{subscription} of Booking."
-        cost_per_room_monthly_html: That is <strong>%{amount} a room a month</strong>, hardware included.
-        notes: Notes
-        yearly_billing_saves: Yearly billing saves %{amount} against monthly billing over %{years}.
-        yearly_billing_would_save: Yearly billing would save %{amount} over %{years}.
-        price_lock: 'The Price Lock Pledge: the price you subscribe at stays your price for as long as you stay subscribed. No contract, and you can cancel at any time.'
-        volume_discount: TRMNL displays ship directly from us, the manufacturer. From %{minimum} displays, each costs %{discount} less, with a quote.
-        warehouses: Prices are from our US warehouse. Our EU warehouse has its own EU prices, not a conversion from dollars.
-        not_included: Shipping, duties and taxes are not included.
+        software_description: Suscripción recurrente, con un coste previsible.
+        subscription_yearly: "Booking: %{rooms} × %{price} al año × %{years}"
+        subscription_monthly: "Booking: %{rooms} × %{price} al mes × %{months} meses"
+        platform_fee: Cuota de plataforma
+        per_display_fee: Cuota por pantalla
+        calendar_connections: Conexiones a calendarios
+        cost_by_year: Coste acumulado por año
+        cost_per_room: Coste por sala
+        cost_per_room_breakdown: "%{total} ÷ %{rooms} = %{per_room} por sala durante %{years}: %{hardware} de hardware y %{subscription} de Booking."
+        cost_per_room_monthly_html: Son <strong>%{amount} al mes por sala</strong>, hardware incluido.
+        notes: Notas
+        yearly_billing_saves: Con el pago anual ahorras %{amount} frente al mensual en %{years}.
+        yearly_billing_would_save: Con el pago anual ahorrarías %{amount} en %{years}.
+        price_lock: "Garantía de precio fijo: tu precio no sube mientras mantengas la suscripción. Sin contrato. Cancela cuando quieras."
+        volume_discount: Enviamos las pantallas TRMNL directamente, sin intermediarios. A partir de %{minimum} pantallas, cada una cuesta %{discount} menos, previo presupuesto.
+        warehouses: Los precios son los de nuestro almacén de EE. UU. El almacén de la UE tiene sus propios precios, no una conversión de dólares.
+        not_included: No se incluyen envío, aranceles ni impuestos.
       pricing_estimates:
         busy: Hay demasiadas estimaciones de coste en curso. Vuelve a intentarlo en unos minutos.
       subscription_calculator:
