@@ -861,78 +861,78 @@ es-ES:
             label: "Algo intermedio"
             sub: "Horario equilibrado"
       interests:
-        eyebrow: Interests
-        text: Pick everything that sounds like you.
-        sub: Select as many as you want. We'll make it work.
+        eyebrow: Intereses
+        text: ¿Qué temas te interesan?
+        sub: Elige tantos como quieras. Los tendremos en cuenta al hacerte recomendaciones.
         options:
           news_junkie:
-            label: News
+            label: Noticias
           data_nerd:
-            label: Data & analytics
+            label: Datos y análisis
           sports_fan:
-            label: Sports
+            label: Deportes
           crypto_degen:
-            label: Crypto
+            label: Criptomonedas
           parent:
-            label: Parenting
+            label: Crianza
           pet_owner:
-            label: Pets
+            label: Mascotas
           developer:
-            label: Developer
+            label: Programación
           designer:
-            label: Design
+            label: Diseño
           gamer:
-            label: Games
+            label: Juegos
           fitness:
-            label: Fitness
+            label: Ejercicio
           stocks_markets:
-            label: Markets
+            label: Mercados
           weather_watcher:
-            label: Weather
+            label: El tiempo
           commuter:
-            label: Commute
+            label: Desplazamientos
           art_lover:
-            label: Art & photo
+            label: Arte y fotografía
           music_head:
-            label: Music
+            label: Música
           productivity_freak:
-            label: Productivity
+            label: Productividad
           office_manager:
-            label: Workplace booking
+            label: Reservas en la oficina
       audience:
-        eyebrow: For
-        text: Who is this TRMNL for?
-        sub: If it's shared, we'll keep content household-friendly and avoid private feeds by default.
+        eyebrow: Para quién
+        text: ¿Quién va a usar este TRMNL?
+        sub: Si lo compartes, te sugeriremos contenido adecuado para todos y no incluiremos fuentes privadas por defecto.
         options:
           just_me:
-            label: Just me
-            sub: Solo setup
+            label: Solo yo
+            sub: Uso personal
           family:
-            label: Family
-            sub: Shared household
+            label: Familia
+            sub: Para compartir en casa
           roommates:
-            label: Roommates
-            sub: Flatmates
+            label: Compañeros de piso
+            sub: En un piso compartido
           coworkers:
-            label: Coworkers
-            sub: At the office
+            label: Compañeros de trabajo
+            sub: En la oficina
           not_for_me:
-            label: A gift
-            sub: Not for me
+            label: Es un regalo
+            sub: Para otra persona
       variety:
-        eyebrow: Cadence
-        text: How much variety do you want?
-        sub: Your TRMNL can hold one view all day, or rotate through many. You can change this any time.
+        eyebrow: Variedad
+        text: ¿Cuánta variedad quieres?
+        sub: Tu TRMNL puede mostrar lo mismo todo el día o alternar entre varias pantallas. Puedes cambiarlo cuando quieras.
         options:
           keep_it_steady:
-            label: Keep it steady
-            sub: Same signals, always
+            label: La misma pantalla
+            sub: Siempre la misma información
           mix_it_up:
-            label: Mix it up
-            sub: Rotate a few
+            label: Variar un poco
+            sub: Alternar unas pocas pantallas
           always_new:
-            label: Always something new
-            sub: Surprise me
+            label: Algo nuevo cada vez
+            sub: Sorpréndeme
     intro:
       eyebrow: Descubrir
       title: Adapta tu TRMNL a tu día a día
@@ -947,7 +947,7 @@ es-ES:
       apply_title: Empieza con una configuración a tu medida
       apply_description: Te proponemos un horario y unos ajustes para el dispositivo. Puedes cambiarlos cuando quieras.
     question:
-      select_all: Select all that apply
+      select_all: Marca todas las opciones que correspondan
       pick_at_least_one: Pick at least one to continue.
     shell_header:
       close: Cerrar Descubrir
@@ -8280,32 +8280,32 @@ es-ES:
       archived:
         one: 1 archived chat
         other: "%{count} archived chats"
-      today: Today
-      earlier: Earlier
+      today: Hoy
+      earlier: Anteriores
     composer:
       label: "Mensaje"
       placeholder: "Escribe a trmy"
       send: "Enviar"
       used_up:
-        one: Ya has usado todos tus mensajes gratuitos de trmy de hoy. Podrás volver a usarlos en una hora aproximadamente. Para seguir ahora, añade saldo para IA.
-        other: Ya has usado todos tus mensajes gratuitos de trmy de hoy. Podrás volver a usarlos en unas %{count} horas. Para seguir ahora, añade saldo para IA.
+        one: Ya has usado todos tus mensajes gratuitos de trmy de hoy. Podrás volver a usarlos en una hora aproximadamente. Para seguir ahora, añade créditos de IA.
+        other: Ya has usado todos tus mensajes gratuitos de trmy de hoy. Podrás volver a usarlos en unas %{count} horas. Para seguir ahora, añade créditos de IA.
       everyone_used_up:
-        one: Se han agotado los mensajes gratuitos de trmy de hoy para todo el mundo. Volverán en una hora aproximadamente. Para seguir ahora, añade saldo para IA.
-        other: Se han agotado los mensajes gratuitos de trmy de hoy para todo el mundo. Volverán en unas %{count} horas. Para seguir ahora, añade saldo para IA.
-      no_device: Los mensajes gratuitos de trmy están incluidos si tienes un dispositivo TRMNL en tu cuenta. Para usar trmy ahora, añade saldo para IA.
-      add_credit: Añadir saldo para IA
+        one: Se han agotado los mensajes gratuitos de trmy de hoy para todo el mundo. Volverán en una hora aproximadamente. Para seguir ahora, añade créditos de IA.
+        other: Se han agotado los mensajes gratuitos de trmy de hoy para todo el mundo. Volverán en unas %{count} horas. Para seguir ahora, añade créditos de IA.
+      no_device: Los mensajes gratuitos de trmy están incluidos si tienes un dispositivo TRMNL en tu cuenta. Para usar trmy ahora, añade créditos de IA.
+      add_credit: Añadir créditos de IA
       full: Este chat ya es muy largo. Abre otro para que las respuestas sigan siendo rápidas y cuesten menos.
       privacy: trmy runs through OpenRouter, routed only to providers that keep no data and never train on it.
-      hint: Enter sends. Shift+Enter adds a line.
+      hint: Pulsa Intro para enviar. Mayús + Intro añade una línea.
     device_card:
-      seen: Seen %{time} ago
-      never_seen: Never seen
+      seen: Última conexión hace %{time}
+      never_seen: Todavía no se ha conectado
     errors:
       failed: Something went wrong. Please try again.
       secret: This looks like %{kind}. Never paste secrets here; when trmy needs one, it asks with a private form the AI cannot read.
       busy: Please wait for the current reply to finish.
       too_many_steps: trmy stopped this reply after too many steps. Ask again with a smaller request.
-      allowance_used: trmy ha interrumpido la respuesta porque se te han agotado los mensajes gratuitos de hoy y el saldo para IA.
+      allowance_used: trmy ha interrumpido la respuesta porque se te han agotado los mensajes gratuitos de hoy y los créditos de IA.
       stopped: trmy stopped before it answered. Please try again.
     event:
       run_action_html: "<strong>%{action}</strong>?"
@@ -8343,15 +8343,15 @@ es-ES:
     show:
       archive: Archive
       unarchive: Unarchive
-      new_chat: New chat
+      new_chat: Nuevo chat
       thinking: Thinking…
-      intro: Ask trmy to change your devices, playlists and plugins, or to show what a screen shows now.
+      intro: Pídele a trmy que cambie tus dispositivos, listas de reproducción o plugins, o que te enseñe qué se ve ahora en una pantalla.
       examples:
       - Which device has the lowest battery?
       - What's on my playlist right now?
       - Show me what my TRMNL shows now
     chat_actions:
-      menu: Chat actions
+      menu: Opciones del chat
       rename: Rename
       name: Chat name
     device_list:
@@ -8363,15 +8363,15 @@ es-ES:
         other: "%{count} more devices"
     playlist_card:
       items:
-        one: 1 item
-        other: "%{count} items"
-      now: Showing now
-      hidden: Hidden
-      open: Open playlist
-      empty: This playlist is empty.
+        one: 1 elemento
+        other: "%{count} elementos"
+      now: En pantalla
+      hidden: Oculto
+      open: Abrir lista de reproducción
+      empty: Esta lista de reproducción está vacía.
       more:
-        one: 1 more item
-        other: "%{count} more items"
+        one: 1 elemento más
+        other: "%{count} elementos más"
     plugin_analytics_card:
       title: Your published plugins
       installs: installs
@@ -8392,7 +8392,7 @@ es-ES:
       empty: No logs yet.
       title_with_levels: "%{name}: latest %{levels} logs"
     home:
-      title: Home
+      title: Inicio
       keep: Pin to home
       kept: Pinned to home
       remove: Remove from home
@@ -8402,11 +8402,11 @@ es-ES:
       plugin_error: "%{plugin} stopped with an error"
       device_offline: "%{device} was last seen %{time} ago"
       empty_playlist: "%{device} has an empty playlist"
-      edit: Edit
-      done: Done
+      edit: Editar
+      done: Listo
       move: Move this card. Drag it, or use the arrow keys.
       nothing_to_show: This card has nothing to show right now.
-      add_card: Add a card
+      add_card: Añadir una tarjeta
     chart_card:
       titles:
         plugin_installs: Plugin installs
