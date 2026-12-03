@@ -701,7 +701,7 @@ es-ES:
       aov: Importe medio
       comparison: Comparación
       current: Actual
-      fulfilled_orders: Pedidos completados
+      fulfilled_orders: Pedidos servidos
       pending_orders: Pedidos pendientes
       total_sales: Ventas totales
       versus: "(frente a %{amount})"
