@@ -3175,12 +3175,12 @@ es-ES:
         meta_title: Pantallas de horarios y sistema de reservas para salas de reuniones
         ical_feeds: iCal feeds
         testimonials:
-          almond_board: At the Almond Board of California, we do meetings. LOTS of meetings! Booking made it incredibly simple to put useful signage right outside our conference room doors, making it a breeze for guests to find the appropriate meeting room. Ryan and his team have been fantastic!
-          valley_legal: We use TRMNL screens outside our conference rooms to show live bookings, while our lobby displays update themselves with the day’s schedule and signage. It looks professional and runs without anyone touching it.
-          red_online_marketing: We use TRMNL Booking to manage availability for our 4 meeting rooms. After about 15 minutes of setup, it just works. And the battery lasts for months.
-          valley_matter: 'TRMNL gave Valley Matter the missing piece: a calm, always-on office display. Our firms can push court calendars, room bookings, and lobby signage straight to TRMNL screens: no extra apps and nothing to babysit.'
-          design911: Bought TRMNL for work calendar display... I was amazed at the level of help I got to make it work. Impressed!
-          coastal_advisory: Fantastic platform - simple to implement with its native integration to M365
+          almond_board: En el Almond Board of California tenemos reuniones. ¡MUCHAS reuniones! Con Booking fue muy sencillo poner pantallas a la entrada de nuestras salas para que los invitados encuentren la sala correcta. ¡Ryan y su equipo han sido fantásticos!
+          valley_legal: Usamos pantallas TRMNL a la entrada de nuestras salas de conferencias para mostrar las reservas en tiempo real. Las de recepción se actualizan solas con la agenda del día y los avisos. Queda profesional y funciona sin tener que tocar nada.
+          red_online_marketing: Usamos TRMNL Booking para gestionar la disponibilidad de nuestras 4 salas de reuniones. En unos 15 minutos lo teníamos configurado y funciona sin más. Y la batería dura meses.
+          valley_matter: "TRMNL le dio a Valley Matter lo que le faltaba: una pantalla discreta y siempre encendida para nuestra oficina. Nuestros despachos pueden enviar calendarios judiciales, reservas de salas y avisos para recepción directamente a las pantallas TRMNL: sin apps extra ni nada que mantener."
+          design911: Compré un TRMNL para mostrar el calendario del trabajo… Me ha sorprendido lo mucho que me ayudaron a ponerlo en marcha. ¡Impresionante!
+          coastal_advisory: Una plataforma genial. Fácil de poner en marcha gracias a su integración nativa con M365.
         hero_desktop_alt: Pantalla ePaper de TRMNL con el horario de una sala, instalada junto a la puerta
         hero_mobile_alt: Interfaz de reservas de salas y pantalla ePaper en un pasillo de oficinas
         eyebrow: Pantallas de gestión de reservas de salas
@@ -3229,9 +3229,9 @@ es-ES:
         case_study_eyebrow: Caso práctico
         case_study_title: De un montaje casero a un sistema gestionado para sus salas
         case_study_description: Code Orange, un estudio de software de Ámsterdam, cambió su pantalla casera con Raspberry Pi por Booking. Los calendarios de sala de Google Workspace siguen siendo la referencia, y los visitantes que no tienen acceso pueden reservar allí mismo con un código QR.
-        customers_eyebrow: Customers
-        customers_title: In the hallways of real offices.
-        customers_description: Law firms, agencies, and boardrooms run their meeting rooms with TRMNL Booking.
+        customers_eyebrow: Clientes
+        customers_title: En los pasillos de oficinas reales.
+        customers_description: Despachos de abogados, agencias y equipos directivos gestionan sus salas de reuniones con TRMNL Booking.
         pricing_eyebrow: Pricing
         pricing_title: "%{price}/month/resource. No contracts or hidden charges."
         pricing_per_resource: We're not the first to sell room signs. But TRMNL sets up in minutes, doesn't require a signature, and you pay for each bookable resource on a screen, not for each device. A room on three screens is still one room.
