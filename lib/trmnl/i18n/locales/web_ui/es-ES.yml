@@ -667,7 +667,7 @@ es-ES:
         one: "%{count} batería, %{mah} mAh en total"
         other: "%{count} baterías, %{mah} mAh en total"
     discover_persona:
-      label: Persona y Descubrir
+      label: "Perfil de Descubrir"
       disabled_hint: No disponible en los TRMNL en modo espejo. Gestiona las recomendaciones desde el dispositivo principal.
       completed_hint: Este dispositivo ya tiene un perfil de uso configurado
       setup_hint: Configura un perfil de uso para este dispositivo
@@ -747,8 +747,8 @@ es-ES:
       generate_zip:
         error: "No se ha podido generar el paquete para Kindle. Vuelve a intentarlo."
     update_persona:
-      mirrored: "La gestión de Persona está deshabilitada para TRMNLs retrovisores."
-      success: "Persona guardada. Se refrescaron las recomendaciones."
+      mirrored: "No puedes gestionar el perfil de uso en un TRMNL en modo espejo."
+      success: "Perfil de uso guardado. Se han actualizado las recomendaciones."
     upgrade_to_og_2bit:
       error: "Actualizar el dispositivo"
       success: "El dispositivo ha mejorado con éxito."
@@ -763,7 +763,7 @@ es-ES:
         subtext: Revisa las últimas recomendaciones para este perfil de uso.
         primary_label: Revisar nuevas recomendaciones
       persona:
-        title: Persona configurada para %{device_label}
+        title: "Perfil de uso configurado para %{device_label}"
         subtext: Obtén otras recomendaciones o actualiza el perfil de uso cuando cambie la función de este TRMNL.
         primary_label: Obtener nuevas recomendaciones
       rerun:
@@ -771,14 +771,14 @@ es-ES:
         subtext: Inicia otra ronda cuando quieras nuevas recomendaciones para este TRMNL.
         primary_label: Obtener más recomendaciones
       setup:
-        title: Configurar Persona para %{device_label}
+        title: "Configura el perfil de uso de %{device_label}"
         subtext: Responde a unas preguntas para adaptar las recomendaciones al uso de este TRMNL.
-        primary_label: Configurar persona
+        primary_label: "Configurar perfil de uso"
     app_card:
       tag: Aplicación
       hint: Guárdala para añadirla a tu rotación.
     beta: Beta
-    keep: "Manténganse"
+    keep: "Conservar"
     skip: "Omitir"
     keep_stamp: KEEP
     skip_stamp: SKIP
@@ -810,14 +810,14 @@ es-ES:
       device_fallback: "dispositivo"
       no_picks: "Elige al menos una opción antes de aplicar estas recomendaciones."
     flashes:
-      set_up_persona_first: "Arregla tu personaje primero."
+      set_up_persona_first: "Configura primero tu perfil de uso."
       no_active_recommendations: "No hay recomendaciones activas."
       already_applied: "Estas recomendaciones ya están en su lista de reproducción."
       confirm_replacement: "Confirme el reemplazo de la lista de reproducción antes de aplicar estas recomendaciones."
       choose_device_to_apply: "Elija un TRMNL antes de aplicar esta configuración."
       choose_device: "Elige un TRMNL primero."
       fresh_round: "Iniciar una nueva serie de recomendaciones."
-      persona_reset: "Persona reset, puedes configurar una nueva persona en cualquier momento."
+      persona_reset: "Se ha restablecido el perfil de uso. Puedes configurar uno nuevo cuando quieras."
       mirror_not_supported: "Discover no está disponible para TRMNLs retrovisores. Configurarlo en el dispositivo maestro en su lugar."
     profile_questions:
       placement:
@@ -935,24 +935,24 @@ es-ES:
             sub: "Sorpréndeme"
     intro:
       eyebrow: "Descubrir"
-      title: "Encuentra la configuración TRMNL que se ajusta a tu día."
-      description: "Responde a algunas preguntas, luego guardar o saltar plugins sugeridos. Vamos a convertir sus opciones en una rotación práctica que puede aplicar o revisitar más tarde."
-      profile_label: "Perfil"
-      profile_title: "Díganos el ritmo"
-      profile_description: "Donde vive, quién lo ve, y con qué frecuencia quieres información fresca."
-      curate_label: "Cuarteto"
-      curate_title: "Mantenga lo que se siente útil"
-      curate_description: "Revisar las recomendaciones una a la vez con Skip y Mantén las acciones claras."
+      title: "Adapta tu TRMNL a tu ritmo"
+      description: "Responde a unas preguntas y elige qué plugins sugeridos conservar o saltar. Con tus elecciones prepararemos una lista que puedes aplicar ahora o revisar más adelante."
+      profile_label: "Perfil de uso"
+      profile_title: "Cuéntanos cómo lo usas"
+      profile_description: "Dónde lo tienes, quién lo ve y cada cuánto quieres que se actualice la información."
+      curate_label: "Selección"
+      curate_title: "Quédate con lo que te sirva"
+      curate_description: "Revisa las recomendaciones una a una y elige «Saltar» o «Conservar»."
       apply_label: "Aplicar"
-      apply_title: "Comience con una configuración sintonizada"
-      apply_description: "Obtenga un horario sugerido y el comportamiento del dispositivo que usted puede cambiar en cualquier momento."
+      apply_title: "Empieza con una configuración a tu medida"
+      apply_description: "Te sugerimos un horario y unos ajustes para el dispositivo. Puedes cambiarlos cuando quieras."
     question:
-      select_all: "Selecciona todo lo que se aplica"
-      pick_at_least_one: "Elige al menos uno para continuar."
+      select_all: "Selecciona todas las opciones que correspondan"
+      pick_at_least_one: "Elige al menos una opción para continuar."
     shell_header:
-      close: "Cerrar Discover"
+      close: "Cerrar Descubrir"
     show:
-      title: "Descubra su configuración perfecta TRMNL"
+      title: "Encuentra la configuración ideal para tu TRMNL"
       step: "Paso"
       next: "Siguiente"
       queue_error_title: "No podíamos construir la cola"
@@ -966,7 +966,7 @@ es-ES:
       device_persona: "Perfil de uso del dispositivo"
       device_eyebrow: "Dispositivo TRMNL"
       this_trmnl: "este TRMNL"
-      edit_persona: "Modificar la configuración de persona"
+      edit_persona: "Editar perfil de uso"
       skip_remaining: "Salteando"
       recipe: "Receta"
       plugin: Plugin
@@ -984,14 +984,14 @@ es-ES:
       title: "Sus recomendaciones"
       eyebrow: "Recomendaciones"
       heading: "No quedan recomendaciones ahora mismo."
-      description: "Usted ha revisado las recomendaciones coincidentes que podemos encontrar ahora mismo. Actualizar este TRMNL 's persona si su papel ha cambiado, o volver a comprobar después de nuevos plugins y recetas se añaden."
+      description: "Ya has revisado todas las recomendaciones que encajan por ahora. Si ha cambiado el uso de este TRMNL, actualiza su perfil. También puedes volver cuando haya nuevos plugins y recetas."
     save_persona:
-      saved: "Tendremos tus recomendaciones listas cuando te registres."
+      saved: "Perfil guardado. Tendrás tus recomendaciones listas cuando te registres."
     results:
       title: "Sus recomendaciones TRMNL"
       audience: "Audiencia"
-      start_new_persona: "Iniciar una nueva persona"
-      description: "Estas selecciones son configuradas por tu persona. Puedes manejar el personaje desde el panel de control."
+      start_new_persona: "Crear un perfil de uso nuevo"
+      description: "Estas recomendaciones se basan en tu perfil de uso. Puedes gestionarlo desde el panel de control."
       buy_trmnl: "Comprar TRMNL"
       device: "Dispositivo"
       device_fallback_name: 'TRMNL #%{id}'
@@ -1003,7 +1003,7 @@ es-ES:
       accepted_picks:
         one: "%{count} aceptado elija"
         other: "%{count} aceptadas"
-      replace_hint: "Utilice esto cuando esta persona debe reconstruir la lista de reproducción para este TRMNL. Los elementos de lista de reproducción existentes serán eliminados."
+      replace_hint: "Elige esta opción para rehacer la lista de reproducción de este TRMNL a partir del perfil. Se eliminarán los elementos que ya estén en la lista."
       replace_confirmation: "Entiendo que esto reemplazará mi lista de reproducción actual."
       replace_empty_hint: "Crea una lista de reproducción fresca para este TRMNL y aplica la ventana de sueño sugerida."
       add_hint: "Nada se añade hasta que lo confirme. Esto añade estas selecciones a su lista de reproducción existente sin eliminar nada o cambiar la configuración del dispositivo."
