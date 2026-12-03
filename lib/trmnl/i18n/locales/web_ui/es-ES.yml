@@ -3288,11 +3288,11 @@ es-ES:
         start_free_trial: Start free trial
         virtual_device_html: No TRMNL yet? %{link}.
         virtual_device_link: Start with a free virtual device
-        monthly: Monthly
+        monthly: Mensual
         yearly: Yearly
         years:
-          one: "%{count} year"
-          other: "%{count} years"
+          one: "%{count} año"
+          other: "%{count} años"
       pricing_page:
         meta_title: Booking Pricing for Meeting Room Displays
         joan_pricing_model: A base plan, plus a fee for each active user and each connected display.
@@ -3610,21 +3610,21 @@ es-ES:
           other: for %{count} days
         trial_description: Try every feature on your own rooms before you pay.
       pricing_calculator:
-        resources_title: Bookable resources
-        resources_description: Meeting rooms, huddle spots, vehicles, parking spaces, equipment, services. If you can organize it with a calendar, you can book & display it with TRMNL.
-        displays_title: ePaper displays, tablets, TVs
-        unlimited: Unlimited
-        annual: Annual
-        duration: Duration
+        resources_title: Recursos reservables
+        resources_description: Salas de reuniones, zonas para reuniones rápidas, vehículos, plazas de aparcamiento, equipos y servicios. Si puedes organizarlo con tu calendario, puedes reservarlo y mostrarlo con TRMNL.
+        displays_title: Pantallas ePaper, tablets y TVs
+        unlimited: Sin límite
+        annual: Anual
+        duration: Duración
         total: Total
-        breakdown: "%{quantity} × %{price} a year × %{years}"
-        saving: Saves %{amount} against monthly billing
+        breakdown: "%{quantity} × %{price} al año × %{years}"
+        saving: Ahorras %{amount} frente al pago mensual
       resource_count:
         resources:
-          fewer: Fewer resources
-          more: More resources
-          number: Number of resources
-          slider: Number of resources slider
+          fewer: Reducir el número de recursos
+          more: Aumentar el número de recursos
+          number: Número de recursos
+          slider: Control deslizante del número de recursos
         rooms:
           fewer: Fewer rooms
           more: More rooms
