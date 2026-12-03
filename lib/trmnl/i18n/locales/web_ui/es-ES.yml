@@ -3226,9 +3226,9 @@ es-ES:
         customize_description: Añade el logotipo de tu empresa, cambia el nombre de las salas y elige el formato de 12 o 24 horas. Activa el modo claro u oscuro y decide con cuánta antelación se puede reservar cada recurso.
         deploy_title: Despliega en tu edificio
         deploy_description: Coloca una pantalla TRMNL a la entrada de las salas o agrupa varias salas en una colección para mostrarlas en un panel en zonas comunes o de mucho paso.
-        case_study_eyebrow: Case study
-        case_study_title: From a DIY hack to a managed room display.
-        case_study_description: Code Orange, a software studio in Amsterdam, swapped a homebrew Raspberry Pi sign for Booking. Their Google Workspace rooms stay the source of truth, and walk-up QR booking covers the guests who can't see their calendar.
+        case_study_eyebrow: Caso práctico
+        case_study_title: De un montaje casero a un sistema gestionado para sus salas
+        case_study_description: Code Orange, un estudio de software de Ámsterdam, cambió su pantalla casera con Raspberry Pi por Booking. Los calendarios de sala de Google Workspace siguen siendo la referencia, y los visitantes que no tienen acceso pueden reservar allí mismo con un código QR.
         customers_eyebrow: Customers
         customers_title: In the hallways of real offices.
         customers_description: Law firms, agencies, and boardrooms run their meeting rooms with TRMNL Booking.
@@ -3285,7 +3285,7 @@ es-ES:
         software_application_description: Smart ePaper conference room schedule displays and meeting room booking system for Google Workspace and Microsoft 365.
       marketing:
         setup_quote: "«Creo que tardé 10 minutos en configurar todo sin mirar la docu. Fue muy fácil y no tuve ninguna complicación. Las colecciones son intuitivas y geniales»."
-        code_orange_quote: '"TRMNL is the right balance between open enough to poke around and managed externally for us."'
+        code_orange_quote: "«TRMNL tiene el equilibrio justo: es lo bastante abierto para trastear y no tenemos que encargarnos de gestionarlo»."
         talk_to_us: Talk to us
         start_free_trial: Start free trial
         virtual_device_html: No TRMNL yet? %{link}.
@@ -7926,7 +7926,7 @@ es-ES:
         requested: Someone requested a link to change your password. You can do this through the link below.
         unchanged: Your password won't change until you access the link above and create a new one.
   case_studies:
-    read_case_study: Read Case Study
+    read_case_study: Leer el caso práctico
     back_to_all: Back to all case studies
     edit:
       meta_title: Edit case study
