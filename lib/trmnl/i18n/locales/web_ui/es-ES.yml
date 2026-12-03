@@ -2807,7 +2807,7 @@ es-ES:
           company_logo_values:
             disabled: Desactivado
             enabled: Activado
-          ics_url: ICS URL
+          ics_url: URL del calendario ICS
           review_integration: Revisar integración
           sync_error: Error de sincronización
       collections:
@@ -3159,15 +3159,15 @@ es-ES:
         continue: Continuar la configuración
       flash:
         already_showing: "%{name} ya se muestra en %{device}."
-        already_subscribed: Already subscribed
+        already_subscribed: Ya tienes una suscripción
         booking_added: Reserva añadida.
         booking_overlaps: Ese horario se solapa con una reserva existente.
         calendar_created: Calendario creado.
-        calendar_removed: Calendar removed.
+        calendar_removed: Calendario eliminado.
         calendar_updated: Calendario actualizado.
         events_refetch_failed: No se han podido volver a cargar los eventos del calendario.
         events_refetched: Se han vuelto a cargar los eventos del calendario.
-        nothing_to_bill: Nothing to bill
+        nothing_to_bill: Nada que facturar
         now_showing: "Ahora se muestra %{name} en %{device}."
         removed_from_device: Se ha quitado de %{device}.
         settings_updated: Ajustes guardados.
@@ -3294,7 +3294,7 @@ es-ES:
           one: "%{count} año"
           other: "%{count} años"
       pricing_page:
-        meta_title: Booking Pricing for Meeting Room Displays
+        meta_title: Precios de Booking para pantallas de salas de reuniones
         joan_pricing_model: Un plan base más una cuota por cada usuario activo y cada pantalla conectada.
         robin_pricing_model: "No publica precios: el equipo comercial prepara un presupuesto y el cobro es anual."
         envoy_pricing_model: Una cuota de plataforma más otra por sala, con pago anual según presupuesto.
@@ -3334,7 +3334,7 @@ es-ES:
         try_it_title: En minutos, todos saben qué sala está libre.
         try_it_description_html: Conecta tu calendario y pon una sala en pantalla.<br>Los primeros %{days} días son gratis, sin contrato.
         try_it_footnote: Tu precio nunca sube. Cancela cuando quieras.
-        og_description: TRMNL Booking is $%{price} a room a month, with unlimited displays, no contracts and a %{trial_days}-day free trial.
+        og_description: TRMNL Booking cuesta $%{price} al mes por sala, con pantallas ilimitadas, sin contrato y con %{trial_days} días de prueba gratis.
         faq:
           trial:
             question: ¿Puedo probar Booking antes de pagar?
@@ -3619,10 +3619,10 @@ es-ES:
           number: Número de salas
           slider: Control deslizante del número de salas
       ownership_cost_chart:
-        summary: 'Cost of ownership by year: %{years}'
-        year: Year %{year}
-        hardware_legend: Hardware, bought once
-        subscription_legend: Booking subscription, paid so far
+        summary: "Coste acumulado por año: %{years}"
+        year: Año %{year}
+        hardware_legend: Hardware, pago único
+        subscription_legend: Suscripción a Booking, pagos acumulados
       total_cost_calculator:
         rooms_title: Salas
         rooms_hint: Cuenta cada sala o recurso que muestras en pantalla.
@@ -3961,121 +3961,121 @@ es-ES:
             question: ¿Pueden los visitantes reservar una sala?
             answer: Cualquiera puede escanear el código QR de la pantalla y reservar desde su móvil, sin cuenta de TRMNL ni app. La reserva va directamente a tu calendario.
       tablet_alternative:
-        meta_title: iPad & Android Tablet Alternative for Meeting Room Displays
-        eyebrow: iPad vs. Android tablet vs. ePaper
-        title: iPad and Android tablet alternative for meeting room displays
-        description: 'A tablet at every door needs power, a locked enclosure and device management. TRMNL ePaper displays run for months on a battery and do one job: show who has the room. Booking runs on both, so you can mix them.'
-        short_answer_title: Pick the screen that fits the door.
-        short_answer_description: ePaper is built to show room availability. A tablet is a general-purpose computer that you lock down to do the same job.
-        strength: Strength
-        trade_off: Trade-off
-        best_for_html: "<strong>Best for:</strong> %{best_for}"
+        meta_title: Alternativas al iPad y a las tablets Android para pantallas de salas de reuniones
+        eyebrow: iPad frente a tablet Android y ePaper
+        title: Alternativas al iPad y a las tablets Android para salas
+        description: "Poner una tablet en cada puerta requiere alimentación, una carcasa con cerradura y gestión de dispositivos. Las pantallas ePaper de TRMNL funcionan durante meses con batería y hacen una sola cosa: mostrar quién tiene reservada la sala. Booking funciona en ambas, así que puedes combinarlas."
+        short_answer_title: Elige la pantalla que encaje en cada puerta.
+        short_answer_description: Las pantallas ePaper están pensadas para mostrar si una sala está libre. Una tablet es un dispositivo de uso general que tendrás que limitar para que haga lo mismo.
+        strength: Punto fuerte
+        trade_off: Contrapartida
+        best_for_html: "<strong>Ideal para:</strong> %{best_for}"
         short_answer:
-          ipad_title: 'iPad: larger color display'
-          ipad_screen: 'Larger, sharper color screen: 11 inches, 2360 × 1640'
-          ipad_platform: More powerful hardware and a more versatile platform
-          ipad_setup: Needs constant power, a locked wall enclosure and kiosk lockdown
-          ipad_best_for: Rooms that need color, a richer interface or touch interaction.
-          android_title: 'Android tablet: the middle-priced tablet'
-          android_screen: 11-inch color screen with a 90 Hz refresh rate (Galaxy Tab A11+)
-          android_price: Lower list price than the iPad
-          android_setup: Still needs mains power, a locked mount and kiosk lockdown
-          android_battery: No months-long battery life, and not as simple to install as ePaper
-          android_best_for: Deployments that need a color tablet and can meet its installation needs.
-          epaper_title: 'ePaper: built for room availability'
-          epaper_power: 'Very low power use: 4–8 months between charges at the default 15-minute refresh'
-          epaper_mounting: Mounts where there is no outlet or cable
-          epaper_no_mdm: No kiosk lockdown or mobile device management (MDM) enrollment
-          epaper_reading: Reads like paper from any angle, and does not glow
-          epaper_screen: 'Smaller, grayscale screen: 7.5 inches on TRMNL OG'
-          epaper_refresh: 'Slower refresh than an LCD: about 2 seconds to redraw'
-          epaper_best_for: Room names, availability and the day's meetings at the door.
-        side_by_side_title: iPad, Android tablet and ePaper compared.
-        side_by_side_description: Tablet facts from Apple's and Samsung's public sites, last checked %{date}.
+          ipad_title: "iPad: pantalla a color más grande"
+          ipad_screen: "Pantalla a color más grande y nítida: 11 pulgadas, 2360 × 1640"
+          ipad_platform: Hardware más potente y plataforma más versátil
+          ipad_setup: Necesita alimentación continua, una carcasa de pared con cerradura y modo quiosco
+          ipad_best_for: Salas que necesitan color, una interfaz más completa o una pantalla táctil.
+          android_title: "Tablet Android: la opción intermedia en precio"
+          android_screen: Pantalla a color de 11 pulgadas a 90 Hz (Galaxy Tab A11+)
+          android_price: Precio de lista más bajo que el del iPad
+          android_setup: También necesita un enchufe, un soporte con cerradura y modo quiosco
+          android_battery: La batería no dura meses y el montaje no es tan sencillo como con ePaper
+          android_best_for: Instalaciones que necesitan una tablet a color y pueden cubrir sus requisitos de montaje.
+          epaper_title: "ePaper: pensada para mostrar si la sala está libre"
+          epaper_power: "Consumo muy bajo: entre 4 y 8 meses por carga con la actualización predeterminada de 15 minutos"
+          epaper_mounting: Se monta donde no hay enchufe ni cable
+          epaper_no_mdm: No necesita modo quiosco ni darse de alta en un sistema de gestión de dispositivos móviles (MDM)
+          epaper_reading: Se lee como el papel desde cualquier ángulo y no emite luz
+          epaper_screen: "Pantalla más pequeña y en escala de grises: 7,5 pulgadas en el TRMNL OG"
+          epaper_refresh: "Se actualiza más despacio que una LCD: unos 2 segundos para redibujar la imagen"
+          epaper_best_for: Mostrar en la puerta el nombre de la sala, si está libre y las reuniones del día.
+        side_by_side_title: iPad, tablet Android y ePaper, cara a cara.
+        side_by_side_description: Datos de las tablets tomados de las webs públicas de Apple y Samsung, consultadas el %{date}.
         rows:
-          screen: Screen
-          ipad_screen: 11-inch LCD, 2360 × 1640, color
-          android_screen: 11-inch LCD, 1920 × 1200, color
-          trmnl_screen: 7.5-inch ePaper, 800 × 480, 4 grays
-          refresh: Refresh
-          trmnl_refresh: About 2 seconds per redraw
-          power: Power
-          tablet_power: Mains power, always on
-          trmnl_power: Battery, 4–8 months a charge, USB-C
-          wall_mounting: Wall mounting
-          tablet_wall_mounting: Locking enclosure, plus a power cable or PoE
-          trmnl_wall_mounting: Hook recess, no cable to the door
-          kiosk_lockdown: Kiosk lockdown
-          ipad_kiosk_lockdown: Guided Access, or Single App Mode on a supervised iPad
-          android_kiosk_lockdown: App pinning, or dedicated device mode through an MDM
-          trmnl_kiosk_lockdown: 'Not needed: runs only TRMNL firmware'
-          device_management: Device management
-          ipad_device_management: Supervised enrollment through Apple Business or another MDM
-          android_device_management: Android Enterprise enrollment through an MDM
-          trmnl_device_management: TRMNL dashboard
-          booking_updates: Booking updates
-          tablet_booking_updates: Within a minute, in the browser
-          trmnl_booking_updates: Redrawn every 5 minutes, shown at the device's refresh rate
-          walk_up: QR code, any phone
-          list_price: List price
-        any_screen_title: Already have tablets? Use them too.
-        any_screen_description: Booking runs on TRMNL ePaper displays, and in the browser on tablets and TVs. Mix them to fit each door. A room on several screens is billed once.
-        pricing_eyebrow: ePaper & Tablet Cost Comparison
-        pricing_title: Total cost is more than the device price.
-        pricing_description: Installation can cost more than the hardware price difference. Booking costs the same on every screen, so this compares only what goes on the wall.
+          screen: Pantalla
+          ipad_screen: LCD a color de 11 pulgadas, 2360 × 1640
+          android_screen: LCD a color de 11 pulgadas, 1920 × 1200
+          trmnl_screen: ePaper de 7,5 pulgadas, 800 × 480, 4 tonos de gris
+          refresh: Refresco
+          trmnl_refresh: Unos 2 segundos por redibujado
+          power: Alimentación
+          tablet_power: Conectada a la corriente todo el tiempo
+          trmnl_power: "Batería: entre 4 y 8 meses por carga, USB-C"
+          wall_mounting: Montaje en pared
+          tablet_wall_mounting: Carcasa con cerradura y cable de alimentación o PoE
+          trmnl_wall_mounting: Anclaje trasero, sin llevar cables a la puerta
+          kiosk_lockdown: Modo quiosco
+          ipad_kiosk_lockdown: Acceso guiado o modo de app única en un iPad supervisado
+          android_kiosk_lockdown: Fijación de apps o modo de dispositivo dedicado mediante MDM
+          trmnl_kiosk_lockdown: "No hace falta: solo ejecuta firmware de TRMNL"
+          device_management: Gestión de dispositivos
+          ipad_device_management: Alta supervisada con Apple Business u otro MDM
+          android_device_management: Alta en Android Enterprise mediante MDM
+          trmnl_device_management: Panel de TRMNL
+          booking_updates: Actualizaciones de Booking
+          tablet_booking_updates: En un minuto como máximo, en el navegador
+          trmnl_booking_updates: Se genera una imagen cada 5 minutos y se muestra al ritmo de refresco del dispositivo
+          walk_up: Código QR con cualquier móvil
+          list_price: Precio de lista
+        any_screen_title: ¿Ya tienes tablets? Úsalas también.
+        any_screen_description: Booking funciona en pantallas ePaper de TRMNL y en el navegador de tablets y TVs. Combínalas según lo que necesites en cada puerta. Una sala en varias pantallas se factura una sola vez.
+        pricing_eyebrow: Cuánto cuestan ePaper y las tablets
+        pricing_title: El coste total no es solo el precio del dispositivo.
+        pricing_description: La instalación puede costar más que la diferencia de precio entre dispositivos. Booking cuesta lo mismo en todas las pantallas, así que aquí solo comparamos lo que va en la pared.
         total_cost:
           tablets_title: Tablets
-          tablets_body: Budget for a locking enclosure, a power adapter or Power over Ethernet (PoE), and maybe an electrician to put an outlet near the door.
-          management_title: Management
-          management_body: Tablets need supervised MDM enrollment to run reliably as dedicated room displays. Each one is enrolled, locked to one page and kept up to date.
-          epaper_body: Attach the display to the wall. Recharge it over USB-C a few times a year.
-        install_cost_title: 'Hardware & installation: estimated cost'
-        tablets_amount: "%{amount} tablets"
-        enclosures_amount: "%{amount} enclosures"
-        tablets_plus_enclosures: "%{tablets} tablets + %{enclosures} enclosures"
-        with_new_outlets: up to %{amount} with new outlets
-        saves: Saves %{amount} against the %{name}
-        no_power_work_html: No power work <strong>→ save %{amount} vs. %{name}</strong>
-        enclosure_for: "%{amount} for the %{name}"
-        tablets_note: 'Tablets: the tablet at list price and a locking wall enclosure (%{enclosures}), at a door that already has an outlet.'
-        outlets_note: 'With new outlets: an electrician adds an outlet at each door, up to %{amount} each (a typical US range). New wiring costs more.'
-        trmnl_note: 'TRMNL: a TRMNL OG for each room (%{price} each, or %{volume_price} from 10 with team volume pricing). It hangs from its hook recess and runs on battery.'
-        not_included_note: 'Not included: PoE adapters (from %{amount}), MDM licenses, IT time to enroll and lock down each tablet, tax and shipping. The Booking subscription is the same on all three.'
-        bottom_line_eyebrow: Bottom line
-        bottom_line_title: Choose by the door, not the device.
-        bottom_line_description: Booking runs on every screen on this page, so the choice comes down to what each door needs.
+          tablets_body: Presupuesta una carcasa con cerradura, un adaptador de corriente o alimentación por Ethernet (PoE), y quizá un electricista que ponga un enchufe cerca de la puerta.
+          management_title: Gestión
+          management_body: Para funcionar de forma fiable como pantallas de sala, las tablets necesitan un alta supervisada mediante MDM. Hay que dar de alta cada tablet, limitarla a una página y mantenerla al día.
+          epaper_body: Monta la pantalla en la pared. Recárgala por USB-C unas cuantas veces al año.
+        install_cost_title: "Hardware e instalación: coste estimado"
+        tablets_amount: "%{amount} en tablets"
+        enclosures_amount: "%{amount} en carcasas"
+        tablets_plus_enclosures: "%{tablets} en tablets + %{enclosures} en carcasas"
+        with_new_outlets: hasta %{amount} con enchufes nuevos
+        saves: Ahorra %{amount} frente a %{name}
+        no_power_work_html: Sin obras eléctricas <strong>→ ahorra %{amount} frente a %{name}</strong>
+        enclosure_for: "%{amount} para %{name}"
+        tablets_note: "Tablets: el precio de lista de la tablet más una carcasa de pared con cerradura (%{enclosures}), en una puerta que ya tiene enchufe."
+        outlets_note: "Con enchufes nuevos: un electricista instala un enchufe en cada puerta por hasta %{amount} por unidad (rango habitual en EE. UU.). Tender cableado nuevo cuesta más."
+        trmnl_note: "TRMNL: un TRMNL OG por sala (%{price} por unidad, o %{volume_price} a partir de 10 con el descuento para equipos). Se cuelga del anclaje trasero y funciona con batería."
+        not_included_note: "No se incluyen los adaptadores PoE (desde %{amount}), las licencias MDM, el tiempo del equipo IT para dar de alta y restringir cada tablet, los impuestos ni el envío. La suscripción de Booking es la misma en los tres casos."
+        bottom_line_eyebrow: En resumen
+        bottom_line_title: Elige según la puerta, no el dispositivo.
+        bottom_line_description: Booking funciona en todas las pantallas de esta página. La decisión depende de lo que necesites en cada puerta.
         bottom_line:
-          tablet_title: Choose an iPad or Android tablet if
-          tablet_body: The larger color screen or richer interaction is worth the power, mounting and device management it needs.
-          epaper_title: Choose ePaper if
-          epaper_body: You want to show room availability reliably, with little wiring, upkeep or deployment work.
-          own_tablets_title: Already own tablets?
-          own_tablets_body: 'Use them with Booking: open the room''s URL in the browser. Add ePaper displays at doors with no outlet.'
-        try_booking_description: Create a free virtual device, connect one calendar and test the room display before you buy hardware. Every plan starts with a %{trial_days}-day free trial.
-        disclaimer_sources: We sell TRMNL. Tablet facts and US list prices on this page come from Apple's and Samsung's public sites, checked on %{date}.
-        disclaimer_estimates: Enclosure prices are Compulocks list prices. Installation costs are estimates, and vary by building and region.
-        disclaimer_trademarks: iPad is a trademark of Apple Inc. Galaxy Tab is a trademark of Samsung. Android is a trademark of Google LLC.
-        disclaimer_affiliation: TRMNL is not affiliated with Apple, Samsung or Google.
-        og_description: 'Compare iPads and Android tablets with TRMNL ePaper for meeting room displays: power, mounting, device management and total cost. TRMNL Booking runs on all three.'
+          tablet_title: Elige un iPad o una tablet Android si
+          tablet_body: La pantalla a color más grande o una interacción más completa compensan la alimentación, el montaje y la gestión que requiere.
+          epaper_title: Elige ePaper si
+          epaper_body: Quieres mostrar si la sala está libre de forma fiable, con poco cableado, mantenimiento o trabajo de instalación.
+          own_tablets_title: ¿Ya tienes tablets?
+          own_tablets_body: "Úsalas con Booking: abre la URL de la sala en el navegador. Añade pantallas ePaper en las puertas que no tengan enchufe."
+        try_booking_description: Crea un dispositivo virtual gratis, conecta un calendario y prueba la pantalla de la sala antes de comprar un dispositivo. Todos los planes empiezan con %{trial_days} días de prueba gratis.
+        disclaimer_sources: Vendemos TRMNL. Los datos y precios de lista de las tablets en EE. UU. proceden de las webs públicas de Apple y Samsung, consultadas el %{date}.
+        disclaimer_estimates: Los precios de las carcasas son los de lista de Compulocks. Los costes de instalación son estimados y varían según el edificio y la región.
+        disclaimer_trademarks: iPad es una marca de Apple Inc. Galaxy Tab es una marca de Samsung. Android es una marca de Google LLC.
+        disclaimer_affiliation: TRMNL no está afiliada a Apple, Samsung ni Google.
+        og_description: "Compara el iPad y las tablets Android con las pantallas ePaper de TRMNL para salas de reuniones: alimentación, montaje, gestión de dispositivos y coste total. TRMNL Booking funciona en las tres opciones."
         faq:
           existing_tablets:
-            question: Can I use the tablets I already have?
-            answer: Yes. Open any room or collection at its own private URL in the tablet's browser. It needs no login or app, and refreshes itself. To keep the page on screen, use Guided Access on an iPad or app pinning on Android.
+            question: ¿Puedo usar las tablets que ya tengo?
+            answer: Sí. Abre la URL privada de cualquier sala o colección en el navegador de la tablet. No hace falta iniciar sesión ni instalar una app. Se actualiza sola. Para mantener la página en pantalla, usa Acceso guiado en un iPad o fija la app en Android.
           battery:
-            question: How long does the battery last on a TRMNL display?
-            answer: 4 to 8 months per charge at the default 15-minute refresh. Faster refresh uses more battery, so a display next to a busy room can stay plugged in over USB-C.
+            question: ¿Cuánto dura la batería de una pantalla TRMNL?
+            answer: De 4 a 8 meses por carga si se actualiza cada 15 minutos (ajuste predeterminado). Si se actualiza más a menudo, consume más batería. En una sala con mucho uso, puedes dejar la pantalla enchufada por USB-C.
           screen_updates:
-            question: How quickly does a new booking show on the screen?
-            answer: In a browser, within a minute. On ePaper, we redraw each room every five minutes, and the device shows it at its own refresh rate.
+            question: ¿Cuánto tarda en aparecer una reserva nueva?
+            answer: En el navegador, un minuto como máximo. En ePaper, TRMNL genera el horario de cada sala cada cinco minutos y el dispositivo lo muestra a su ritmo de refresco.
           booking_at_display:
-            question: Can people book a room at the display?
-            answer: Anyone who scans the QR code on the screen can book from their phone, with no TRMNL account or app. It works the same on ePaper and on tablets. The booking goes straight into your calendar.
+            question: ¿Se puede reservar una sala desde la pantalla?
+            answer: Cualquiera puede escanear el código QR de la pantalla y reservar desde su móvil, sin cuenta de TRMNL ni app. Funciona igual en ePaper y en tablets. La reserva va directamente a tu calendario.
           mdm:
-            question: Do TRMNL displays need MDM?
-            answer: No. A TRMNL runs only TRMNL firmware. It pulls its screen from our server and cannot be accessed remotely. You manage it from the TRMNL dashboard.
+            question: ¿Las pantallas TRMNL necesitan MDM?
+            answer: No. Un TRMNL solo ejecuta firmware de TRMNL. Descarga la imagen de nuestro servidor y no admite acceso remoto. Lo gestionas desde el panel de TRMNL.
           several_screens:
-            question: Does a room cost more on several screens?
-            answer: No. Booking is $%{price} a month, or $%{annual_price} a year, for each bookable resource. A room on an ePaper display and on a tablet counts once.
+            question: ¿Cuesta más mostrar una sala en varias pantallas?
+            answer: No. Booking cuesta $%{price} al mes o $%{annual_price} al año por cada recurso reservable. Una sala en una pantalla ePaper y en una tablet cuenta una sola vez.
       pricing_estimate:
         page_title: TRMNL Booking cost estimate
         cost_estimate: Cost estimate
@@ -4117,9 +4117,9 @@ es-ES:
         warehouses: Prices are from our US warehouse. Our EU warehouse has its own EU prices, not a conversion from dollars.
         not_included: Shipping, duties and taxes are not included.
       pricing_estimates:
-        busy: Too many cost estimates right now. Try again in a few minutes.
+        busy: Hay demasiadas estimaciones de coste en curso. Vuelve a intentarlo en unos minutos.
       subscription_calculator:
-        annual_breakdown: "%{quantity} × %{price} a year"
+        annual_breakdown: "%{quantity} × %{price} al año"
     fleet:
       tagline: Duplica la pantalla y los ajustes de un dispositivo en muchas pantallas.
       check_ins:
