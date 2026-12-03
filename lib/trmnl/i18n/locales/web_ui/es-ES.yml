@@ -6846,22 +6846,22 @@ es-ES:
   ai_allowance:
     used_up: Has agotado tus créditos de uso. __Recarga créditos o añade una clave__ para continuar.
     balance_unit:
-      one: credit left
-      other: credits left
+      one: crédito disponible
+      other: créditos disponibles
     about_plugins:
-      one: about 1 plugin
-      other: about %{count} plugins
-    left: "%{credits} left"
-    left_renews: "%{credits} left · renews %{date}"
-    left_expires: "%{credits} left · expires %{date}"
-    left_some_expire: "%{credits} left · %{expiring} expire %{date}"
+      one: aprox. 1 plugin
+      other: aprox. %{count} plugins
+    left: "%{credits} disponibles"
+    left_renews: "%{credits} disponibles · se renuevan el %{date}"
+    left_expires: "%{credits} disponibles · caducan el %{date}"
+    left_some_expire: "%{credits} disponibles · %{expiring} caducan el %{date}"
     sources:
-      plus: TRMNL+ · %{credits} every month
-      signup: Welcome credits
-      earned: Earned for sharing
-      coral_edition: Coral Edition
-      admin: From the TRMNL team
-      topup: Bought
+      plus: TRMNL+ · %{credits} al mes
+      signup: Créditos de bienvenida
+      earned: Por compartir
+      coral_edition: Edición Coral
+      admin: Del equipo de TRMNL
+      topup: Comprados
   integration_overviews:
     alias: |-
       Tu propia imagen en una pantalla ePaper de TRMNL. Alias está pensado para quienes ya generan sus pantallas en otro lugar, como un script en un servidor doméstico. Pega la URL completa de la imagen y el dispositivo la obtendrá directamente de esa dirección. También sirve una URL local como http://localhost:4567/image.png.
@@ -7528,19 +7528,19 @@ es-ES:
       title: New Post
   ai_chats:
     create:
-      busy_chat: Please wait for the current response to finish.
-      chat_not_found: Chat not found.
-      invalid_model: Invalid model name.
-      message_too_long: Message too long (max 10,000 characters)
+      busy_chat: Espera a que termine la respuesta actual.
+      chat_not_found: No se ha encontrado el chat.
+      invalid_model: Nombre de modelo no válido.
+      message_too_long: El mensaje es demasiado largo (máx. 10.000 caracteres)
       missing_key:
-        claude: API key not configured. Set an Anthropic or OpenRouter key in Account Settings.
-        openrouter: API key not configured. Set an OpenRouter key in Account Settings.
-        provider: API key not configured. Set an %{provider} key in Account Settings.
-      out_of_credits: You used all of your usage credits. Top up, or set an OpenRouter or Anthropic key, in Account Settings to continue.
-      server_busy: Server busy. Please try again in a moment.
-      secret: This looks like %{kind}. Never paste secrets here; type it into the plugin's settings form instead, in polling headers or a password field, which the AI cannot read.
+        claude: No has configurado una clave de API. Añade una de Anthropic u OpenRouter en Ajustes de la cuenta.
+        openrouter: No has configurado una clave de API. Añade una de OpenRouter en Ajustes de la cuenta.
+        provider: No has configurado una clave de API. Añade una de %{provider} en Ajustes de la cuenta.
+      out_of_credits: Te has quedado sin créditos. Recarga el saldo o añade una clave de OpenRouter o Anthropic en Ajustes de la cuenta para continuar.
+      server_busy: El servidor está ocupado. Vuelve a intentarlo en un momento.
+      secret: Esto parece %{kind}. No pegues datos secretos aquí. Ponlos en los ajustes del plugin, en las cabeceras de consulta o en un campo de contraseña. La IA no puede leerlos ahí.
     screenshot_prefs:
-      too_many_combinations: Too many combinations (%{count}). Max %{max} — pick fewer views or devices.
+      too_many_combinations: Demasiadas combinaciones (%{count}). El máximo es %{max}. Elige menos vistas o dispositivos.
   analytics:
     creator_fund:
       age: Antigüedad
@@ -7644,8 +7644,8 @@ es-ES:
     throttled: Too many attempts. Please wait a few minutes and try again.
   billing_portal:
     new:
-      incomplete: Please subscribe to continue.
-      success: Your Plus subscription is now active
+      incomplete: Suscríbete para continuar.
+      success: Tu suscripción a TRMNL+ ya está activa
   byod_trial_banner:
     message_html:
       one: 'Free trial: <strong>%{count} day left</strong>'
@@ -7657,105 +7657,105 @@ es-ES:
     configure: Configure
   plus:
     benefits:
-      ai_tokens: free AI tokens
-      ai_tokens_note: "(topped up monthly)"
-      early_access: early access to new features
-      refresh_rate: up to 5 minute per-plugin refresh rate
-      webhook_payloads: '10kb webhook payloads (default: 5kb)'
-      webhook_rate: up to 30 webhooks /hour per private plugin
+      ai_tokens: tokens de IA gratis
+      ai_tokens_note: "(se recargan cada mes)"
+      early_access: acceso anticipado a funciones nuevas
+      refresh_rate: actualiza cada plugin hasta una vez cada 5 minutos
+      webhook_payloads: "webhooks con hasta 10 kb de datos (5 kb por defecto)"
+      webhook_rate: hasta 30 webhooks / hora por plugin privado
     create_earning:
-      already_submitted: Kind already submitted
-      unknown_option: Unknown earn option
+      already_submitted: Ya has enviado una solicitud de este tipo
+      unknown_option: Opción de recompensa desconocida
     earn:
-      ai_credits: AI credits
-      apply_for_code_html: Apply for %{link}.
-      copy_link: Copy link
-      credits_benefits_title: What credits get you
-      credits_lifetime: credits last 3 months from the day we approve your link
-      credits_per_plugin: a plugin takes about 5 credits to build
-      description_credits_html: Share TRMNL in public and we add usage credits for the AI Agent. %{up_to}
-      description_plus_html: Usually $%{price} per device, per month. %{or_free} if you're willing to share something in public.
-      fine_print: Fine print
+      ai_credits: Créditos de IA
+      apply_for_code_html: Solicita %{link}.
+      copy_link: Copiar enlace
+      credits_benefits_title: Qué puedes hacer con los créditos
+      credits_lifetime: los créditos duran 3 meses desde que aprobamos el enlace
+      credits_per_plugin: crear un plugin cuesta unos 5 créditos
+      description_credits_html: Habla de TRMNL en público y te damos créditos para el agente de IA. %{up_to}
+      description_plus_html: Normalmente cuesta $%{price} por dispositivo al mes. %{or_free} si compartes algo en público.
+      fine_print: Letra pequeña
       fine_print_credits:
-        one: 'Every submission is checked by a human within %{count} business day. Each link earns one reward, picked when you submit: all five earns you %{reward}.'
-        other: 'Every submission is checked by a human within %{count} business days. Each link earns one reward, picked when you submit: all five earns you %{reward}.'
-      fine_print_html: "%{label}: content must be public for at least 7 days. Real opinions only — glowing not required."
+        one: "Una persona revisa cada envío en %{count} día laborable. Cada enlace da derecho a una recompensa, que eliges al enviarlo. Si completas las cinco opciones, consigues %{reward}."
+        other: "Una persona revisa cada envío en %{count} días laborables. Cada enlace da derecho a una recompensa, que eliges al enviarlo. Si completas las cinco opciones, consigues %{reward}."
+      fine_print_html: "%{label}: el contenido debe ser público durante al menos 7 días. Queremos opiniones sinceras, no hace falta que nos pongas por las nubes."
       fine_print_plus:
-        one: 'Every submission is checked by a human within %{count} business day, and months stack across your account: all five earns you 16 months of TRMNL+, without referring a single friend.'
-        other: 'Every submission is checked by a human within %{count} business days, and months stack across your account: all five earns you 16 months of TRMNL+, without referring a single friend.'
-      in_review: in review
-      meta_title_credits: Earn AI credits
-      meta_title_plus: Earn TRMNL+
-      or_free: Or free
-      plus_benefits_title: Benefits of TRMNL+
-      plus_months: TRMNL+ months
-      queued_up: "%{reward} queued up"
-      referral_badge: "+1 month each"
-      referral_description: Every friend who buys a device with your link earns you another month. No cap.
-      referral_link_hint: Your personal link. No proof needed — months appear automatically when a friend's order ships.
-      referral_title: Refer a friend
-      start_referring: Start referring (+ earn cash at the same time).
-      title_credits: AI credits, on the house
-      title_plus: TRMNL+, on the house
-      up_to_free: Up to %{reward}, free.
-      ways_to_earn_credits: Five ways to earn — stack them all
-      ways_to_earn_plus: Six ways to earn — stack them all
-      your_own_code: your own code
-      your_reward: Your reward
+        one: "Una persona revisa cada envío en %{count} día laborable. Los meses se acumulan en tu cuenta. Si completas las cinco opciones, consigues 16 meses de TRMNL+, sin invitar a un solo amigo."
+        other: "Una persona revisa cada envío en %{count} días laborables. Los meses se acumulan en tu cuenta. Si completas las cinco opciones, consigues 16 meses de TRMNL+, sin invitar a un solo amigo."
+      in_review: en revisión
+      meta_title_credits: Consigue créditos de IA
+      meta_title_plus: Consigue TRMNL+
+      or_free: O gratis
+      plus_benefits_title: Ventajas de TRMNL+
+      plus_months: Meses de TRMNL+
+      queued_up: "Pendiente: %{reward}"
+      referral_badge: "+1 mes por amigo"
+      referral_description: Por cada amigo que compre un dispositivo con tu enlace, consigues un mes más. Sin límite.
+      referral_link_hint: Tu enlace personal. No tienes que enviar justificantes. Los meses se añaden automáticamente cuando se envía el pedido de tu amigo.
+      referral_title: Invita a un amigo
+      start_referring: Empieza a invitar (y gana dinero de paso).
+      title_credits: Créditos de IA por cuenta de la casa
+      title_plus: TRMNL+ por cuenta de la casa
+      up_to_free: Hasta %{reward}, gratis.
+      ways_to_earn_credits: Cinco formas de conseguir créditos. Todas suman.
+      ways_to_earn_plus: Seis formas de conseguir TRMNL+. Todas suman.
+      your_own_code: tu propio código
+      your_reward: Tu recompensa
     index:
-      annual_html: Annual &mdash; $%{price}/device<br>(2 months free)
-      billing_interval: Billing interval
-      description: More features for power users.
-      lifetime_html: Lifetime &mdash; $%{price} once
-      lifetime_per_device_html: Lifetime &mdash; $%{price}/device once
-      meta_title: Upgrade to TRMNL Plus
-      monthly_html: Monthly &mdash; $%{price}/device
-      title: Subscribe to TRMNL+
+      annual_html: Anual &mdash; $%{price} / dispositivo<br>(2 meses gratis)
+      billing_interval: Frecuencia de facturación
+      description: Más funciones para sacarle partido a TRMNL.
+      lifetime_html: De por vida &mdash; pago único de $%{price}
+      lifetime_per_device_html: De por vida &mdash; pago único de $%{price} / dispositivo
+      meta_title: Pásate a TRMNL+
+      monthly_html: Mensual &mdash; $%{price} / dispositivo
+      title: Suscríbete a TRMNL+
     options:
-      approved_html: Approved &mdash; %{reward} added to your account.
-      earned: "+%{reward} earned"
-      in_review: In review
-      paste_link: Paste the link here.
-      submit: Submit for review
+      approved_html: Aprobado &mdash; se ha añadido %{reward} a tu cuenta.
+      earned: "Has conseguido +%{reward}"
+      in_review: En revisión
+      paste_link: Pega el enlace aquí.
+      submit: Enviar para revisión
       submitted_credits_html:
-        one: Nice. A human is on it &mdash; your credits land within %{count} business day.
-        other: Nice. A human is on it &mdash; your credits land within %{count} business days.
+        one: ¡Bien! Lo revisará una persona &mdash; tendrás los créditos en %{count} día laborable.
+        other: ¡Bien! Lo revisará una persona &mdash; tendrás los créditos en %{count} días laborables.
       submitted_months_html:
-        one: Nice. A human is on it &mdash; your months land within %{count} business day.
-        other: Nice. A human is on it &mdash; your months land within %{count} business days.
+        one: ¡Bien! Lo revisará una persona &mdash; los meses se añadirán en %{count} día laborable.
+        other: ¡Bien! Lo revisará una persona &mdash; los meses se añadirán en %{count} días laborables.
     subscription_guard:
-      already_subscribed: You're already subscribed
-      lifetime: You already have lifetime TRMNL+
-      subscribed: You're already subscribed. To switch to lifetime, cancel your subscription first, then come back.
+      already_subscribed: Ya tienes una suscripción
+      lifetime: Ya tienes TRMNL+ de por vida
+      subscribed: Ya tienes una suscripción. Para pasarte al plan de por vida, cancela primero tu suscripción y vuelve aquí.
   plus_earnings:
     options:
       blog:
-        description: A real post on your own site. Review it, tear it down, build something with it.
-        instruction: Publish 300+ words on a site you own or write for. SEO-farm listicles don’t count; we read every one.
-        title: Write a blog post
+        description: Una entrada de verdad en tu web. Analízalo, desmóntalo o crea algo con él.
+        instruction: Publica al menos 300 palabras en una web tuya o en la que escribas. Las listas hechas solo para posicionar no cuentan. Leemos todas las entradas.
+        title: Escribe una entrada de blog
       photo:
-        description: Post a photo of TRMNL in its natural habitat — desk, kitchen, workshop, wherever it lives.
-        instruction: Post the photo anywhere public — social media, a forum, your own site.
-        title: Show us your setup
+        description: "Publica una foto de TRMNL en su hábitat natural: el escritorio, la cocina, el taller o donde lo hayas puesto."
+        instruction: "Publica la foto donde se pueda ver: en redes, un foro o tu web."
+        title: Enséñanos dónde lo tienes
       review:
-        description: Tell future owners what you actually think, right on the product page.
-        instruction: Review the device you own. Honest opinions encouraged — we can take it.
-        link_label: Open the store
-        title: Write a store review
+        description: Cuéntales a los futuros compradores lo que piensas de verdad, en la propia página del producto.
+        instruction: Escribe una reseña del dispositivo que tienes. Sé sincero, que aguantamos el tirón.
+        link_label: Abrir la tienda
+        title: Escribe una reseña en la tienda
       social:
-        description: X, Bluesky, Mastodon, Threads, Facebook — your feed, your words.
-        instruction: Post something real about your TRMNL — what’s on it, why you like it, a photo helps. Tag @usetrmnl so we can blush.
-        title: Post about TRMNL
+        description: X, Bluesky, Mastodon, Threads, Facebook. Tu perfil, tus palabras.
+        instruction: "Cuenta algo auténtico sobre tu TRMNL: qué muestras, por qué te gusta… Una foto ayuda. Etiqueta a @usetrmnl para sacarnos los colores."
+        title: Publica algo sobre TRMNL
       video:
-        description: Unboxing, review, or desk tour on YouTube or TikTok. No production value required.
-        instruction: Publish at least 60 seconds of TRMNL on camera. Vertical, horizontal, shaky — all accepted.
-        title: Film a video
+        description: Un unboxing, una reseña o un tour de tu escritorio en YouTube o TikTok. Sin necesidad de montar una producción.
+        instruction: Publica al menos 60 segundos de vídeo con TRMNL en cámara. En vertical, en horizontal, con tembleque… Todo vale.
+        title: Graba un vídeo
     reward_label:
-      credits: "%{credits} AI credits"
+      credits: "%{credits} créditos de IA"
       months:
-        one: "%{count} month"
-        other: "%{count} months"
-    reward_text: "%{reward} of TRMNL+"
+        one: "%{count} mes"
+        other: "%{count} meses"
+    reward_text: "%{reward} de TRMNL+"
   recipe_degraded_banner:
     message: This recipe is currently degraded and not producing screens. Installed copies will not update until its author fixes it.
   registrations:
