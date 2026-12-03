@@ -5266,19 +5266,19 @@ es-ES:
       og_description: 'Take a room-by-room tour: one TRMNL per room, each with its own job.'
     b2b:
       cta:
-        body: Tell us what you're building. We'll respond within 24 hours.
-        shop: Shop
-        title: Let's talk.
+        body: Cuéntanos qué estás montando. Te respondemos en 24 horas.
+        shop: Tienda
+        title: Hablemos.
       devops:
-        body: Put your monitoring where it's seen — on the wall or a desk. Keep track of GitHub commits, Sentry errors, uptime statuses. Or build your own with the TRMNL API.
-        eyebrow: DevOps & Engineering
-        headline: Status pages. Server metrics. Incident alerts.
-        open_source_firmware: Open source firmware
-        open_source_firmware_description: Modify, extend, audit. Our firmware is licensed GPLv3, always has been.
-        self_host: Self-host everything
-        self_host_description: BYOS (Bring Your Own Server) lets you run TRMNL on your infrastructure.
-        webhooks: Webhook triggers
-        webhooks_description: Push updates on deploy, on whatever. Separate signal from noise.
+        body: Pon la monitorización a la vista, en una pared o sobre el escritorio. Sigue los commits de GitHub, los errores de Sentry y la disponibilidad de tus servicios. O monta tu propio panel con la API de TRMNL.
+        eyebrow: DevOps e ingeniería
+        headline: Páginas de estado. Métricas de servidores. Alertas de incidencias.
+        open_source_firmware: Firmware de código abierto
+        open_source_firmware_description: Modifica, amplía, audita. Nuestro firmware tiene licencia GPLv3. Desde el principio.
+        self_host: Alójalo todo en tus servidores
+        self_host_description: Con BYOS (Bring Your Own Server) puedes usar TRMNL en tu propia infraestructura.
+        webhooks: Actualizaciones con webhooks
+        webhooks_description: Envía actualizaciones al desplegar o cuando te convenga. Quédate con lo importante.
       enterprise_features_scroll:
         cards:
           byos:
@@ -5356,104 +5356,104 @@ es-ES:
         eyebrow: Enterprise-Ready
         title: Enterprise-ready without Enterprise BS.
       faq:
-        title: Frequently asked questions
+        title: Preguntas frecuentes
         entries:
           battery_life:
-            answer: 'At a 15-minute refresh: OG about 4 months, TRMNL X about 4 (8 with the extended battery), 4-color OG about 2. Faster refresh drains faster. USB-C charging; the X has a magnetic charger.'
-            question: How long do batteries actually last?
+            answer: "Con una actualización cada 15 minutos: unos 4 meses en el OG, unos 4 en el TRMNL X (8 con la batería ampliada) y unos 2 en el OG de 4 colores. Cuanto más a menudo se actualiza, antes se gasta la batería. Se cargan por USB-C; el X lleva cargador magnético."
+            question: ¿Cuánto dura realmente la batería?
           custom_branding:
-            answer: TRMNL X has no branding on the front (logo on back only). For larger OG orders we can discuss custom enclosure colors. Email biz@trmnl.com.
-            question: Can we get custom branding?
+            answer: TRMNL X no lleva marca delante; el logotipo está solo detrás. Para pedidos grandes del OG, podemos estudiar colores de carcasa a medida. Escríbenos a biz@trmnl.com.
+            question: ¿Podemos poner nuestra marca?
           manage_devices:
-            answer: Each device links to an account. Buying in bulk? The Preload app installs your plugins on every device in an order when it is claimed. Multi-device dashboard features coming in 2026.
-            question: How do I manage multiple devices?
+            answer: Cada dispositivo se vincula a una cuenta. ¿Compras en volumen? La app Preload instala tus plugins en cada dispositivo del pedido al vincularlo a una cuenta. Las funciones del panel para varios dispositivos llegarán en 2026.
+            question: ¿Cómo gestiono varios dispositivos?
           purchase_orders:
-            answer: Yes. POs accepted for orders over %{minimum}. We also accept tax-exempt forms for EDU/non-profit orders.
-            question: Do you accept purchase orders?
+            answer: Sí. Aceptamos órdenes de compra para pedidos superiores a %{minimum}. También aceptamos certificados de exención fiscal para centros educativos y entidades sin ánimo de lucro.
+            question: ¿Aceptáis órdenes de compra?
           security:
-            answer: Devices leverage one-way 'pull' communication (device to server only). No persistent storage of rendered content on devices. Self-hosting options available for complete data control.
-            question: What about security?
+            answer: "La comunicación es unidireccional: el dispositivo consulta al servidor, no al revés. Lo que se muestra en pantalla no se guarda de forma permanente en el dispositivo. Puedes alojarlo en tus propios servidores si quieres controlar todos tus datos."
+            question: ¿Y la seguridad?
           self_host:
-            answer: Yes. BYOS (Bring Your Own Server) lets you run TRMNL entirely on your infrastructure. Open source firmware + server clients in Ruby, Python, PHP, Node, Elixir. Full docs at docs.trmnl.com.
-            question: Can we self-host everything?
+            answer: Sí. Con BYOS (Bring Your Own Server) puedes usar TRMNL en tu propia infraestructura. El firmware es de código abierto y hay clientes de servidor en Ruby, Python, PHP, Node y Elixir. Tienes toda la documentación en docs.trmnl.com.
+            question: ¿Podemos alojarlo todo en nuestros servidores?
           shutdown:
-            answer: We open source everything. That's the Unbrickable Pledge. Your devices keep working, forever. It's archived on the Wayback Machine to keep us accountable.
-            question: What if TRMNL shuts down?
+            answer: Publicaremos todo el código. A eso nos comprometemos con el Unbrickable Pledge. Tus dispositivos seguirán funcionando. Para siempre. El compromiso está archivado en Wayback Machine para que puedas exigirnos que lo cumplamos.
+            question: ¿Y si TRMNL cierra?
           warranty:
-            answer: 1 year warranty on hardware defects. But honestly, if something breaks and it's our fault, we'll make it right regardless of when you bought it. That's just how we operate.
-            question: What's the warranty?
+            answer: 1 año de garantía por defectos de hardware. Pero si algo se acaba rompiendo por un fallo nuestro, lo solucionaremos sea cual sea la fecha de compra. Así trabajamos.
+            question: ¿Qué garantía tienen?
       fits_organization:
-        brand_description: Your identity, everywhere. White-label on-screen branding and custom hardware colors available for volume orders.
-        brand_title: Show your brand
-        browse_integrations: Browse integrations
-        custom_description: Use our hosted platform and we handle everything. Want more control? Self-host the whole stack, or preload your own plugins on every device you buy.
-        custom_title: Turnkey or fully custom
-        deploy_description: 4–8 months per charge — and information that stays current. No cables. No outlets. Our hardware only draws power when the screen refreshes.
-        deploy_title: Deploy and forget
-        description: TRMNL adapts to how your organization operates. Put your brand on the device, connect your tools, display your data. Whether you need a turnkey deployment or a fully custom ecosystem, the platform flexes to fit.
-        eyebrow: Fits your organization
-        framework_docs: Framework docs
-        how_it_works: How TRMNL works
-        partners: Partners
-        self_hosting_docs: Self-hosting docs
-        technical_specs: Technical specs
-        title: Looks like you. Works like you.
-        tools_description: "%{plugin_count}+ community integrations ready to install. Need something specific? Build private plugins with our design framework and Liquid templating engine."
-        tools_title: Use your tools
+        brand_description: Tu identidad, en todas partes. Puedes personalizar lo que se ve en pantalla y pedir carcasas con tus colores en pedidos grandes.
+        brand_title: Pon tu marca
+        browse_integrations: Ver integraciones
+        custom_description: Usa nuestra plataforma y nosotros nos encargamos del resto. ¿Prefieres tener más control? Aloja todo el sistema en tus servidores o precarga tus plugins en los dispositivos que compres.
+        custom_title: Listo para usar o hecho a medida
+        deploy_description: 4–8 meses por carga y la información siempre al día. Sin cables. Sin enchufes. Los dispositivos solo consumen energía al actualizar la pantalla.
+        deploy_title: Despliega y olvídate
+        description: TRMNL se adapta a cómo trabaja tu organización. Pon tu marca en los dispositivos, conecta tus herramientas y muestra tus datos. Tanto si quieres algo listo para usar como un sistema a medida, la plataforma se adapta.
+        eyebrow: Se adapta a tu organización
+        framework_docs: Documentación del Framework
+        how_it_works: Cómo funciona TRMNL
+        partners: Socios
+        self_hosting_docs: Documentación de alojamiento propio
+        technical_specs: Especificaciones técnicas
+        title: Con tu imagen. A tu manera.
+        tools_description: "%{plugin_count}+ integraciones de la comunidad listas para instalar. ¿Necesitas algo concreto? Crea plugins privados con nuestro framework de diseño y el motor de plantillas Liquid."
+        tools_title: Usa tus herramientas
       gifting:
-        body_html: Branded swag ends up in drawers. TRMNL ends up on desks. Buy in bulk, put your logo on the boot screen, and preload plugins that install the moment each device is claimed. See our %{link}. No setup calls, no headaches.
-        eyebrow: HR & Marketing
-        headline: Corporate gifts that actually get used.
-        no_branding: No branding (optional)
-        no_branding_description: TRMNL X has zero logos on the front. Clean slate for your brand story.
-        partners_guide: Partners guide
-        preload: Preload app
-        preload_description: Pick your plugins once. Every device in your order installs them when it is claimed.
-        upfront_pricing: Upfront pricing
-        upfront_pricing_description: Pay once for a batch of devices or a set of promo codes. No monthly invoices.
+        body_html: Los regalos de empresa acaban en un cajón. TRMNL acaba en el escritorio. Compra en volumen, pon tu logotipo en la pantalla de arranque y precarga los plugins para que se instalen en cuanto se vincule el dispositivo. Consulta nuestra %{link}. Sin llamadas para configurarlo ni dolores de cabeza.
+        eyebrow: RR. HH. y marketing
+        headline: Regalos de empresa que sí se usan.
+        no_branding: Sin marca (opcional)
+        no_branding_description: TRMNL X no tiene logotipos en el frontal. Todo el espacio para tu marca.
+        partners_guide: guía para socios
+        preload: App Preload
+        preload_description: Elige tus plugins una vez. Se instalarán en cada dispositivo del pedido al vincularlo a una cuenta.
+        upfront_pricing: Precio claro desde el principio
+        upfront_pricing_description: Paga una sola vez por un lote de dispositivos o de códigos promocionales. Sin facturas mensuales.
       hero_with_metrics:
-        build_quote: Build a Quote
-        description: Battery-powered ePaper displays serve dashboards, metrics, calendars, and signage across your entire organization.
-        title: Make the invisible visible
-        view_pricing: View Pricing
-      meta_title: ePaper Displays for Teams and Organizations
+        build_quote: Preparar presupuesto
+        description: Pantallas ePaper con batería para mostrar paneles, métricas, calendarios y señalización en toda tu organización.
+        title: Haz visible lo invisible
+        view_pricing: Ver precios
+      meta_title: Pantallas ePaper para equipos y organizaciones
       metrics_section:
-        description_html: "<p>Behind logins. Buried browser tabs. In apps nobody opens.</p> <p>Traditional signage can surface it, but eventually you have a TV running Windows desktop because someone is charging their phone on your mini PC.</p><p>TRMNL removes the friction with battery powered ePaper displays. Connect your tools. Run for months on a single charge. No subscriptions.</p>"
-        developers_community: Developers Community
-        devices_shipped: Devices shipped
-        eyebrow: Here's the thing
+        description_html: "<p>Tras una pantalla de inicio de sesión. En una pestaña perdida. En apps que nadie abre.</p> <p>La señalización digital de siempre puede sacarlos a la vista. Hasta que alguien usa el mini PC para cargar el móvil y acabas con el escritorio de Windows en la TV.</p><p>TRMNL te lo pone fácil con pantallas ePaper con batería. Conecta tus herramientas. Meses con una sola carga. Sin suscripciones.</p>"
+        developers_community: Comunidad de desarrolladores
+        devices_shipped: Dispositivos enviados
+        eyebrow: Aquí está el problema
         plugins: Plugins
-        required_fees: Required fees/month
-        title: Your data already exists.
+        required_fees: Cuotas obligatorias / mes
+        title: Tus datos ya están ahí.
       operations:
-        battery: 4-8 month battery
-        battery_description: No cables, no outlets, no electricians. Truly wireless deployment.
-        body: Room availability, team announcements, lunch menus, event calendars. Battery-powered, no wiring required, mounts anywhere. Replace static signage with calm, digital menus. TRMNL lets you effortlessly highlight new menu items, promote seasonal specials, and advertise special events without distraction.
-        eyebrow: Digital Signage
-        headline: Meeting rooms. Break rooms. Any room.
-        orientation: Portrait or landscape
-        orientation_description: TRMNL X supports both orientations. Mount however works best.
-        scheduling: Day/time scheduling
-        scheduling_description: Show different content by time of day or day of week.
+        battery: 4-8 meses de batería
+        battery_description: Sin cables, enchufes ni electricistas. Móntalo donde quieras.
+        body: Disponibilidad de salas, avisos del equipo, menús y calendarios de eventos. Funcionan con batería, no necesitan cableado y se montan donde quieras. Cambia la cartelería estática por menús digitales sin distracciones. Con TRMNL puedes destacar platos nuevos, promocionar especiales de temporada y anunciar eventos con facilidad.
+        eyebrow: Señalización digital
+        headline: Salas de reuniones. Zonas de descanso. Cualquier sala.
+        orientation: Vertical u horizontal
+        orientation_description: TRMNL X admite las dos orientaciones. Móntalo como mejor te venga.
+        scheduling: Programación por día y hora
+        scheduling_description: Muestra contenido distinto según la hora o el día de la semana.
       pledge:
-        body: We know you've been burned before. Devices that stop working when the company pivots. Hardware that becomes e-waste when the servers go offline. We're different.
-        eyebrow: The Unbrickable Pledge
-        quote: '"As of February 18, 2025, the entire TRMNL team hereby affirms our intent to release the core web application source code if and when we ever become insolvent as a company."'
-        read_pledge: Read the full pledge
-        supporting: Our firmware is already open source. If we can't make the business work, we open source everything else. No planned obsolescence. No e-waste. Your investment is protected.
-        title: Your devices work forever. Period.
-        view_firmware: View firmware on GitHub
-        wayback_archive: Wayback Machine archive
+        body: Sabemos que ya te ha pasado. Dispositivos que dejan de funcionar cuando la empresa cambia de rumbo. Hardware que se convierte en basura electrónica cuando apagan los servidores. Nosotros lo hacemos de otra manera.
+        eyebrow: El compromiso Unbrickable
+        quote: "«A fecha de 18 de febrero de 2025, todo el equipo de TRMNL afirma su intención de publicar el código fuente de la aplicación web principal si la empresa llega a ser insolvente»."
+        read_pledge: Leer el compromiso completo
+        supporting: Nuestro firmware ya es de código abierto. Si no conseguimos sacar adelante el negocio, publicaremos todo lo demás. Sin obsolescencia programada. Sin residuos electrónicos. Tu inversión está protegida.
+        title: Tus dispositivos funcionan para siempre. Punto.
+        view_firmware: Ver el firmware en GitHub
+        wayback_archive: Archivo de Wayback Machine
       plugin_tags:
-        bulk_pricing: Bulk pricing
-        custom_api: Custom API
-        custom_boot_screen: Custom boot screen
-        custom_html: Custom HTML
-        ical_feeds: iCal feeds
-        preinstalled_plugins: Pre-installed plugins
-        promo_codes: Promo codes
-        rss_feeds: RSS Feeds
-        weather: Weather
+        bulk_pricing: Precios por volumen
+        custom_api: API personalizada
+        custom_boot_screen: Pantalla de arranque personalizada
+        custom_html: HTML personalizado
+        ical_feeds: Fuentes iCal
+        preinstalled_plugins: Plugins preinstalados
+        promo_codes: Códigos promocionales
+        rss_feeds: Fuentes RSS
+        weather: Tiempo
       pricing_alt:
         addons_heading: Add-ons.
         addons_note: Each selected add-on is multiplied by your total device count.
@@ -5559,41 +5559,41 @@ es-ES:
           turnstile_loading: Security verification is still loading. Give it a moment and try again — an ad blocker or your network may be blocking it.
           unit_discount: "%{amount}/unit off"
       products_alt:
-        description: Choose the right device for each use case. Both models run the same software on the same ecosystem, ensuring seamless integration across your organization.
+        description: Elige el dispositivo adecuado para cada uso. Los dos modelos llevan el mismo software y comparten ecosistema, así que encajan sin problemas en toda la organización.
         eyebrow: Hardware
-        new_badge: New
-        retail: retail
-        title: Pick your hardware.
+        new_badge: Nuevo
+        retail: venta al público
+        title: Elige tus dispositivos.
       room_booking:
-        body: Connect calendars and create availability displays for rooms, desks, or other resources.
-        booking: Booking with TRMNL
-        booking_description: Scan the on-screen QR code to see the schedule. Book on the spot with TRMNL, no sign-in required.
-        case_study_description: Connect Microsoft, Google, or iCal calendars of bookable workplace rooms & resources.
-        case_study_label: calendar integrations
-        case_study_location: Rooms, desks & shared resources
-        cta: Explore room booking & displays
-        eyebrow: Room & Resource Booking
-        headline: See what's free. Book it in seconds.
-        live_availability: Live availability
-        live_availability_description: Available or occupied at a glance, with meeting times, organizer, and attendance.
-        resource_collections: Resource collections
-        resource_collections_description: Group rooms, desks, vehicles, or people into one shared list or grid display. Up to 9 calendars in a grid, or 10 in a list.
+        body: Conecta calendarios y muestra la disponibilidad de salas, escritorios y otros recursos en pantalla.
+        booking: Reservas con TRMNL
+        booking_description: Escanea el código QR de la pantalla para ver el calendario. Reserva en el momento con TRMNL, sin iniciar sesión.
+        case_study_description: Conecta calendarios de Microsoft, Google o iCal para gestionar las reservas de salas y recursos del trabajo.
+        case_study_label: integraciones de calendario
+        case_study_location: Salas, escritorios y recursos compartidos
+        cta: Ver las pantallas y reservas de salas
+        eyebrow: Reservas de salas y recursos
+        headline: Mira qué hay libre. Reserva en segundos.
+        live_availability: Disponibilidad en directo
+        live_availability_description: "De un vistazo: libre u ocupada, horario, quién organiza la reunión y quién asiste."
+        resource_collections: Colecciones de recursos
+        resource_collections_description: Agrupa salas, escritorios, vehículos o personas en una sola pantalla, en lista o cuadrícula. Hasta 9 calendarios en cuadrícula o 10 en lista.
       sales:
-        body: Put the numbers that matter where everyone can see them. Real-time KPIs, pipeline status, and deal flow. No more "let me check the dashboard" — it's right in front of you.
-        eyebrow: Sales & Marketing Teams
-        headline: Revenue metrics. Always visible. No login required.
-        low_maintenance: Low maintenance
-        low_maintenance_description: Charge once every few months. Does not need to stay plugged in.
-        multi_metric: Multi-metric views
-        multi_metric_description: Combine up to 9 data sources in one screen with Mashups.
-        no_screen_fatigue: No screen fatigue
-        no_screen_fatigue_description: ePaper is easy on the eyes. Glance and go — no blue light, no distractions.
-        sync: Near-time sync
-        sync_description: Data updates every 15 minutes by default. It's even faster with TRMNL+.
+        body: Pon las cifras que importan a la vista de todos. Indicadores en tiempo real y seguimiento de oportunidades y operaciones. Se acabó el «voy a mirar el panel». Lo tienes delante.
+        eyebrow: Equipos de ventas y marketing
+        headline: Métricas de ingresos. Siempre a la vista. Sin iniciar sesión.
+        low_maintenance: Poco mantenimiento
+        low_maintenance_description: Cárgalo una vez cada pocos meses. No hace falta tenerlo enchufado.
+        multi_metric: Varias métricas, una pantalla
+        multi_metric_description: Combina hasta 9 fuentes de datos en una misma pantalla con Mashups.
+        no_screen_fatigue: Sin fatiga visual
+        no_screen_fatigue_description: El ePaper no cansa la vista. Mira y sigue a lo tuyo, sin luz azul ni distracciones.
+        sync: Sincronización casi en tiempo real
+        sync_description: Los datos se actualizan cada 15 minutos por defecto. Con TRMNL+ van aún más rápido.
       use_case_carousel:
-        description: From critical business information to quiet room signage - TRMNL adapts to your needs. Explore real-world deployments below.
-        eyebrow: One platform, infinite use cases
-        title: What will yours display?
+        description: Desde información clave del negocio hasta una pantalla discreta en la puerta de una sala, TRMNL se adapta a lo que necesitas. Mira cómo lo usan otros equipos.
+        eyebrow: Una plataforma, infinitos usos
+        title: ¿Qué mostrarán tus pantallas?
       wholesale:
         body: DIY quotes, sensible MAP, free bulk shipping. Already sold through SparkFun, Pi Hut, tink.de (Germany's largest smart home retailer), and Tempest Weather.
         eyebrow: Retailers & Resellers
@@ -5607,7 +5607,7 @@ es-ES:
         unit_cost: "%{price} unit cost"
         volume_pricing: Volume pricing
         volume_pricing_description: "%{minimum}+ MOQ from %{price}/unit. Competitive margins with non-competitive DTC pricing."
-      og_description: Deploy ePaper displays across your organization. One-time purchase, lifetime cloud access, no monthly fees. Volume pricing from %{price}/device.
+      og_description: Despliega pantallas ePaper en toda tu organización. Un solo pago, acceso a la nube de por vida y sin cuotas mensuales. Precios por volumen desde %{price} por dispositivo.
     og:
       buy: Comprar TRMNL OG · $139
       colors:

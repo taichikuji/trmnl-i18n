@@ -122,6 +122,7 @@
 - markups.visual_editor.labels.visible
 - markups.visual_editor.serverless
 - markups.visual_editor.variables
+- pages.b2b.metrics_section.plugins
 - pages.og.why_og.plugins
 - pages.x.comparison.no
 - playlist_items.playlist_item.mashup
