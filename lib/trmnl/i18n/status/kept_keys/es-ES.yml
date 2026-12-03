@@ -122,6 +122,7 @@
 - markups.visual_editor.labels.visible
 - markups.visual_editor.serverless
 - markups.visual_editor.variables
+- pages.about.roles.firmware
 - pages.b2b.enterprise_features_scroll.cards.byos.tag
 - pages.b2b.metrics_section.plugins
 - pages.b2b.pricing_alt.calculator.summary_total
@@ -135,6 +136,7 @@
 - pages.font_family.font_cuts.regular
 - pages.font_family.glyph_tables.regular
 - pages.font_family.outline_type.regular
+- pages.footer.framework
 - pages.og.why_og.plugins
 - pages.room_tour.plugins.google_calendar
 - pages.x.comparison.no

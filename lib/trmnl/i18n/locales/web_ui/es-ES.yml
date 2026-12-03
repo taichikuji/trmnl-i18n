@@ -5058,39 +5058,39 @@ es-ES:
       charge_alt: TRMNL battery lasts 4-8 months per charge
       no_fuss: You don't want to maintain another device. TRMNL adds value without any fuss. It even puts itself to sleep.
     about:
-      meta_title: About Us
-      established_html: TRMNL OG<br>Est. 2023
-      founded: 'TRMNL was founded with a simple but powerful vision: to help people stay focused and calm in an increasingly distracting world.'
-      belief: We believe technology should enhance your life without demanding your attention. Our ePaper dashboard is designed to provide information you need at a glance, without the endless notifications from traditional screens.
-      team_background: Our team comes from diverse backgrounds in hardware, software, and design, united by a passion for creating products that respect your time and privacy.
-      meet_team: Meet Our Team
-      team_growing: TRMNL has been growing since launch in July 2024.
-      team_highlight: Highlight each person to see their impact.
-      team_contributors: In addition to the core team, several logistic members and open source contributors have also helped make TRMNL the premier ePaper dashboard.
+      meta_title: Quiénes somos
+      established_html: TRMNL OG<br>Desde 2023
+      founded: "TRMNL nació con una idea sencilla: ayudarte a mantener la concentración y la calma en un mundo lleno de distracciones."
+      belief: Creemos que la tecnología tiene que hacerte la vida más fácil, no reclamar tu atención. Nuestro panel ePaper te da la información que necesitas de un vistazo, sin el bombardeo de notificaciones de otras pantallas.
+      team_background: "Venimos del hardware, el software y el diseño. Nos une una idea: hacer productos que respeten tu tiempo y tu privacidad."
+      meet_team: Conoce al equipo
+      team_growing: TRMNL no ha dejado de crecer desde su lanzamiento en julio de 2024.
+      team_highlight: Selecciona a alguien del equipo para ver qué ha aportado.
+      team_contributors: Además del equipo principal, el personal de logística y quienes contribuyen al código abierto han ayudado a convertir TRMNL en un referente entre los paneles ePaper.
       roles:
-        diy_web_server: DIY web server
-        core_web_server: Core web server
+        diy_web_server: Servidor web DIY
+        core_web_server: Servidor web principal
         plugins: Plugins
-        diy_device: DIY device
-        device: Device
-        strategy: Strategy
-        worker_server: Worker server
-        asset_storage: Asset storage
+        diy_device: Dispositivo DIY
+        device: Dispositivo
+        strategy: Estrategia
+        worker_server: Servidor de tareas
+        asset_storage: Almacenamiento de recursos
         firmware: Firmware
       archive:
-        title: Archive
-        subtitle: Like mom always says -- don't forget where you came from.
-        architecture_title: Architecture
-        architecture_body: After taking a shower, Ryan drew up the initial idea in October 2023.
-        iterations_title: Iterations
-        iterations_body: From an IKEA frame to a 3D printed prototype we tested several enclosure, PCB, and screen designs.
-        launch_title: Launch
-        launch_body: The founding team launched a Kickstarter campaign, then gathered in person to create a product roadmap.
-        ship_title: Ship
-        ship_body: After selling 1,500+ devices, OG model pre-orders were shipped to customers around the world in November 2024. The rest is yet to come.
+        title: Archivo
+        subtitle: "Como dice mi madre: no olvides de dónde vienes."
+        architecture_title: Arquitectura
+        architecture_body: En octubre de 2023, justo después de ducharse, Ryan dibujó la primera idea.
+        iterations_title: Iteraciones
+        iterations_body: De un marco de IKEA a un prototipo impreso en 3D. Probamos varios diseños de carcasa, placa y pantalla.
+        launch_title: Lanzamiento
+        launch_body: El equipo fundador lanzó una campaña en Kickstarter y luego se reunió en persona para trazar el futuro del producto.
+        ship_title: Primeros envíos
+        ship_body: Tras vender más de 1.500 dispositivos, enviamos los primeros pedidos del OG a clientes de todo el mundo en noviembre de 2024. Y esto no acaba aquí.
       team_member:
-        profile_link: "%{name} on %{network}"
-      og_description: Meet the team behind TRMNL - building the future of calm computing.
+        profile_link: "%{name} en %{network}"
+      og_description: Conoce al equipo de TRMNL, que trabaja en una tecnología con menos distracciones.
     animation_3d_examples:
       auto_once: Auto Once
       auto_loop: Auto Loop
@@ -5115,44 +5115,44 @@ es-ES:
       title: Brand Assets
       thank_you: Thank you for using
     byod:
-      meta_title: Build your own device
-      daylight_description: LivePaper reflective display running Android. Compatible with the BOOX app path in theory.
-      pinenote_description: Open hardware with a Linux-based OS. TRMNL would run as a scheduled image fetcher.
-      your_device: Your Device
-      your_device_description: Running TRMNL on something not on this list? Submit your setup for review — if we love it, we'll pay the $25 too.
-      title: Build your own TRMNL
-      subtitle: Turn any screen into a personal dashboard.
-      start_trial: Start a free trial
-      see_builds: See the builds
-      stat_supported: Supported devices
-      stat_photos: Photos submitted
-      stat_cash_back: Cash back
-      earn: Want to earn $25?
-      setup_title: Set up your device
-      setup_body: Flash our open-source firmware, use a BYOD app, or follow one of the device-specific guides in the wizard above.
-      photo_title: Take a photo
-      photo_body: Photograph your device running TRMNL. A note on what you're displaying is appreciated.
-      submit_title: Submit & get paid
-      submit_body_html: "%{link} The first 3 approved photos per device type receive $25 back on their BYOD license."
-      fill_out_form: Fill out the form.
-      no_submissions: No submissions yet
-      community_wanted: Community wanted
-      dont_see_device: Don't see your device?
-      send_photo: Send us a photo anyway. We'll review your submission and, if we love your setup, pay you $25 too.
-      submit_anyway: Submit anyway
-      share_setup: Got a setup to share?
-      share_setup_body: Submit a photo of your device running TRMNL and earn $25 back on your BYOD order. First 3 approved per device type.
-      submit_photo: Submit a photo
-      slot_full: Full
-      slot_one_left: 1 slot left
-      slot_two_open: 2 slots open
-      slot_first: Be the first!
-      device_photo_alt: "%{name} running TRMNL"
+      meta_title: Monta tu propio dispositivo
+      daylight_description: Pantalla reflectante LivePaper con Android. En teoría, se puede configurar con la app de BOOX.
+      pinenote_description: Hardware abierto con un sistema basado en Linux. TRMNL se usaría para descargar imágenes a intervalos programados.
+      your_device: Tu dispositivo
+      your_device_description: ¿Usas TRMNL en un dispositivo que no sale aquí? Envíanos tu montaje para que lo revisemos. Si nos encanta, también te devolvemos $25.
+      title: Monta tu propio TRMNL
+      subtitle: Convierte cualquier pantalla en tu panel personal.
+      start_trial: Probar gratis
+      see_builds: Ver montajes
+      stat_supported: Dispositivos compatibles
+      stat_photos: Fotos enviadas
+      stat_cash_back: Reembolso
+      earn: ¿Quieres recuperar $25?
+      setup_title: Configura tu dispositivo
+      setup_body: Instala nuestro firmware de código abierto, usa una app BYOD o sigue la guía de tu dispositivo en el asistente de arriba.
+      photo_title: Haz una foto
+      photo_body: Haz una foto de tu dispositivo con TRMNL en marcha. Si nos cuentas qué muestra, mejor.
+      submit_title: Envía la foto y recibe el reembolso
+      submit_body_html: "%{link} Las 3 primeras fotos aprobadas de cada tipo de dispositivo reciben $25 de reembolso en la licencia BYOD."
+      fill_out_form: Rellena el formulario.
+      no_submissions: Aún no hay fotos
+      community_wanted: Buscamos aportaciones
+      dont_see_device: ¿No encuentras tu dispositivo?
+      send_photo: Envíanos una foto igualmente. La revisamos y, si nos encanta tu montaje, también te damos $25.
+      submit_anyway: Enviar igualmente
+      share_setup: ¿Quieres compartir tu montaje?
+      share_setup_body: Envía una foto de tu dispositivo con TRMNL y recupera $25 del pedido BYOD. Para las 3 primeras fotos aprobadas de cada tipo de dispositivo.
+      submit_photo: Enviar una foto
+      slot_full: Sin plazas
+      slot_one_left: Queda 1 plaza
+      slot_two_open: Quedan 2 plazas
+      slot_first: ¡Sé el primero!
+      device_photo_alt: "%{name} con TRMNL"
       submissions:
-        one: "%{count} submission"
-        other: "%{count} submissions"
-      og_description: Turn a Kindle, Kobo, Boox, reMarkable, Raspberry Pi or ESP32 board into an always-on TRMNL dashboard. Pick your hardware for setup steps.
-      link_to_section: Link to %{name}
+        one: "%{count} foto"
+        other: "%{count} fotos"
+      og_description: Convierte un Kindle, Kobo, Boox, reMarkable, Raspberry Pi o una placa ESP32 en un panel TRMNL siempre encendido. Elige tu dispositivo para ver cómo configurarlo.
+      link_to_section: Ir a %{name}
     claim_a_device:
       meta_title: Claim a Device
       title: Claim a Device
@@ -5791,33 +5791,33 @@ es-ES:
         title: Install the TRMNL extension for Chrome
     design:
       colors:
-        color_scales: Color Scales
-        meta_description: Explore the TRMNL color scales used across the product and its ePaper interfaces.
-        title: Color System
+        color_scales: Escalas de color
+        meta_description: Explora las escalas de color que TRMNL usa en el producto y en sus interfaces ePaper.
+        title: Sistema de color
       index:
-        brand: Brand
-        colors: Colors
-        colors_description: Color palette and usage
-        internals: Internals
-        internals_description: Gray scales, typography, font sizes, and semantic tokens
-        meta_description: Explore TRMNL brand colors and design resources for ePaper interfaces.
-        not_indexed: Not indexed
-        title: Design System
+        brand: Marca
+        colors: Colores
+        colors_description: Paleta de colores y cómo usarla
+        internals: Detalles internos
+        internals_description: Escalas de grises, tipografía, tamaños de letra y tokens semánticos
+        meta_description: Explora los colores de marca y los recursos de diseño de TRMNL para interfaces ePaper.
+        not_indexed: Sin indexar
+        title: Sistema de diseño
       internals:
-        brand_colors: Brand Colors
-        brand_colors_description: Primary, sage, and clay custom scales
-        font_sizes: Font Sizes
-        font_sizes_description: Custom size tokens beyond Tailwind defaults
-        gray_scales: Gray Scales
-        gray_scales_description: gray (warmth-modulated) vs grayWarm (consistently warm) vs grayCold (consistently cold)
-        hero_sizes: Hero Sizes
-        lander: Lander
-        semantic_tokens: Semantic Tokens
-        semantic_tokens_description: Named color aliases used in layouts and components
-        small_and_standard: Small & Standard
-        title: Design Internals
-        typography: Typography
-        typography_description: Custom font families defined in the Tailwind config
+        brand_colors: Colores de marca
+        brand_colors_description: "Escalas propias: primaria, salvia y arcilla"
+        font_sizes: Tamaños de letra
+        font_sizes_description: Tokens de tamaño adicionales a los de Tailwind
+        gray_scales: Escalas de grises
+        gray_scales_description: gray (temperatura variable), grayWarm (siempre cálida) y grayCold (siempre fría)
+        hero_sizes: Tamaños de portada
+        lander: Página de destino
+        semantic_tokens: Tokens semánticos
+        semantic_tokens_description: Nombres de color que se usan en diseños y componentes
+        small_and_standard: Pequeño y estándar
+        title: Detalles del sistema de diseño
+        typography: Tipografía
+        typography_description: Familias tipográficas propias definidas en la configuración de Tailwind
     developers:
       byod:
         cards:
@@ -6341,32 +6341,32 @@ es-ES:
       og_description: "Muestra completa de la familia tipográfica de mapa de bits de TRMNL: tres tamaños, dos pesos, glifos, iconos y detalles de OpenType."
       og_title: Familia tipográfica TRMNL
     footer:
-      about_us: About Us
-      blog_posts: Blog Posts
-      brand_resources: Brand Resources
-      business: Business
-      case_studies: Case Studies
-      copyright_html: All rights reserved &copy; %{year} %{company}&trade;
-      create_plugins: Create Plugins
-      documentation: Documentation
-      ecosystem: Ecosystem
-      engineered_html: Engineered on Earth %{glyph} Assembled in Atlanta &amp; Berlin
-      for_business: For Business
-      for_developers: For Developers
+      about_us: Quiénes somos
+      blog_posts: Blog
+      brand_resources: Recursos de marca
+      business: Empresas
+      case_studies: Casos de éxito
+      copyright_html: Todos los derechos reservados &copy; %{year} %{company}&trade;
+      create_plugins: Crear plugins
+      documentation: Documentación
+      ecosystem: Ecosistema
+      engineered_html: Diseñado en la Tierra %{glyph} Ensamblado en Atlanta &amp; Berlín
+      for_business: Para empresas
+      for_developers: Para desarrolladores
       framework: Framework
-      get_started: Get Started
-      home_page: Home Page
-      partners: Partners
-      privacy: Privacy
-      privacy_first_analytics_html: 100% privacy-first analytics <span class="whitespace-nowrap">by %{wordmark}</span>
-      privacy_first_analytics_label: 100% privacy-first analytics by Simple Analytics
-      public_api: Public API
-      recipes: Recipes
-      room_booking_displays: Room Booking Displays
-      rss_feed: TRMNL RSS feed
-      social_profile: TRMNL on %{network}
-      terms: Terms
-      digital_signage: Digital Signage
+      get_started: Empezar
+      home_page: Inicio
+      partners: Socios
+      privacy: Privacidad
+      privacy_first_analytics_html: Analítica 100 % respetuosa con la privacidad <span class="whitespace-nowrap">de %{wordmark}</span>
+      privacy_first_analytics_label: Analítica 100 % respetuosa con la privacidad, de Simple Analytics
+      public_api: API pública
+      recipes: Recetas
+      room_booking_displays: Pantallas de gestión de reservas de salas
+      rss_feed: RSS de TRMNL
+      social_profile: TRMNL en %{network}
+      terms: Condiciones
+      digital_signage: Señalización digital
     nav:
       case_studies: Case Studies
       close_menu: Close menu
