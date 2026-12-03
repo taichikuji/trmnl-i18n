@@ -4736,35 +4736,35 @@ es-ES:
       pay_again: Puedes volver a pagar con tarjeta o con otra cuenta aquí.
       sign_off: Un saludo,
       team: el equipo de TRMNL
-    greeting_hey: hey %{name},
-    greeting_hey_without_name: hey,
-    greeting_name_dash: "%{name} –"
-    sign_off_staying_focused: to staying focused,
-    team_ryan: Ryan and the TRMNL team
+    greeting_hey: "Hola, %{name}:"
+    greeting_hey_without_name: "Hola:"
+    greeting_name_dash: "Hola, %{name}:"
+    sign_off_staying_focused: Por seguir centrados en lo importante,
+    team_ryan: Ryan y el equipo de TRMNL
     booking_billing_starting:
-      body: Booking becomes a paid app on %{date} — %{days} from now. You have %{resources} on displays, which will be $%{total} per month (or 2 months free on annual).
+      body: Booking pasa a ser de pago el %{date}, dentro de %{days}. Tienes %{resources} en tus pantallas, con un coste de $%{total} al mes (o 2 meses gratis si eliges el plan anual).
       days:
-        one: "%{count} day"
-        other: "%{count} days"
+        one: "%{count} día"
+        other: "%{count} días"
       resources:
-        one: "%{count} resource"
-        other: "%{count} resources"
-      set_up_billing: Set up billing
+        one: "%{count} recurso"
+        other: "%{count} recursos"
+      set_up_billing: Configurar la facturación
       subject:
-        one: Booking becomes a paid app in %{count} day
-        other: Booking becomes a paid app in %{count} days
+        one: Booking pasa a ser de pago en %{count} día
+        other: Booking pasa a ser de pago en %{count} días
     byod_review_request:
-      ask: if you're up and running, would you mind sharing your experience with us?
-      subject: the TRMNL team would really appreciate your feedback
-      thanks: thanks for picking up a BYOD license. we hope your DIY device is coming along nicely.
+      ask: Si ya lo tienes en marcha, ¿nos cuentas qué tal te ha ido?
+      subject: Al equipo de TRMNL le encantaría conocer tu opinión
+      thanks: Gracias por comprar una licencia BYOD. Esperamos que el montaje de tu dispositivo vaya bien.
     byod_trial_expired:
-      body: Your TRMNL BYOD free trial has ended and your device is paused. Upgrade to a lifetime license to reactivate it, or delete your account and data (your $1 is refunded on deletion).
-      subject: Your TRMNL BYOD trial has ended
-      upgrade_or_delete: Upgrade or delete
+      body: "Tu prueba gratuita de TRMNL BYOD ha terminado y tu dispositivo está en pausa. Para reactivarlo, adquiere una licencia de por vida. También puedes eliminar tu cuenta y tus datos: al hacerlo, se te devolverá 1 $."
+      subject: Tu prueba de TRMNL BYOD ha terminado
+      upgrade_or_delete: Adquirir licencia o eliminar cuenta
     byod_trial_reminder:
-      body: Your TRMNL BYOD free trial ends in about a day. Upgrade to a lifetime license to keep your device running — your $1 trial fee is credited toward the $%{price} license.
-      subject: Your TRMNL BYOD trial ends tomorrow
-      upgrade_now: Upgrade now
+      body: Tu prueba gratuita de TRMNL BYOD termina en aproximadamente un día. Adquiere una licencia de por vida para que tu dispositivo siga funcionando. El 1 $ de la prueba se descontará de los $%{price} de la licencia.
+      subject: Tu prueba de TRMNL BYOD termina mañana
+      upgrade_now: Adquirir licencia
     invite_to_creator_fund:
       body_html: good news — your published %{noun} "%{name}" just passed the install threshold that qualifies it for a revenue share from the TRMNL %{link}.
       creator_fund: Creator Fund
@@ -4779,10 +4779,10 @@ es-ES:
       subject: 'Invitation: Developer-only Discord server'
       upgraded: Thanks for upgrading your TRMNL device to Developer edition. You just unlocked access to private plugins, third party plugins (install or create), your device's access token, and more.
     low_battery_notification:
-      battery_settings: device battery settings
-      body: we just detected that your "%{name}" device has a low battery (%{voltage}V – %{percent}%), and should be charged soon.
-      subject: Your TRMNL (%{name}) needs to be charged
-      unsubscribe_html: to stop these emails, turn off "Low battery email notification" in your %{link}.
+      battery_settings: ajustes de batería del dispositivo
+      body: A tu dispositivo «%{name}» le queda poca batería (%{voltage} V, %{percent} %). Cárgalo pronto.
+      subject: Tu TRMNL (%{name}) necesita cargarse
+      unsubscribe_html: Para dejar de recibir estos correos, desactiva «Notificación por correo de batería baja» en los %{link}.
     plus_earning_approved:
       landed: Your submission checked out — %{reward} just landed on your account.
       runs_until_html: TRMNL+ runs until <strong>%{date}</strong>.
@@ -8546,41 +8546,41 @@ es-ES:
         sticks: Dispositivos de streaming
       screens:
         menu:
-          label: Café menu
-          alt: A café menu board with coffee and bakery prices and a special of the day
+          label: Carta de cafetería
+          alt: Cartel de una cafetería con los precios del café y la bollería, y la especialidad del día
         retail:
-          label: Store offer
-          alt: A store screen with a weekend sale, new products and a QR code to the online shop
+          label: Oferta de una tienda
+          alt: Pantalla de una tienda con ofertas del fin de semana, productos nuevos y un código QR para acceder a la tienda online
         schedule:
-          label: Class schedule
-          alt: A gym screen with the classes of the day
+          label: Horario de clases
+          alt: Pantalla de un gimnasio con las clases del día
         clinic:
-          alt: A pharmacy waiting room screen with flu shots, opening hours and services
+          alt: Pantalla en la sala de espera de una farmacia con información sobre la vacunación contra la gripe, el horario y los servicios
         lobby:
-          label: Office lobby
-          alt: An office lobby screen with a welcome message, the weather and the events of the day
+          label: Recepción de una oficina
+          alt: Pantalla en la recepción de una oficina con un mensaje de bienvenida, el tiempo y los eventos del día
         dashboard:
-          alt: A sales dashboard with the revenue, the orders and the top products of the week
+          alt: Panel de ventas con los ingresos, los pedidos y los productos más vendidos de la semana
         pairing:
-          alt: The TRMNL app on a TV, with a QR code and an 8-character code
+          alt: Aplicación de TRMNL en un televisor, con un código QR y un código de 8 caracteres
       why:
-        eyebrow: Why TRMNL
-        title: The TV is already on the wall.
-        player: Many digital signage tools need a media player, more cables and a contract. TRMNL needs one app on the TV and the phone in your pocket.
-        rest: You make the screens, connect your tools and choose the times. Each TV then shows the right screen at the right time.
+        eyebrow: Por qué TRMNL
+        title: El televisor ya está en la pared
+        player: Muchos sistemas de cartelería digital necesitan un reproductor multimedia, más cables y un contrato. Para usar TRMNL solo necesitas una app en el televisor y el móvil que ya llevas encima.
+        rest: Diseña las pantallas, conecta tus herramientas y elige los horarios. Cada televisor mostrará el contenido que corresponda a cada hora.
         metrics:
-          price: Per TV, per month
-          trial: Days free, no card
-          plugins: Plugins included
-          hardware: Hardware from TRMNL
-      use_cases_eyebrow: Use cases
-      use_cases_title: What will your TVs show?
-      use_cases_description: Each TV plays its own playlist. Here are six places to start.
-      works_with: Works with
+          price: Al mes por televisor
+          trial: Días gratis, sin tarjeta
+          plugins: Plugins incluidos
+          hardware: Hardware de TRMNL
+      use_cases_eyebrow: Ideas de uso
+      use_cases_title: ¿Qué vas a mostrar en tus televisores?
+      use_cases_description: Cada televisor reproduce su propia lista. Aquí tienes seis ideas para empezar.
+      works_with: Compatible con
       plugins:
-        image_link: Image link
-        weather: Weather
-        rss: RSS feeds
+        image_link: Enlace a una imagen
+        weather: El tiempo
+        rss: Canales RSS
       use_cases:
         restaurants:
           tab: Restaurants and cafés
@@ -8660,20 +8660,20 @@ es-ES:
           own_data:
             title: Your own data
             text: Send it with a webhook, or let TRMNL get it from your API.
-      how_eyebrow: How it works
-      how_title: On the screen in minutes. No passwords on the TV.
-      how_description: Pairing works like the YouTube app on a TV. You never type a password with a TV remote.
+      how_eyebrow: Cómo funciona
+      how_title: Listo en unos minutos, sin escribir contraseñas en el televisor
+      how_description: El proceso de vinculación es como el de la app de YouTube para televisores. No tendrás que escribir ninguna contraseña con el mando.
       steps:
         install:
-          title: Install TRMNL on your TV
-          description: Get the free app from the Google Play Store on your Google TV, Android TV or streaming stick.
-          link: Open Google Play
+          title: Instala TRMNL en el televisor
+          description: Descarga la aplicación gratuita desde Google Play en tu televisor con Google TV o Android TV, o en tu dispositivo de streaming.
+          link: Abrir Google Play
         scan:
-          title: Scan the code on the screen
-          description: Scan the QR code with your phone, or type the 8-character code at %{url}.
+          title: Escanea el código de la pantalla
+          description: Escanea el código QR con el móvil o introduce el código de 8 caracteres en %{url}.
         choose:
-          title: Choose what it shows
-          description: Your TV starts with a sample menu. Add your own designs and plugins from your phone or laptop.
+          title: Elige qué quieres mostrar
+          description: El televisor muestra primero un menú de ejemplo. Añade tus propios diseños y plugins desde el móvil o el portátil.
       trial_starts: Your %{days}-day free trial starts when you add your first TV.
       have_account: Already use TRMNL?
       add_tv_link: Add a TV
