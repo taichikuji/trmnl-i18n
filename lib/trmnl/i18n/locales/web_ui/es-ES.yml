@@ -8147,133 +8147,133 @@ es-ES:
     page_expired: This page has expired. Reload and try again.
   plugin_errors:
     ai_dashboard:
-      no_screen: The AI wrote no screen, only reasoning or text.
-      no_sources: Select at least one plugin for the AI Dashboard to read.
-      write_failed: 'The AI could not write a new screen: %{reason}'
+      no_screen: La IA no ha generado ninguna pantalla. Solo ha devuelto texto o razonamiento.
+      no_sources: Selecciona al menos un plugin como fuente para el panel de IA.
+      write_failed: "La IA no ha podido generar una pantalla nueva: %{reason}"
     asana:
-      task_list_failed: Failed to fetch user task list
-      task_list_replied: 'Failed to fetch user task list: %{code}'
-      tasks_failed: Failed to fetch tasks
-      tasks_replied: 'Failed to fetch tasks: %{code}'
+      task_list_failed: No se ha podido obtener la lista de tareas del usuario
+      task_list_replied: "No se ha podido obtener la lista de tareas del usuario: %{code}"
+      tasks_failed: No se han podido obtener las tareas
+      tasks_replied: "No se han podido obtener las tareas: %{code}"
     basecamp:
-      no_todoset: Basecamp project has no todoset
+      no_todoset: El proyecto de Basecamp no tiene un conjunto de listas de tareas
     bitcoin_wallet_balance:
-      invalid_address: invalid address
+      invalid_address: Dirección no válida
     calendar:
-      companion_app_not_synced: Open the TRMNL Companion app on your iPhone to sync your calendars
-      no_usable_ics_feeds: No usable ICS feeds
+      companion_app_not_synced: Abre TRMNL Companion en tu iPhone para sincronizar los calendarios
+      no_usable_ics_feeds: No hay calendarios ICS que se puedan usar
     chatgpt:
-      unavailable: ChatGPT API unavailable
+      unavailable: La API de ChatGPT no está disponible
     clicky:
-      unavailable: Clicky stats unavailable
+      unavailable: Las estadísticas de Clicky no están disponibles
     dates:
-      birthday_invalid: Birthday is not a valid date
-      date_format_invalid: Date Format is not a valid format
-      end_date_invalid: End Date is not a valid date
-      end_date_required: End Date is required
-      start_date_invalid: Start Date is not a valid date
-      start_date_required: Start Date is required
+      birthday_invalid: La fecha de cumpleaños no es válida
+      date_format_invalid: El formato de fecha no es válido
+      end_date_invalid: La fecha de fin no es válida
+      end_date_required: Indica la fecha de fin
+      start_date_invalid: La fecha de inicio no es válida
+      start_date_required: Indica la fecha de inicio
     eight_sleep:
-      auth_unavailable: Eight Sleep auth unavailable
-      metrics_unavailable: Eight Sleep metrics unavailable
-      unavailable: Eight Sleep unavailable
+      auth_unavailable: La autenticación de Eight Sleep no está disponible
+      metrics_unavailable: Las métricas de Eight Sleep no están disponibles
+      unavailable: Eight Sleep no está disponible
     email_meter:
-      replied: 'Email Meter replied: %{error}'
+      replied: "Respuesta de Email Meter: %{error}"
     ethereum_wallet_balance:
-      exchange_rate_unavailable: Coinbase exchange rate unavailable
+      exchange_rate_unavailable: El tipo de cambio de Coinbase no está disponible
     fera:
-      metrics_unavailable: Fera metrics unavailable
-      reviews_unavailable: Fera reviews unavailable
+      metrics_unavailable: Las métricas de Fera no están disponibles
+      reviews_unavailable: Las reseñas de Fera no están disponibles
     fetch:
-      server_unreachable: 'Could not reach the server: %{reason}'
-      timeout: The server did not answer in time
+      server_unreachable: "No se ha podido conectar con el servidor: %{reason}"
+      timeout: El servidor no ha respondido a tiempo
     homey:
-      no_homey: No Homey was found on this Athom account.
+      no_homey: No se ha encontrado ningún Homey en esta cuenta de Athom.
     hubspot:
-      replied: HubSpot replied %{code}
-      unavailable: HubSpot API unavailable
+      replied: HubSpot ha devuelto el código %{code}
+      unavailable: La API de HubSpot no está disponible
     huckleberry:
-      child_not_found: Child not found on this Huckleberry account — re-select it in settings
-      login_rejected: Huckleberry rejected your login (%{reason})
-      no_children: No children found on this Huckleberry account
-      unavailable: Huckleberry unavailable
+      child_not_found: No se ha encontrado el perfil del menor en esta cuenta de Huckleberry. Vuelve a seleccionarlo en los ajustes.
+      login_rejected: Huckleberry ha rechazado el inicio de sesión (%{reason})
+      no_children: No se han encontrado perfiles infantiles en esta cuenta de Huckleberry
+      unavailable: Huckleberry no está disponible
     image_display:
-      address_required: Image Address is required
-      replied: The image address replied %{code}
+      address_required: Indica la dirección de la imagen
+      replied: La dirección de la imagen ha devuelto el código %{code}
     kickstarter:
-      unavailable: Kickstarter unavailable
+      unavailable: Kickstarter no está disponible
     language_learning:
-      language_missing: Language is not set
+      language_missing: No se ha configurado el idioma
     letterboxd:
-      credentials_missing: Letterboxd API credentials not configured
-      unavailable: Letterboxd unavailable
+      credentials_missing: Faltan las credenciales de la API de Letterboxd
+      unavailable: Letterboxd no está disponible
     linkedin_page:
-      replied: 'LinkedIn replied %{code}: %{message}'
-      request_failed: 'LinkedIn request failed: %{reason}'
-      select_page: Select a LinkedIn Page in the plugin settings
+      replied: "Respuesta de LinkedIn (%{code}): %{message}"
+      request_failed: "Ha fallado la solicitud a LinkedIn: %{reason}"
+      select_page: Selecciona una página de LinkedIn en los ajustes del plugin
     lunch_money:
-      token_invalid: Lunch Money access token is no longer valid
+      token_invalid: El token de acceso de Lunch Money ya no es válido
     poetry_today:
-      no_short_poem: No poem short enough to display
+      no_short_poem: No hay ningún poema lo bastante corto para mostrarlo
     private_plugin:
-      not_configured: 'Plugin is not configured — fill in: %{fields}'
-      payload_too_large: 'Large payload received (%{size} bytes), should be less than 100kb. Solution: Serverless VM, https://help.trmnl.com/en/articles/14130649-serverless'
-      transform_input_not_object: Transform input must be a JSON object
+      not_configured: "El plugin no está configurado. Rellena estos campos: %{fields}"
+      payload_too_large: "Se han recibido demasiados datos (%{size} bytes). Se admiten menos de 100kb. Solución: Serverless VM, https://help.trmnl.com/en/articles/14130649-serverless"
+      transform_input_not_object: La entrada de la transformación debe ser un objeto JSON
     profit_well:
-      unavailable: ProfitWell metrics unavailable
+      unavailable: Las métricas de ProfitWell no están disponibles
     readwise:
-      highlights_unavailable: Readwise highlights unavailable
-      token_invalid: Readwise token is invalid
+      highlights_unavailable: Los fragmentos destacados de Readwise no están disponibles
+      token_invalid: El token de Readwise no es válido
     reddit:
-      no_posts: No Reddit posts found
-      unavailable: Reddit API unavailable
+      no_posts: No se han encontrado publicaciones de Reddit
+      unavailable: La API de Reddit no está disponible
     rss_feed:
-      http_error: RSS feed returned HTTP %{code}
-      invalid_url: RSS feed URL is not a valid URL
-      no_usable_response: RSS feed returned no usable response
+      http_error: El canal RSS ha devuelto el código HTTP %{code}
+      invalid_url: La URL del canal RSS no es válida
+      no_usable_response: El canal RSS no ha devuelto una respuesta que se pueda usar
     screenshot:
-      url_required: URL is required
-      url_scheme: URL must start with http:// or https://
+      url_required: Indica la URL
+      url_scheme: La URL debe empezar por http:// o https://
     shopify:
-      credentials_refused: Shopify refused the store address, Client ID or Client Secret
-      store_not_found: Shopify store not found, or the access token is invalid
+      credentials_refused: Shopify ha rechazado la dirección de la tienda, el ID de cliente o el secreto de cliente
+      store_not_found: No se ha encontrado la tienda de Shopify o el token de acceso no es válido
     statuspage:
-      unreadable_feeds: Couldn't read a status feed from %{feeds}.
+      unreadable_feeds: No se ha podido leer el canal de estado de %{feeds}.
     tempest_weather_station:
-      forecast_unavailable: Tempest forecast unavailable
-      location_invalid: Invalid Tempest lat/lon
-      location_required: Latitude/Longitude is required
-      stations_unavailable: Tempest stations unavailable
+      forecast_unavailable: La previsión de Tempest no está disponible
+      location_invalid: La latitud o la longitud de Tempest no son válidas
+      location_required: Indica la latitud y la longitud
+      stations_unavailable: Las estaciones de Tempest no están disponibles
     the_office:
-      unavailable: The Office quote unavailable
+      unavailable: No hay citas de The Office disponibles
     third_party_plugin:
-      markup_unavailable: Plugin markup unavailable
+      markup_unavailable: El markup del plugin no está disponible
     ticktick:
-      reconnect: TickTick no longer accepts this connection. Reconnect TickTick in the plugin settings.
-      replied: TickTick replied %{code}
+      reconnect: TickTick ya no acepta esta conexión. Vuelve a conectar TickTick en los ajustes del plugin.
+      replied: TickTick ha devuelto el código %{code}
     todoist:
-      project_not_found: Todoist no longer knows the chosen project. Choose your Todoist project again in the plugin settings.
-      reconnect: Todoist no longer accepts this connection. Reconnect Todoist in the plugin settings.
-      replied: Todoist replied %{code}
-      replied_with_error: 'Todoist replied %{code}: %{error}'
-      unavailable: Todoist tasks unavailable
+      project_not_found: Todoist ya no reconoce el proyecto elegido. Vuelve a seleccionarlo en los ajustes del plugin.
+      reconnect: Todoist ya no acepta esta conexión. Vuelve a conectar Todoist en los ajustes del plugin.
+      replied: Todoist ha devuelto el código %{code}
+      replied_with_error: "Respuesta de Todoist (%{code}): %{error}"
+      unavailable: Las tareas de Todoist no están disponibles
     unsplash:
-      unavailable: Unsplash image unavailable
+      unavailable: La imagen de Unsplash no está disponible
     upcoming_movies:
-      unavailable: Upcoming movies unavailable
+      unavailable: Los próximos estrenos no están disponibles
     weather:
-      api_unavailable: Weather API unavailable
-      forecast_unavailable: Weather forecast unavailable
+      api_unavailable: La API del tiempo no está disponible
+      forecast_unavailable: La previsión del tiempo no está disponible
     wiki_random_article:
-      no_featured_article: Wikipedia has no featured article for today
+      no_featured_article: Wikipedia no tiene artículo destacado para hoy
     withings:
-      unavailable: Withings API unavailable
+      unavailable: Withings no está disponible
     workflowy:
-      api_error: 'Workflowy API error: %{code} - %{message}'
+      api_error: "Error de la API de Workflowy (%{code}): %{message}"
     google_search_console:
-      replied: 'Google replied %{code}: %{message}'
-      request_failed: 'Search Console request failed: %{reason}'
-      select_site: Select a Search Console property in the plugin settings
+      replied: "Respuesta de Google (%{code}): %{message}"
+      request_failed: "Ha fallado la solicitud a Search Console: %{reason}"
+      select_site: Selecciona una propiedad de Search Console en los ajustes del plugin
   assistants:
     chat_list:
       label: Chats
