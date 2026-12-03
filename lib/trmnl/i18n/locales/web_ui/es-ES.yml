@@ -3643,27 +3643,27 @@ es-ES:
         volume_quote_link: presupuesto
         device_price: "%{price} por unidad"
         device_slider: "Control deslizante de %{name}"
-        capex: Capital expenditure
+        capex: Inversión inicial
         hardware: Hardware
-        hardware_description: Purchase once. Own outright. Reuse in future years.
-        opex: Operating expenditure
+        hardware_description: Un solo pago. Las pantallas son tuyas. Puedes reutilizarlas los próximos años.
+        opex: Gasto operativo
         software: Software
-        software_description: Recurring subscription. Predictable ongoing cost.
-        annual_saving: Annual billing saves %{amount}
-        total_for: Total for %{years}
-        per_room: "%{price} a room a month, hardware included"
-        first_year: First year %{first_year}, then %{yearly} a year
-        hardware_item: "%{quantity} × %{name} at %{price}"
-        subscription_breakdown: "%{rooms} × %{price} a month × %{months} months"
-        pdf_busy: Preparing the PDF…
-        pdf_failure: We could not make your PDF. Try again in a minute.
-        pdf_title: Send it to finance
-        pdf_description: A one-page PDF with the hardware and software costs, the cost by year and the cost per room.
-        pdf_download: Download the PDF
-        note_shipping: TRMNL displays ship directly from us, the manufacturer.
-        note_warehouse: Prices are from our US warehouse. Our EU warehouse has its own EU prices, not a conversion from dollars.
-        note_taxes: Shipping, duties and taxes are not included.
-        no_hardware: Screens you already own
+        software_description: Suscripción recurrente. Sabes lo que vas a pagar.
+        annual_saving: Ahorra %{amount} con el pago anual
+        total_for: Total para %{years}
+        per_room: "%{price} al mes por sala, hardware incluido"
+        first_year: "%{first_year} el primer año. Después, %{yearly} al año"
+        hardware_item: "%{quantity} × %{name} a %{price}"
+        subscription_breakdown: "%{rooms} × %{price} al mes × %{months} meses"
+        pdf_busy: Preparando el PDF…
+        pdf_failure: No hemos podido generar el PDF. Vuelve a intentarlo en un minuto.
+        pdf_title: Envíalo a Finanzas
+        pdf_description: Un PDF de una página con el coste de hardware y software, por año y por sala.
+        pdf_download: Descargar el PDF
+        note_shipping: Enviamos las pantallas TRMNL directamente. Somos el fabricante.
+        note_warehouse: "Estos son los precios de nuestro almacén de EE. UU. El de la UE tiene sus propios precios: no son una conversión de dólares."
+        note_taxes: Envío, aranceles e impuestos no incluidos.
+        no_hardware: Pantallas que ya tienes
       comparison:
         page:
           try_booking_free: Try Booking free
