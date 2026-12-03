@@ -3806,73 +3806,73 @@ es-ES:
             question: Which calendars work?
             answer: Google (personal accounts and Workspace), Microsoft (Outlook, Exchange Online rooms and Microsoft Places workspaces) and any iCal feed.
       joan_alternative:
-        meta_title: Joan Alternative for Meeting Room Displays
-        eyebrow: TRMNL Booking vs. Joan
-        title: Joan alternative for meeting room displays
-        description: Joan provides a full workplace platform for desks, visitors, parking, assets and signage. TRMNL Booking is a simpler choice for teams who just need live room schedules and walk-up booking on ePaper or LCD displays.
-        short_answer_description: Joan takes bookings on the display itself. TRMNL Booking takes walk-up bookings through a QR code on the display, accessible anywhere.
-        choose_joan: Choose Joan if you need
-        joan_all_in_one: An all-in-one solution for rooms, desks, parking, and visitors
-        joan_displays: Joan's purpose-built 6 RE, 6 Pro or 13 Pro displays
-        joan_touch: A touch display for booking at the door
-        joan_one_platform: One workplace platform for a larger facilities program
-        trmnl_wireless: A wireless room display with walk-up booking
-        trmnl_existing_screens: Existing tablets, TVs or TRMNLs to be more useful
-        trmnl_per_resource: Pricing per bookable resource, not per connected display
-        any_screen_description: Booking is compatible with dozens of devices, from TRMNL's native ePaper displays to tablets or TVs. Mix and match to fit your space.
-        side_by_side_title: Joan and TRMNL Booking compared.
-        side_by_side_description: Joan facts from Joan's public site, last checked %{date}.
+        meta_title: Alternativa a Joan para pantallas de salas de reuniones
+        eyebrow: TRMNL Booking frente a Joan
+        title: Una alternativa a Joan para salas de reuniones
+        description: Joan ofrece una plataforma completa para gestionar puestos, visitas, aparcamiento, activos y cartelería. TRMNL Booking es una opción más sencilla para equipos que solo necesitan horarios de salas en directo y reservas desde la puerta, en pantallas ePaper o LCD.
+        short_answer_description: Con Joan reservas en la propia pantalla. Con TRMNL Booking escaneas el código QR de la pantalla y puedes reservar desde cualquier sitio.
+        choose_joan: Elige Joan si necesitas
+        joan_all_in_one: Una solución todo en uno para salas, puestos, aparcamiento y visitas
+        joan_displays: Las pantallas Joan 6 RE, 6 Pro o 13 Pro, diseñadas para este uso
+        joan_touch: Una pantalla táctil para reservar junto a la puerta
+        joan_one_platform: Una sola plataforma para gestionar instalaciones a mayor escala
+        trmnl_wireless: Una pantalla inalámbrica con reservas en la puerta
+        trmnl_existing_screens: Sacar más partido a las tablets, TVs o dispositivos TRMNL que ya tienes
+        trmnl_per_resource: Pagar por recurso reservable, no por pantalla conectada
+        any_screen_description: Booking es compatible con decenas de dispositivos, desde pantallas ePaper de TRMNL hasta tablets y TVs. Combínalos como mejor encaje en tu espacio.
+        side_by_side_title: Joan y TRMNL Booking, cara a cara.
+        side_by_side_description: Datos de la web pública de Joan, consultada el %{date}.
         rows:
-          joan_scope: Full workplace platform
-          joan_calendars: Google Workspace, Microsoft 365, Exchange, iCal and more
-          joan_walk_up: Touchscreen on compatible Joan displays
-          display_options: Display options
-          joan_display_options: Joan ePaper displays, tablets, TVs and signage screens
-          joan_other_tools: Desks, parking, assets, visitors and signage
-          joan_billing: Base plan, plus active users and connected devices
-          trmnl_billing: Per bookable resource
-          several_displays: One room on several displays
-          joan_several_displays: Each connected display adds a device license
-          trmnl_several_displays: The room is billed once
-        pricing_eyebrow: Joan Workplace & TRMNL Booking Cost Comparison
-        pricing_title: Never receive a pricing change email again.
-        pricing_description: Joan charges a base price in addition to per-seat pricing and connected display licenses. TRMNL bills each room once, however many screens show it.
+          joan_scope: Plataforma integral de gestión de oficinas
+          joan_calendars: Google Workspace, Microsoft 365, Exchange, iCal y otros
+          joan_walk_up: Pantalla táctil en dispositivos Joan compatibles
+          display_options: Pantallas compatibles
+          joan_display_options: Pantallas ePaper de Joan, tablets, TVs y pantallas de cartelería
+          joan_other_tools: Puestos, aparcamiento, activos, visitas y cartelería
+          joan_billing: Plan base, más cuotas por usuario activo y dispositivo conectado
+          trmnl_billing: Por recurso reservable
+          several_displays: Una sala en varias pantallas
+          joan_several_displays: Cada pantalla conectada añade una licencia de dispositivo
+          trmnl_several_displays: La sala se factura una sola vez
+        pricing_eyebrow: Cuánto cuestan Joan Workplace y TRMNL Booking
+        pricing_title: No vuelvas a recibir un correo por un cambio de precio.
+        pricing_description: Joan cobra un precio base, más una cuota por usuario y licencias por pantalla conectada. TRMNL solo te cobra una vez por cada sala, salga en las pantallas que salga.
         price_lines:
-          plans: Plans start at $51 a month.
-          active_users: Each active user is $1.09 a month on annual billing, or $1.29 on monthly billing.
-          displays: Each connected display is $10.99 a month on annual billing, or $12.99 on monthly billing.
-          hardware: 'Hardware is a separate one-time cost: the Joan 6 RE starts at $399.'
-          region: Prices can vary by region and billing period.
-        prices_retrieved: Joan prices retrieved from their website on October 1st 2026.
-        saves: Saves %{amount} against Joan
-        savings_amount: "%{amount} savings"
-        save: "→ save %{amount}"
-        joan_cost_note: 'Joan: the %{plan_price} a month entry plan, plus a $10.99 a month device license and a Joan 6 RE (%{device_price}) for each room.'
-        billing_note: Annual billing on both sides, over 36 months, before tax and shipping, on October 1st 2026.
-        trade_in_description: We offer a couple ways to leave Joan without wasting what you already paid for.
-        disclaimer_sources: We sell TRMNL. Joan facts and US prices on this page come from Joan's public site, checked on %{date}.
-        disclaimer_prices: Joan prices can vary by region, billing period and plan. Hardware, tax and shipping are separate unless stated otherwise.
-        disclaimer_trademark: Joan is a trademark of its owner. TRMNL is not affiliated with Joan.
-        og_description: 'Compare Joan''s workplace platform with TRMNL Booking: live room schedules and QR walk-up booking on TRMNL ePaper or a screen you already own.'
+          plans: Planes desde $51 al mes.
+          active_users: Cada usuario activo cuesta $1,09 al mes con pago anual o $1,29 con pago mensual.
+          displays: Cada pantalla conectada cuesta $10,99 al mes con pago anual o $12,99 con pago mensual.
+          hardware: "Los dispositivos se compran por separado y se pagan una sola vez. El Joan 6 RE cuesta desde $399."
+          region: Los precios pueden variar según la región y el periodo de facturación.
+        prices_retrieved: Precios de Joan consultados en su web el 1 de octubre de 2026.
+        saves: Ahorra %{amount} frente a Joan
+        savings_amount: "Ahorro de %{amount}"
+        save: "→ ahorra %{amount}"
+        joan_cost_note: "Joan: plan de entrada por %{plan_price} al mes, más una licencia de $10,99 al mes y un Joan 6 RE (%{device_price}) por sala."
+        billing_note: Pago anual en ambos casos, durante 36 meses, sin impuestos ni envío. Datos a 1 de octubre de 2026.
+        trade_in_description: Te damos un par de opciones para dejar Joan sin desaprovechar lo que ya has pagado.
+        disclaimer_sources: Vendemos TRMNL. Los datos y precios de EE. UU. de Joan que aparecen aquí proceden de su web pública, consultada el %{date}.
+        disclaimer_prices: Los precios de Joan pueden variar según la región, el periodo de facturación y el plan. El hardware, los impuestos y el envío se pagan aparte salvo que se indique lo contrario.
+        disclaimer_trademark: Joan es una marca de su titular. TRMNL no está afiliada a Joan.
+        og_description: "Compara la plataforma de Joan con TRMNL Booking: horarios en directo y reservas por QR en la puerta, en una pantalla ePaper de TRMNL o en una que ya tengas."
         faq:
           existing_screens:
-            question: Can I use an existing tablet or TV?
-            answer: Yes. Open any room or collection at its own private URL in a browser, on a tablet, TV or LCD screen. It needs no login or app, and refreshes itself.
+            question: ¿Puedo usar una tablet o TV que ya tengo?
+            answer: Sí. Abre la URL privada de cualquier sala o colección en el navegador de una tablet, TV o pantalla LCD. No hace falta iniciar sesión ni instalar una app. Se actualiza sola.
           hardware:
-            question: Do I need TRMNL hardware?
-            answer: No. Dozens of devices are compatible with Booking. TRMNL ePaper is optional, and a one-time purchase if you want it.
+            question: ¿Necesito un dispositivo TRMNL?
+            answer: No. Booking es compatible con decenas de dispositivos. Las pantallas ePaper de TRMNL son opcionales y solo las pagas una vez.
           visitor_booking:
-            question: Can visitors book a room?
-            answer: Anyone who scans the QR code on the display can book from their phone, with no TRMNL account or app. The booking goes straight into your calendar. TRMNL Booking has no visitor sign-in requirement.
+            question: ¿Pueden los visitantes reservar una sala?
+            answer: Cualquiera puede escanear el código QR de la pantalla y reservar desde su móvil, sin cuenta de TRMNL ni app. La reserva va directamente a tu calendario. Los visitantes no tienen que iniciar sesión en TRMNL Booking.
           several_displays:
-            question: Does one room cost more on several displays?
-            answer: No. You pay for each bookable resource, not for each display. A room on three screens counts once.
+            question: ¿Cuesta más mostrar una sala en varias pantallas?
+            answer: No. Pagas por cada recurso reservable, no por pantalla. Una sala con tres pantallas sigue siendo una sala.
           calendars:
-            question: Which calendars work?
-            answer: Google (personal accounts and Workspace), Microsoft (Outlook, Exchange Online rooms and Microsoft Places workspaces) and any iCal feed.
+            question: ¿Qué calendarios son compatibles?
+            answer: Google (cuentas personales y Workspace), Microsoft (Outlook, salas de Exchange Online y espacios de trabajo de Microsoft Places) y cualquier calendario iCal.
           virtual_device:
-            question: Can I test it before buying hardware?
-            answer: Yes. Create a free virtual device, connect one calendar and see the room display before you buy anything. Every plan starts with a %{trial_days}-day free trial.
+            question: ¿Puedo probarlo antes de comprar un dispositivo?
+            answer: Sí. Crea un dispositivo virtual gratis, conecta un calendario y mira cómo queda la pantalla de la sala antes de comprar nada. Todos los planes empiezan con %{trial_days} días de prueba gratis.
       robin_alternative:
         meta_title: Robin Alternative for Meeting Room Displays
         eyebrow: TRMNL Booking vs. Robin
