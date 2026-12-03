@@ -5616,7 +5616,7 @@ es-ES:
         faux_wood: Imitación madera
         gray: Gris
         limited_edition: Edición limitada ($149-154)
-        sage: Sage
+        sage: Verde salvia
         standard: Estándar ($139)
         title: Elige el color
         white: Blanco
@@ -5703,80 +5703,80 @@ es-ES:
       og_description: TRMNL B2B Pricing Sheet - Volume discounts and transparent pricing.
     x:
       comparison:
-        best_for: Best for
-        display: Display
-        feature: Feature
-        gesture_controls: Gesture controls
-        grayscale: Grayscale
-        learn_about_og: Learn about TRMNL OG
+        best_for: Ideal para
+        display: Pantalla
+        feature: Característica
+        gesture_controls: Control por gestos
+        grayscale: Escala de grises
+        learn_about_og: Conoce el TRMNL OG
         'no': 'No'
-        og_best_for: Desks, compact spaces
-        price: Price
-        shades: "%{shade_count} shades"
-        shared: Both devices share the same plugin ecosystem, web dashboard, and battery life.
-        tbd: TBD
-        title: How X compares to OG
-        waterproof: Waterproof
-        x_best_for: Kitchens, walls, shared areas
-        'yes': 'Yes'
-      cover_alt: TRMNL for Business
+        og_best_for: Escritorios y espacios pequeños
+        price: Precio
+        shades: "%{shade_count} tonos"
+        shared: Los dos modelos comparten el ecosistema de plugins, el panel web y la autonomía.
+        tbd: Por confirmar
+        title: TRMNL X frente a OG
+        waterproof: Resistente al agua
+        x_best_for: Cocinas, paredes y espacios compartidos
+        'yes': "Sí"
+      cover_alt: TRMNL para empresas
       faq:
-        plugins_answer: Yes. OG and X share the same plugin ecosystem — %{plugin_count}+ plugins and growing.
-        plugins_question: Does X work with all the same plugins as OG?
-        replacing_answer: No. OG and X serve different needs. OG is compact and desk-friendly. X is larger and more capable. Both remain part of the lineup.
-        replacing_question: Is X replacing OG?
-        ship_answer: TRMNL X has been shipping since March 2026.
-        ship_question: When does TRMNL X ship?
-        title: Frequently Asked Questions
-        waterproof_answer: X is designed to handle splashes and humid environments like kitchens and bathrooms. It's not meant for submersion.
-        waterproof_question: What does "waterproof" mean exactly?
-      hero_description: TRMNL X is a 10.3" high-density ePaper display with 16 grayscale shades, waterproof construction, gesture controls, and 5GHz Wi-Fi. Everything we learned from OG, made bigger and better.
-      hero_title: The big, beautiful ePaper display.
-      meta_title: TRMNL X | The Big, Beautiful ePaper Display
+        plugins_answer: "Sí. El OG y el X comparten ecosistema: %{plugin_count}+ plugins y cada vez más."
+        plugins_question: ¿El X funciona con los mismos plugins que el OG?
+        replacing_answer: No. El OG y el X cubren necesidades distintas. El OG es compacto e ideal para el escritorio. El X es más grande y ofrece más funciones. Ambos siguen en el catálogo.
+        replacing_question: ¿El X sustituye al OG?
+        ship_answer: Los envíos de TRMNL X empezaron en marzo de 2026.
+        ship_question: ¿Cuándo se envía el TRMNL X?
+        title: Preguntas frecuentes
+        waterproof_answer: El X aguanta salpicaduras y ambientes húmedos, como cocinas y baños. No está pensado para sumergirlo.
+        waterproof_question: ¿Qué significa exactamente «resistente al agua»?
+      hero_description: TRMNL X tiene una pantalla ePaper de alta densidad de 10,3 pulgadas, 16 tonos de gris, resistencia al agua, control por gestos y Wi-Fi de 5 GHz. Todo lo que aprendimos con el OG, ahora a lo grande.
+      hero_title: ePaper a lo grande.
+      meta_title: TRMNL X | ePaper a lo grande
       pricing:
-        body: TRMNL X has been shipping since March 2026.
-        price: 'Price: %{price}'
-        title: Pricing
+        body: Los envíos de TRMNL X empezaron en marzo de 2026.
+        price: "Precio: %{price}"
+        title: Precios
       specs:
-        battery: Battery
-        battery_value: 4-8 months between charges (6,000 or 12,000 mAh)
-        compatibility: Compatibility
-        compatibility_value: Same %{plugin_count}+ plugin ecosystem as OG
-        connectivity: Connectivity
-        controls: Controls
-        controls_value: Gesture controls, motion sensor
-        display: Display
-        display_value: 10.3" high-density ePaper, 16 grayscale shades
-        orientation: Orientation
-        orientation_value: Portrait + Landscape
-        title: Specifications
-        water_resistance: Water Resistance
-        waterproof: Waterproof
+        battery: Batería
+        battery_value: 4-8 meses entre cargas (6.000 o 12.000 mAh)
+        compatibility: Compatibilidad
+        compatibility_value: Los mismos %{plugin_count}+ plugins que el OG
+        connectivity: Conectividad
+        controls: Controles
+        controls_value: Control por gestos y sensor de movimiento
+        display: Pantalla
+        display_value: ePaper de alta densidad de 10,3 pulgadas, 16 tonos de gris
+        orientation: Orientación
+        orientation_value: Vertical y horizontal
+        title: Especificaciones
+        water_resistance: Resistencia al agua
+        waterproof: Resistente al agua
       use_cases:
-        family_dashboard: Shared family dashboard
-        family_dashboard_body: Big enough for everyone to see from across the room.
-        image_placeholder: Image placeholder
-        kitchen_hub: Kitchen hub
-        kitchen_hub_body: Family calendar, recipes, grocery lists. Waterproof means splashes don't matter.
-        richer_content: Richer content
-        richer_content_body: Photos, charts, and graphics that benefit from 16 grayscale shades.
-        title: Where X shines
-        wall_display: Wall-mounted display
-        wall_display_body: Hallway info center, living room art, or meeting room schedule.
+        family_dashboard: Panel familiar compartido
+        family_dashboard_body: Lo bastante grande para que todos lo vean desde el otro lado de la habitación.
+        image_placeholder: Espacio reservado para la imagen
+        kitchen_hub: Todo a mano en la cocina
+        kitchen_hub_body: Calendario familiar, recetas y lista de la compra. Sin miedo a las salpicaduras.
+        richer_content: Contenido con más detalle
+        richer_content_body: Fotos, gráficas e ilustraciones que aprovechan los 16 tonos de gris.
+        title: Dónde destaca el X
+        wall_display: Pantalla de pared
+        wall_display_body: Información en el pasillo, arte en el salón o las reservas de una sala de reuniones.
       why_x:
-        battery: 4-8 month battery
-        battery_body: Same insane battery life as OG
-        body: TRMNL X takes everything great about OG and scales it up. The 10.3" display gives you more room for information. 16 grayscale shades (vs. 4 on OG) make photos and charts look dramatically better. Waterproof construction means it can live in your kitchen or bathroom. And gesture controls let you interact without touching the screen.
-        display: 10.3" high-density display
-        display_body: More content, more clarity
-        gestures: Gesture controls
-        gestures_body: Hands-free interaction
-        grayscale: 16 grayscale shades
-        grayscale_body: Richer images and better gradients
-        title: More screen. More detail. More places.
-        waterproof: Waterproof
-        waterproof_body: Kitchen, bathroom, anywhere
-        wifi_body: Faster, more reliable connectivity
+        battery: 4-8 meses de batería
+        battery_body: La misma autonomía increíble que el OG
+        body: TRMNL X amplía lo mejor del OG. Su pantalla de 10,3 pulgadas deja más sitio para la información. Los 16 tonos de gris, frente a los 4 del OG, dan mucha más definición a fotos y gráficas. Resiste las salpicaduras en la cocina o el baño. Y con los gestos ni siquiera tienes que tocar la pantalla.
+        display: Pantalla de alta densidad de 10,3 pulgadas
+        display_body: Más contenido, más nitidez
+        gestures: Control por gestos
+        gestures_body: Úsalo sin tocar la pantalla
+        grayscale: 16 tonos de gris
+        grayscale_body: Imágenes más ricas y degradados más suaves
+        title: Más pantalla. Más detalle. En más sitios.
+        waterproof: Resistente al agua
+        waterproof_body: En la cocina, en el baño, donde quieras
+        wifi_body: Conexión más rápida y estable
     x_spec:
       meta_description: Review the display, power, connectivity, and physical specifications for %{name}.
       meta_title: "%{name} Technical Specifications"

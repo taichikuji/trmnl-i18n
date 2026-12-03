@@ -123,6 +123,7 @@
 - markups.visual_editor.serverless
 - markups.visual_editor.variables
 - pages.og.why_og.plugins
+- pages.x.comparison.no
 - playlist_items.playlist_item.mashup
 - plugin_recipes.show.strategies.webhook
 - plugin_settings.row.fork
