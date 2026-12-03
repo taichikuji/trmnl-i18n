@@ -1207,7 +1207,7 @@ es-ES:
         aspect_ratio: Relación de aspecto
         assign: Asignar
         auto: Automático
-        backdrop: Backdrop
+        backdrop: Fondo del lienzo
         background: Fondo
         bar: Barra
         base: Base
@@ -1218,9 +1218,9 @@ es-ES:
         borders: Bordes
         both: Ambos
         bottom: Abajo
-        break: Break
+        break: Interrumpir
         cannot_multi_edit: Los elementos seleccionados no se pueden editar a la vez.
-        capture: Capture
+        capture: Capturar
         case: Mayúsculas y minúsculas
         center_both_axes: Centrar (ambos ejes)
         center_x: Centrar en X
@@ -1260,7 +1260,7 @@ es-ES:
         cover: Cubrir
         ctrl_plus: Ctrl+
         cut: Cortar
-        cycle: Cycle
+        cycle: Alternar
         dark: Oscuro
         dark_mode_override: Forzar el modo oscuro
         days_ago: "hace %{count} d"
@@ -1273,15 +1273,15 @@ es-ES:
         design: Diseño
         dimensions: Dimensiones
         direction: Dirección
-        display: Display
+        display: Visualización
         dither: Tramado
         divider: Separador
         document: Documento
         dots: Puntos
-        drill_in: Drill in
-        drill_out: Drill out
+        drill_in: Entrar en la selección
+        drill_out: Salir de la selección
         duplicate: Duplicar
-        echo: Echo
+        echo: Mostrar valor
         element_tree: Árbol de elementos
         elements: Elementos
         emphasis: Énfasis
@@ -1301,7 +1301,7 @@ es-ES:
         flex: Flex
         font_size: Tamaño de letra
         format_value: Dar formato al valor
-        foundation: Foundation
+        foundation: Básicos
         gap: Separación
         gauge_large: Medidor (grande)
         gauge_small: Medidor (pequeño)
@@ -1345,7 +1345,7 @@ es-ES:
         label: Etiqueta
         landscape: Horizontal
         large: Grande
-        last_saved_at: Last saved at %{absolute}
+        last_saved_at: "Último guardado: %{absolute}"
         layout: Diseño
         layout_unavailable: Diseño no disponible
         layouts: Diseños
@@ -1383,9 +1383,9 @@ es-ES:
         minutes_ago: "hace %{count} min"
         mixed: Mixto
         modulation: Modulación
-        modulation_lines: "%{name} Lines"
+        modulation_lines: "Líneas %{name}"
         mouse_click: Clic
-        mouse_click_lowercase: click
+        mouse_click_lowercase: clic
         mouse_drag: Arrastrar
         mouse_drag_and_drop: Arrastrar y soltar
         mouse_drag_lowercase: arrastrar
@@ -1403,133 +1403,133 @@ es-ES:
         no_templates_found: No se han encontrado plantillas.
         no_wrap: Sin salto de línea
         none: Ninguno
-        noscript: Noscript
+        noscript: Sin JavaScript
         not_yet_saved: Aún sin guardar
         numeric_style: Estilo de los números
         object_fit: Ajuste de imagen
         'off': "Desactivado"
         'on': 'On'
-        on_background: On background
-        on_black: On black
-        on_dark: On dark
-        on_light: On light
-        on_white: On white
-        orientation: Orientation
-        orientation_override: Orientation override
-        outline: Outline
-        overflow: Overflow
-        padding: Padding
-        pan: Pan
-        parent: Parent
-        paste: Paste
-        personalized: Personalized
-        pixel_perfect: Pixel Perfect
-        portrait: Portrait
-        preview_canvas: Preview canvas
-        preview_failed: Preview failed
-        primary: Primary
-        progress: Progress
-        regular: Regular
-        reorder: Reorder
-        replace_content_with_template_confirm: Replace your current content with this template?
-        reset_zoom: Reset zoom
-        reset_zoom_to_100: Reset zoom to 100%
-        responsive_size_override: Responsive size override
-        rev: Rev
-        rich_text: Rich Text
-        row: Row
-        row_position: Row position
-        row_reverse: Row Reverse
+        on_background: Sobre el fondo
+        on_black: Sobre negro
+        on_dark: Sobre fondo oscuro
+        on_light: Sobre fondo claro
+        on_white: Sobre blanco
+        orientation: Orientación
+        orientation_override: Forzar la orientación
+        outline: Contorno
+        overflow: Desbordamiento
+        padding: Margen interior
+        pan: Desplazar
+        parent: Elemento padre
+        paste: Pegar
+        personalized: Personalizado
+        pixel_perfect: Alinear a la cuadrícula de píxeles
+        portrait: Vertical
+        preview_canvas: Lienzo de vista previa
+        preview_failed: Error en la vista previa
+        primary: Principal
+        progress: Progreso
+        regular: Normal
+        reorder: Reordenar
+        replace_content_with_template_confirm: ¿Sustituir el contenido actual por esta plantilla?
+        reset_zoom: Restablecer el zoom
+        reset_zoom_to_100: Restablecer el zoom al 100 %
+        responsive_size_override: Forzar tamaño adaptable
+        rev: Rev.
+        rich_text: Texto con formato
+        row: Fila
+        row_position: Posición de fila
+        row_reverse: Fila invertida
         row_reverse_short: R↔
-        save: Save
-        save_detail_dirty: " · last saved %{relative} · %{absolute}"
-        save_failed_status: Save failed (%{status})
-        save_state: Save state
-        saved_at: Saved at %{absolute}
-        saving: Saving…
+        save: Guardar
+        save_detail_dirty: " · guardado %{relative} · %{absolute}"
+        save_failed_status: No se ha podido guardar (%{status})
+        save_state: Guardar estado
+        saved_at: "Guardado: %{absolute}"
+        saving: Guardando…
         script: Script
-        seconds_ago: "%{count}s ago"
-        select: Select
-        select_a_component: Select a component
-        select_a_template: Select a template
-        semantic: Semantic
-        shade: Shade
-        show_counter: Show counter
-        size: Size
-        small: Small
+        seconds_ago: "hace %{count} s"
+        select: Seleccionar
+        select_a_component: Selecciona un componente
+        select_a_template: Selecciona una plantilla
+        semantic: Semántico
+        shade: Tono
+        show_counter: Mostrar contador
+        size: Tamaño
+        small: Pequeño
         snapshot_count:
-          one: "%{count} snapshot"
-          other: "%{count} snapshots"
-        snapshot_edited: edited
-        snapshot_initial: initial
-        snapshot_latest_suffix: " · latest"
-        snapshot_line_delta: "%{delta} lines"
-        snapshots_scope: for %{tab}
-        some_template_layouts_unavailable: Some template layouts are unavailable.
-        source_src: Source (src)
-        space_around: Space Around
-        space_between: Space Between
-        space_evenly: Space Evenly
-        spacing: Spacing
-        span: Span
-        span_number: Span %{number}
-        start: Start
-        stretch: Stretch
-        stretch_x: Stretch X
-        stretch_y: Stretch Y
-        stroke_color: Stroke Color
-        stroke_shade: Stroke Shade
-        stroke_size: Stroke Size
-        style: Style
-        success: Success
-        table: Table
-        table_cell: Table Cell
-        table_overflow: Table Overflow
-        table_row: Table Row
-        tabular_nums: Tabular Nums
-        template_missing_layouts: This template is missing one or more layouts.
-        template_preview_title: "%{view} template preview"
-        text: Text
-        text_align: Text Align
-        text_color: Text Color
-        text_stroke: Text Stroke
-        title: Title
-        title_bar: Title Bar
-        toggle_selection: Toggle selection
-        top: Top
-        typography: Typography
-        underline: Underline
-        unit_for: "%{label} unit"
-        unknown: Unknown
-        unless: Unless
-        unsaved_changes: Unsaved changes
-        use_template: Use template
-        value: Value
-        variant: Variant
-        vert: Vert
+          one: "%{count} versión"
+          other: "%{count} versiones"
+        snapshot_edited: editada
+        snapshot_initial: inicial
+        snapshot_latest_suffix: " · última"
+        snapshot_line_delta: "%{delta} líneas"
+        snapshots_scope: de %{tab}
+        some_template_layouts_unavailable: Algunos diseños de la plantilla no están disponibles.
+        source_src: Origen (src)
+        space_around: Espacio alrededor
+        space_between: Espacio entre elementos
+        space_evenly: Espacio uniforme
+        spacing: Espaciado
+        span: Celdas que ocupa
+        span_number: Ocupa %{number}
+        start: Inicio
+        stretch: Estirar
+        stretch_x: Estirar en X
+        stretch_y: Estirar en Y
+        stroke_color: Color del trazo
+        stroke_shade: Tono del trazo
+        stroke_size: Grosor del trazo
+        style: Estilo
+        success: Correcto
+        table: Tabla
+        table_cell: Celda de tabla
+        table_overflow: Desbordamiento de tabla
+        table_row: Fila de tabla
+        tabular_nums: Cifras tabulares
+        template_missing_layouts: A esta plantilla le faltan uno o más diseños.
+        template_preview_title: "Vista previa de la plantilla: %{view}"
+        text: Texto
+        text_align: Alineación del texto
+        text_color: Color del texto
+        text_stroke: Contorno del texto
+        title: Título
+        title_bar: Barra de título
+        toggle_selection: Alternar selección
+        top: Arriba
+        typography: Tipografía
+        underline: Subrayado
+        unit_for: "Unidad de %{label}"
+        unknown: Desconocido
+        unless: Salvo si
+        unsaved_changes: Cambios sin guardar
+        use_template: Usar plantilla
+        value: Valor
+        variant: Variante
+        vert: Vert.
         vertical: Vertical
-        view: View
-        visibility: Visibility
+        view: Vista
+        visibility: Visibilidad
         visible: Visible
-        warning: Warning
+        warning: Aviso
         warning_count:
-          one: "%{count} warning"
-          other: "%{count} warnings"
-        weight: Weight
-        white: White
-        white_default: White (default)
-        wrap: Wrap
-        wrap_in_layout: Wrap in Layout
-        wrap_reverse: Wrap Reverse
-        xlarge: XLarge
-        xsmall: Xsmall
-        zoom_preview: Zoom preview
-        version_copied_from_recipe: copied from the recipe
-        version_loading: Loading...
-        version_load_failed: Could not load this version.
-        version_no_changes: No changes from the version before it.
-        version_as_opened: As opened
-        version_unsaved_edits: Your unsaved edits
+          one: "%{count} aviso"
+          other: "%{count} avisos"
+        weight: Grosor
+        white: Blanco
+        white_default: Blanco (predeterminado)
+        wrap: Ajustar en varias líneas
+        wrap_in_layout: Envolver en un contenedor de diseño
+        wrap_reverse: Invertir el orden de las líneas
+        xlarge: Muy grande
+        xsmall: Muy pequeño
+        zoom_preview: Ampliar la vista previa
+        version_copied_from_recipe: copiada de la receta
+        version_loading: Cargando…
+        version_load_failed: No se ha podido cargar esta versión.
+        version_no_changes: Sin cambios respecto a la versión anterior.
+        version_as_opened: Al abrir
+        version_unsaved_edits: Tus cambios sin guardar
       page_title: Editor visual - %{name}
       plugin_documentation: Documentación del plugin
       pop_out_preview_label: Abrir la vista previa aparte
@@ -1538,7 +1538,7 @@ es-ES:
       preset_mixed_description: Todos los paneles abiertos. El espacio de trabajo completo, de un vistazo.
       resources: Recursos
       side_panels: Paneles laterales
-      starting_with: Starting with
+      starting_with: Partiendo de
       time_ago: "hace %{time}"
       history: Historial
       history_and_logs: Historial y registros de JS
