@@ -3300,9 +3300,9 @@ es-ES:
         envoy_pricing_model: A platform fee, plus a fee for each room, billed yearly after a quote.
         tablets_name: iPad & Android tablets
         tablets_pricing_model: A tablet, a locking wall mount and power at every door.
-        pledge_later_rooms: Every room you add later is billed at the same price.
-        pledge_billing: It holds on monthly and on yearly billing.
-        pledge_resubscribe: If you cancel and subscribe again later, the price on that day applies.
+        pledge_later_rooms: Las salas que añadas más adelante se cobran al mismo precio.
+        pledge_billing: Tanto si pagas al mes como si pagas al año.
+        pledge_resubscribe: Si cancelas y vuelves a suscribirte, se te aplica el precio de ese día.
         eyebrow: Precios de TRMNL Booking
         title: Un precio fácil de entender.
         intro_plan: "Un plan, %{price} al mes por sala. Pantallas ilimitadas: las ePaper de TRMNL junto a la puerta, las tablets y TVs que ya tienes y las pantallas del pasillo que muestran todas las salas a la vez."
@@ -3312,9 +3312,9 @@ es-ES:
         no_sales_call: Sin llamadas comerciales
         new_to_booking_html: "¿Primera vez con TRMNL Booking? Te muestra el calendario de cada sala en una pantalla junto a la puerta, y cualquiera puede reservar una sala libre con un código QR.\n%{link}."
         see_how_it_works: Ver cómo funciona
-        pledge_eyebrow: The Price Lock Pledge
-        pledge_title: Your price never goes up.
-        pledge_description: The price you subscribe at is your price for as long as you stay subscribed. If we change our prices, the change is for new customers only.
+        pledge_eyebrow: Compromiso de precio fijo
+        pledge_title: Tu precio nunca sube.
+        pledge_description: Mantienes el precio con el que te suscribiste mientras tu suscripción siga activa. Si cambiamos las tarifas, el cambio solo afecta a los nuevos clientes.
         total_cost_eyebrow: Total cost
         total_cost_title: What the whole installation costs.
         total_cost_description: Displays are a one-time purchase you own. Booking is a subscription you pay as you go. Here are both, for the years you plan.
