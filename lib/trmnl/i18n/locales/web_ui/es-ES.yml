@@ -3217,15 +3217,15 @@ es-ES:
         browser_title: Already have a TV or tablet? Use it too.
         browser_description: Open any room or collection at its own private URL on an LCD screen, TV or tablet. You're only billed once for the room, not the number of displays.
         browser_alt: Meeting room schedule open in a browser on a tablet, with the booking QR code
-        how_it_works_eyebrow: How it works
-        how_it_works_title: Get up and running in minutes.
-        how_it_works_description: Three steps, no sales call.
-        connect_title: Connect your calendars
-        connect_description: Google Workspace, Microsoft 365 or any iCal feed. Conference rooms and meeting spaces come over with their building, floor and seat count in one click. Exclude private executive calendars.
-        customize_title: Customize your room displays
-        customize_description: Add your company logo, rename meeting rooms, choose 12- or 24-hour scheduling and enable light or dark mode. Set rules for how far ahead a resource can be booked.
-        deploy_title: Deploy to your building
-        deploy_description: Mount a TRMNL display outside doors or group multiple conference rooms into a collection dashboard for common or high traffic areas.
+        how_it_works_eyebrow: Cómo funciona
+        how_it_works_title: Configúralo en minutos.
+        how_it_works_description: Tres pasos, sin llamadas comerciales.
+        connect_title: Conecta tus calendarios
+        connect_description: Google Workspace, Microsoft 365 o cualquier enlace iCal. Importa con un clic las salas de reuniones y otros espacios junto con su edificio, planta y aforo. Excluye los calendarios privados de dirección.
+        customize_title: Personaliza tus pantallas de sala
+        customize_description: Añade el logotipo de tu empresa, cambia el nombre de las salas y elige el formato de 12 o 24 horas. Activa el modo claro u oscuro y decide con cuánta antelación se puede reservar cada recurso.
+        deploy_title: Despliega en tu edificio
+        deploy_description: Coloca una pantalla TRMNL a la entrada de las salas o agrupa varias salas en una colección para mostrarlas en un panel en zonas comunes o de mucho paso.
         case_study_eyebrow: Case study
         case_study_title: From a DIY hack to a managed room display.
         case_study_description: Code Orange, a software studio in Amsterdam, swapped a homebrew Raspberry Pi sign for Booking. Their Google Workspace rooms stay the source of truth, and walk-up QR booking covers the guests who can't see their calendar.
@@ -3284,7 +3284,7 @@ es-ES:
             answer: Yes. Create a free virtual device, install Booking and see your rooms on screen before you buy anything.
         software_application_description: Smart ePaper conference room schedule displays and meeting room booking system for Google Workspace and Microsoft 365.
       marketing:
-        setup_quote: '"I think it took me 10 minutes to set everything up without looking at the docs. It was super easy and very straightforward. Collections made sense, and are awesome."'
+        setup_quote: "«Creo que tardé 10 minutos en configurar todo sin mirar la docu. Fue muy fácil y no tuve ninguna complicación. Las colecciones son intuitivas y geniales»."
         code_orange_quote: '"TRMNL is the right balance between open enough to poke around and managed externally for us."'
         talk_to_us: Talk to us
         start_free_trial: Start free trial
@@ -3333,7 +3333,7 @@ es-ES:
         self_service_eyebrow: DIY Friendly
         self_service_title: Teams set it up themselves.
         self_service_description: No rollout project and no consultants. Connect a calendar, and the room is on a screen.
-        setup_quote_author: A Booking customer
+        setup_quote_author: Cliente de Booking
         read_case_study: Read the case study
         try_it_title: In a few minutes, everyone knows which room is free.
         try_it_description_html: Connect your calendar and put a room on a screen.<br>The first %{days} days are free, with no contract.
