@@ -4142,17 +4142,17 @@ es-ES:
         last_push: Último envío
         needs_push: Necesita un envío
         never_pushed: Nunca
-        go_to_settings: Go to Settings
-        master_required: Set a master device first.
-        no_master: No master yet. Choose one on the Settings tab to start pushing.
+        go_to_settings: Ir a Ajustes
+        master_required: Primero elige un dispositivo principal.
+        no_master: Aún no hay un dispositivo principal. Elige uno en Ajustes para empezar a enviar contenido.
         playlist_items:
-          one: "%{count} playlist item"
-          other: "%{count} playlist items"
-        push: Push to fleet
+          one: "%{count} elemento de la lista de reproducción"
+          other: "%{count} elementos de la lista de reproducción"
+        push: Enviar a la flota
         push_confirm:
-          one: Replace the playlist on %{count} mirror? This overwrites whatever is on them now.
-          other: Replace the playlist on %{count} mirrors? This overwrites whatever is on them now.
-        pushing: Pushing the master playlist to your fleet…
+          one: ¿Reemplazar la lista de reproducción en %{count} réplica? Se sobrescribirá el contenido actual.
+          other: ¿Reemplazar la lista de reproducción en %{count} réplicas? Se sobrescribirá el contenido actual.
+        pushing: Enviando la lista del dispositivo principal a la flota…
       devices:
         heading: Dispositivos
         empty: Todavía no hay dispositivos. Añade uno abajo.
@@ -4170,17 +4170,17 @@ es-ES:
           battery_asc: Autonomía (de menor a mayor)
           battery_desc: Autonomía (de mayor a menor)
           apply: Ordenar
-        add_device: Add a device
-        all_added: Every eligible device is already in the fleet.
-        different_model: Different model — colors may differ
-        master: Master
-        no_master: No master set yet. Choose one in Settings.
-        push: Push
-        pushing: Pushing to %{device}…
-        remove: Remove
-        remove_confirm: Remove this device from the fleet? It keeps its last-pushed content.
-        removed: Removed from fleet.
-        the_device: the device
+        add_device: Añadir un dispositivo
+        all_added: Todos los dispositivos que puedes añadir ya están en la flota.
+        different_model: "Modelo distinto: los colores pueden variar"
+        master: Principal
+        no_master: Aún no hay un dispositivo principal. Elige uno en Ajustes.
+        push: Enviar
+        pushing: Enviando a %{device}…
+        remove: Quitar
+        remove_confirm: ¿Quitar este dispositivo de la flota? Conservará el último contenido que recibió.
+        removed: Dispositivo quitado de la flota.
+        the_device: el dispositivo
       alerts:
         title: Avisos de conexión
         description: Un correo por flota con todos los dispositivos retrasados. Cada dispositivo se notifica una vez por incidencia y solo se vuelve a avisar si se recupera y falla de nuevo.
@@ -4207,36 +4207,36 @@ es-ES:
         mirrors:
           one: "%{count} réplica"
           other: "%{count} réplicas"
-      back_to_apps: Back to Apps
-      master_device: Master device
+      back_to_apps: Volver a Apps
+      master_device: Dispositivo principal
       nav:
-        overview: Overview
-      removed_device: Removed device
+        overview: Resumen
+      removed_device: Dispositivo quitado
       settings:
-        change_master: Change master
-        inherited: Inherited settings
-        inherited_hint: Enabled settings are copied from the master on every push.
+        change_master: Cambiar dispositivo principal
+        inherited: Ajustes heredados
+        inherited_hint: En cada envío se copian los ajustes activados del dispositivo principal.
         inherited_settings:
-          orientation: Orientation
-          palette: Color palette
-          refresh_interval: Refresh interval
-          sleep: Sleep schedule
-        master_removed: Master removed. Set a new master to push again.
-        master_set: "%{device} is now the master device."
-        no_master: No master set. Pick one to start pushing.
-        palette_skipped: Color palette is skipped for devices whose model can't show it.
-        remove_master: Remove master
-        remove_master_confirm: Remove the master? You'll need to set a new one before pushing.
-        save: Save settings
-        saved: Fleet settings saved.
-        set_master: Set master
-        uninstall: Uninstall
-        uninstall_confirm: Uninstall %{name}?
-        uninstall_hint: Removes this app and clears the fleet. Devices keep their last-pushed content.
+          orientation: Orientación
+          palette: Paleta de colores
+          refresh_interval: Intervalo de actualización
+          sleep: Horario de reposo
+        master_removed: Se ha quitado el dispositivo principal. Elige uno nuevo para volver a enviar contenido.
+        master_set: "%{device} es ahora el dispositivo principal."
+        no_master: Aún no hay un dispositivo principal. Elige uno para empezar a enviar contenido.
+        palette_skipped: La paleta de colores no se copia en los modelos que no pueden mostrarla.
+        remove_master: Quitar dispositivo principal
+        remove_master_confirm: ¿Quitar el dispositivo principal? Tendrás que elegir otro antes de enviar contenido.
+        save: Guardar ajustes
+        saved: Se han guardado los ajustes de la flota.
+        set_master: Elegir dispositivo principal
+        uninstall: Desinstalar
+        uninstall_confirm: ¿Desinstalar %{name}?
+        uninstall_hint: Se desinstala la app y se vacía la flota. Los dispositivos conservan el último contenido que recibieron.
       sync:
-        in_sync: In sync
-        never_pushed: Never pushed
-      firmware_version: fw %{version}
+        in_sync: Sincronizado
+        never_pushed: Sin envíos
+      firmware_version: Firmware %{version}
     bookings:
       read_only_booking_error: Este calendario es de solo lectura. La cuenta de Google conectada necesita permisos para realizar cambios y gestionar las reservas.
     chess:
