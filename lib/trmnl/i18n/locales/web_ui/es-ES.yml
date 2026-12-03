@@ -4762,7 +4762,7 @@ es-ES:
       subject: Tu prueba de TRMNL BYOD ha terminado
       upgrade_or_delete: Adquirir licencia o eliminar cuenta
     byod_trial_reminder:
-      body: Tu prueba gratuita de TRMNL BYOD termina en aproximadamente un día. Adquiere una licencia de por vida para que tu dispositivo siga funcionando. El 1 $ de la prueba se descontará de los $%{price} de la licencia.
+      body: Tu prueba gratuita de TRMNL BYOD termina en aproximadamente un día. Adquiere una licencia de por vida para que tu dispositivo siga funcionando. El importe de la prueba (1 $) se descontará del precio de la licencia ($%{price}).
       subject: Tu prueba de TRMNL BYOD termina mañana
       upgrade_now: Adquirir licencia
     invite_to_creator_fund:
@@ -8583,31 +8583,31 @@ es-ES:
         rss: Canales RSS
       use_cases:
         restaurants:
-          tab: Restaurants and cafés
-          title: Menu boards that change with the time of day.
-          body: Show breakfast until 11 AM and lunch after. Change a price once, and every TV in the shop shows it.
+          tab: Restaurantes y cafeterías
+          title: Menús que cambian según la hora
+          body: Muestra los desayunos hasta las 11 de la mañana y el menú de comidas a partir de esa hora. Cambia un precio una vez y se actualizará en todos los televisores del local.
           specials:
-            title: Daily specials
-            text: Add the special of the day from your phone.
+            title: Especialidades del día
+            text: Añade la especialidad del día desde el móvil.
           hours:
-            title: Menus by the hour
-            text: Give each menu its own days and hours.
+            title: Menús por horas
+            text: Elige en qué días y a qué horas se muestra cada menú.
           seasons:
-            title: Seasonal menus
-            text: Set start and end dates, or repeat a menu every year.
+            title: Menús de temporada
+            text: Indica las fechas de inicio y fin, o repite el menú cada año.
         retail:
-          tab: Retail stores
-          title: This week's offer, on every TV in the store.
-          body: Show sales, new products and a QR code to your online shop. Plan the next offer today, and it starts on the day you choose.
+          tab: Tiendas
+          title: La oferta de la semana en todos los televisores de la tienda
+          body: Muestra rebajas, novedades y un código QR que lleve a tu tienda online. Deja preparada la siguiente oferta y se mostrará el día que elijas.
           dates:
-            title: Start and end dates
-            text: The TV removes an offer on its end date.
+            title: Fechas de inicio y fin
+            text: El televisor deja de mostrar la oferta en la fecha de fin.
           brand:
-            title: Your brand
-            text: Use your own designs from Canva or Figma.
+            title: Tu marca
+            text: Usa tus propios diseños de Canva o Figma.
           qr:
-            title: QR codes
-            text: Send shoppers to your online shop.
+            title: Códigos QR
+            text: Lleva a tus clientes a la tienda online.
         fitness:
           tab: Gyms and studios
           title: Today's classes, from your calendar.
