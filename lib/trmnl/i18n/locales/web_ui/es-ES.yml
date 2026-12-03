@@ -1147,123 +1147,123 @@ es-ES:
         waits_for_webhook: Guardado. Se ejecutará con el próximo webhook.
         limited: Guardado. Los scripts se ejecutan al guardar como máximo %{count} veces por hora. Este se ejecutará en la próxima actualización.
         expired: El script sigue ejecutándose. Recarga la página para ver las nuevas variables.
-      beta_notice_html: The Visual Editor is currently in <strong class="font-semibold">beta</strong> and has known issues, particularly with more complex, Liquid-heavy plugins. If you run into trouble, you can always fall back to the code editor. Runs on top of <strong class="font-semibold">Framework v3.x</strong>.
-      clear_saved_plugin_state: Clear saved plugin state
-      code_panels: Code panels
+      beta_notice_html: El editor visual está en <strong class="font-semibold">beta</strong> y tiene problemas conocidos, sobre todo con plugins complejos que hacen mucho uso de Liquid. Si algo falla, siempre puedes volver al editor de código. Funciona con <strong class="font-semibold">Framework v3.x</strong>.
+      clear_saved_plugin_state: Borrar el estado guardado del plugin
+      code_panels: Paneles de código
       docs_descriptions:
-        chart: Visualize data optimized for 1-bit rendering
-        clamp: Manage text overflow with single and multi-line truncation
-        columns: Implement zero-config column layouts for content organization
-        content_limiter: Change font size when content overflows to fit within the container
-        description: Format descriptive text with standardized styles
-        divider: Create horizontal or vertical dividers between elements
-        fit_value: Automatically resize numbers and values to fit within their containers
-        flex: Arrange elements with flexible layouts and alignment options
-        format_value: Format numbers and values with consistent styling
-        grid: Create grid layouts with predefined column structures
-        image: Optimize images using dithering techniques for 1-bit rendering
-        item: Build standardized list items and content blocks
-        label: Create clear labels for unified content identification
-        layout: Primary container for organizing plugin content
-        overflow: Handle column items overflow
-        pixel_perfect: Ensure text renders with crisp edges by aligning to the pixel grid
-        progress: Display progress bars in different styles
-        rich_text: Display formatted paragraphs with alignment and size variants
-        table: Create data tables optimized for 1-bit rendering
-        table_overflow: Handle table rows overflow
-        title: Style headings with consistent typography
-        title_bar: Standardized title bar with plugin information and instance details
-        value: Display data values with consistent formatting
-      edit_plugin_settings: Edit plugin settings
-      feature_agent_description: Describe what you want. AI writes and edits your markup.
-      feature_agent_title: Code Agent
-      feature_grid_description: All your markup layouts at once. Pan and zoom, switch context instantly.
-      feature_grid_title: Multi-layout preview
-      feature_keyboard_description: Undo, redo, copy, paste, duplicate. Right-click for quick actions.
-      feature_keyboard_title: Full editing toolkit
-      feature_layout_description: Resize, show, or hide any panel. Drag edges to adjust.
-      feature_layout_title: Flexible workspace
-      feature_library_description: Browse components, reference plugin data, scaffold with templates.
-      feature_library_title: Resources & variables
-      feature_pointer_description: Drag items to rearrange. Select to reveal properties.
-      feature_pointer_title: Interactable previews
-      feature_responsive_description: Apply rules per screen size, orientation, and bit depth.
-      feature_responsive_title: Responsive mode
-      feature_sliders_description: Every Framework setting exposed as UI. No code needed to inspect or edit.
-      feature_sliders_title: Visual properties
-      force_refresh_plugin_data: Force refresh plugin data
-      half_horizontal: Half Horizontal
-      half_vertical: Half Vertical
-      history_and_save: History and save
-      instance_fallback: Instance %{id}
+        chart: Visualiza datos en gráficos optimizados para pantallas de 1 bit.
+        clamp: Recorta el texto que no cabe en una o varias líneas.
+        columns: Organiza el contenido en columnas sin configurar nada.
+        content_limiter: Reduce el tamaño del texto si no cabe en el contenedor.
+        description: Da formato al texto descriptivo con estilos predefinidos.
+        divider: Separa elementos con líneas horizontales o verticales.
+        fit_value: Ajusta el tamaño de los valores para que quepan en su contenedor.
+        flex: Coloca y alinea elementos con una distribución flexible.
+        format_value: Da un formato uniforme a números y otros valores.
+        grid: Organiza el contenido en cuadrículas con columnas predefinidas.
+        image: Adapta las imágenes a pantallas de 1 bit mediante tramado.
+        item: Crea elementos de lista y bloques de contenido con un mismo estilo.
+        label: Identifica el contenido con etiquetas claras.
+        layout: Contenedor principal del contenido del plugin.
+        overflow: Gestiona los elementos que no caben en las columnas.
+        pixel_perfect: Alinea el texto con la cuadrícula de píxeles para que se vea nítido.
+        progress: Muestra barras de progreso con distintos estilos.
+        rich_text: Muestra párrafos con formato, con varios tamaños y alineaciones.
+        table: Crea tablas de datos optimizadas para pantallas de 1 bit.
+        table_overflow: Gestiona las filas que no caben en la tabla.
+        title: Da un estilo tipográfico uniforme a los títulos.
+        title_bar: Barra de título con información del plugin y detalles de la instancia.
+        value: Muestra los datos con un formato uniforme.
+      edit_plugin_settings: Editar los ajustes del plugin
+      feature_agent_description: Describe lo que quieres. La IA escribe y edita el código de marcado.
+      feature_agent_title: Agente de código
+      feature_grid_description: Todos tus diseños a la vez. Desplázate, acerca la vista y pasa de uno a otro al instante.
+      feature_grid_title: Vista previa de varios diseños
+      feature_keyboard_description: Deshacer, rehacer, copiar, pegar y duplicar. Accede a las acciones rápidas con el botón derecho.
+      feature_keyboard_title: Herramientas de edición
+      feature_layout_description: Muestra u oculta cualquier panel. Arrastra los bordes para cambiar su tamaño.
+      feature_layout_title: Espacio de trabajo flexible
+      feature_library_description: Explora componentes, consulta los datos del plugin y parte de una plantilla.
+      feature_library_title: Recursos y variables
+      feature_pointer_description: Arrastra los elementos para cambiar su orden. Selecciónalos para ver sus propiedades.
+      feature_pointer_title: Vistas previas interactivas
+      feature_responsive_description: Aplica reglas según el tamaño de pantalla, la orientación y la profundidad de color.
+      feature_responsive_title: Modo adaptable
+      feature_sliders_description: Consulta y cambia todos los ajustes del Framework desde el editor, sin tocar el código.
+      feature_sliders_title: Edición visual de propiedades
+      force_refresh_plugin_data: Forzar la actualización de los datos del plugin
+      half_horizontal: Media horizontal
+      half_vertical: Media vertical
+      history_and_save: Historial y guardado
+      instance_fallback: Instancia %{id}
       labels:
-        add_ellipsis: Add...
-        adjust_gaps: Adjust Gaps
-        alignment: Alignment
-        alt_text: Alt text
-        appearance: Appearance
-        apply_template_to_all_views: Apply this template to all markup views.
-        arrangement: Arrangement
-        aspect_ratio: Aspect Ratio
-        assign: Assign
-        auto: Auto
+        add_ellipsis: Añadir…
+        adjust_gaps: Ajustar la separación
+        alignment: Alineación
+        alt_text: Texto alternativo
+        appearance: Aspecto
+        apply_template_to_all_views: Aplica esta plantilla a todas las vistas de marcado.
+        arrangement: Distribución
+        aspect_ratio: Relación de aspecto
+        assign: Asignar
+        auto: Automático
         backdrop: Backdrop
-        background: Background
-        bar: Bar
+        background: Fondo
+        bar: Barra
         base: Base
-        bit_depth_override: Bit depth override
-        black: Black
-        block: Block
-        bold: Bold
-        borders: Borders
-        both: Both
-        bottom: Bottom
+        bit_depth_override: Forzar la profundidad de color
+        black: Negro
+        block: Bloque
+        bold: Negrita
+        borders: Bordes
+        both: Ambos
+        bottom: Abajo
         break: Break
-        cannot_multi_edit: Selected elements cannot be multi-edited.
+        cannot_multi_edit: Los elementos seleccionados no se pueden editar a la vez.
         capture: Capture
-        case: Case
-        center_both_axes: Center (both axes)
-        center_x: Center X
-        center_y: Center Y
-        chart: Chart
-        clamp: Clamp
-        classes: Classes
-        clear_snapshots_confirm: Clear all snapshots for %{tab}?
-        col: Col
-        col_position: Col position
-        column: Column
+        case: Mayúsculas y minúsculas
+        center_both_axes: Centrar (ambos ejes)
+        center_x: Centrar en X
+        center_y: Centrar en Y
+        chart: Gráfico
+        clamp: Recorte de texto
+        classes: Clases
+        clear_snapshots_confirm: ¿Borrar todas las versiones de %{tab}?
+        col: Col.
+        col_position: Posición de columna
+        column: Columna
         column_count:
-          one: "%{count} Column"
-          other: "%{count} Columns"
-        column_reverse: Column Reverse
+          one: "%{count} columna"
+          other: "%{count} columnas"
+        column_reverse: Columna invertida
         column_reverse_short: C↕
-        columns: Columns
-        comment: Comment
-        component: Component
-        component_docs: "%{title} docs"
-        component_preview: Component preview
-        condensed: Condensed
-        conditional: Conditional
-        contain: Contain
-        container: Container
-        content: Content
-        content_limiter: Content Limiter
-        content_size: Content Size
-        context_menu: Context menu
-        continue: Continue
-        convert_to_flex: Convert to Flex
-        convert_to_grid: Convert to Grid
-        copy: Copy
-        corner_radius: Corner Radius
-        could_not_load_template_details: Could not load template details
-        could_not_load_templates: Could not load templates
-        cover: Cover
+        columns: Columnas
+        comment: Comentario
+        component: Componente
+        component_docs: "Documentación de %{title}"
+        component_preview: Vista previa del componente
+        condensed: Condensado
+        conditional: Condicional
+        contain: Encajar
+        container: Contenedor
+        content: Contenido
+        content_limiter: Límite de contenido
+        content_size: Tamaño del contenido
+        context_menu: Menú contextual
+        continue: Continuar
+        convert_to_flex: Convertir en Flex
+        convert_to_grid: Convertir en cuadrícula
+        copy: Copiar
+        corner_radius: Radio de esquina
+        could_not_load_template_details: No se han podido cargar los detalles de la plantilla
+        could_not_load_templates: No se han podido cargar las plantillas
+        cover: Cubrir
         ctrl_plus: Ctrl+
-        cut: Cut
+        cut: Cortar
         cycle: Cycle
-        dark: Dark
-        dark_mode_override: Dark mode override
-        days_ago: "%{count}d ago"
+        dark: Oscuro
+        dark_mode_override: Forzar el modo oscuro
+        days_ago: "hace %{count} d"
         decrement: Decrement
         default: Default
         del_key: Del
@@ -1530,19 +1530,19 @@ es-ES:
         version_no_changes: No changes from the version before it.
         version_as_opened: As opened
         version_unsaved_edits: Your unsaved edits
-      page_title: Visual Editor - %{name}
-      plugin_documentation: Plugin documentation
-      pop_out_preview_label: Pop out preview
-      preset_code_description: Side-by-side code and preview. Focused on the editor.
-      preset_design_description: Visual-first. Inspect and edit anything without touching code.
-      preset_mixed_description: Every panel open. The complete environment, all at once.
-      resources: Resources
-      side_panels: Side panels
+      page_title: Editor visual - %{name}
+      plugin_documentation: Documentación del plugin
+      pop_out_preview_label: Abrir la vista previa aparte
+      preset_code_description: Código y vista previa en paralelo. El editor es lo principal.
+      preset_design_description: El diseño va primero. Inspecciona y edita sin tocar código.
+      preset_mixed_description: Todos los paneles abiertos. El espacio de trabajo completo, de un vistazo.
+      resources: Recursos
+      side_panels: Paneles laterales
       starting_with: Starting with
-      time_ago: "%{time} ago"
-      history: History
-      history_and_logs: History and JS logs
-      resize_code_and_history: Resize code, History and JS Logs
+      time_ago: "hace %{time}"
+      history: Historial
+      history_and_logs: Historial y registros de JS
+      resize_code_and_history: Cambiar el tamaño de los paneles de código, historial y registros de JS
     ai_assistant_inline:
       model_locked: TRMNL ha establecido tu modelo de IA
       composition_prefill: Adapta este plugin a Vestaboard

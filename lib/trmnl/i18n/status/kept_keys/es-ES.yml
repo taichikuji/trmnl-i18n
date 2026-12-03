@@ -104,6 +104,7 @@
 - discovery.swipe.plugin
 - local_art_submissions.new.eyebrow
 - logs.index.mashups
+- markups.form.beta
 - markups.visual_editor.serverless
 - markups.visual_editor.variables
 - playlist_items.playlist_item.mashup
