@@ -2414,52 +2414,52 @@ es-ES:
       yaml_valid: YAML looks good.
       source_plugin_missing_html: Add %{link} first, then pick it here.
     recipe_source:
-      changed_since_copy: The recipe has changed since you copied it.
-      differs_from_recipe: Your copy is different from the recipe.
-      see_changes: See what changed
+      changed_since_copy: La receta ha cambiado desde que la copiaste.
+      differs_from_recipe: Tu copia es distinta de la receta.
+      see_changes: Ver los cambios
     recipe_update:
-      title: Recipe changes
-      back: Back to settings
-      intro_since_copy: What the recipe changed since you copied it. Taking a change keeps your own edits.
-      intro_differs: How your copy differs from the recipe.
-      up_to_date: Your copy has every change from the recipe.
-      take_all: Take all changes
-      take: Take these changes
-      replace: Use the recipe's version
-      recipe_changes: What the recipe changed
-      your_changes: What you changed
-      no_line_changes: No changed lines to show.
-      own_unchanged: You have not changed this file.
-      own_changed: You changed this file too. Taking the recipe's changes keeps yours.
-      conflict: You and the recipe changed the same lines, so the two cannot be put together. You can use the recipe's version instead, and undo it from the editor's history.
-      no_copy: Your copy is older than the record of what you copied, so this shows your version against the recipe's. Using the recipe's version replaces yours, and you can undo it from the editor's history.
+      title: Cambios en la receta
+      back: Volver a los ajustes
+      intro_since_copy: Estos son los cambios de la receta desde que la copiaste. Puedes aplicarlos sin perder tus propios cambios.
+      intro_differs: Diferencias entre tu copia y la receta.
+      up_to_date: Tu copia ya incluye todos los cambios de la receta.
+      take_all: Aplicar todos los cambios
+      take: Aplicar estos cambios
+      replace: Usar la versión de la receta
+      recipe_changes: Cambios en la receta
+      your_changes: Tus cambios
+      no_line_changes: No hay líneas modificadas que mostrar.
+      own_unchanged: No has modificado este archivo.
+      own_changed: Tú también has modificado este archivo. Si aplicas los cambios de la receta, conservarás los tuyos.
+      conflict: Tu copia y la receta tienen cambios en las mismas líneas, así que no se pueden combinar. Puedes usar la versión de la receta y deshacerlo desde el historial del editor.
+      no_copy: Tu copia es anterior al registro de la versión que copiaste. Aquí se compara tu versión con la de la receta. Si usas la versión de la receta, sustituirá a la tuya. Puedes deshacerlo desde el historial del editor.
       results:
-        merged: Took the recipe's changes to %{file}.
-        replaced: "%{file} now uses the recipe's version."
-        conflict: "%{file} has changes that clash with yours. Nothing was saved."
-        not_mergeable: "%{file} can only use the recipe's version."
-        unchanged: "%{file} has no changes to take."
+        merged: Se han aplicado a «%{file}» los cambios de la receta.
+        replaced: "«%{file}» usa ahora la versión de la receta."
+        conflict: "«%{file}» contiene cambios que entran en conflicto con los tuyos. No se ha guardado nada."
+        not_mergeable: "En «%{file}» solo se puede usar la versión de la receta."
+        unchanged: "No hay cambios que aplicar en «%{file}»."
         taken_all:
-          one: Took the recipe's changes to 1 file.
-          other: Took the recipe's changes to %{count} files.
+          one: Se han aplicado los cambios de la receta a 1 archivo.
+          other: Se han aplicado los cambios de la receta a %{count} archivos.
       files:
-        markup_full: Full
-        markup_half_horizontal: Half horizontal
-        markup_half_vertical: Half vertical
-        markup_quadrant: Quadrant
-        markup_shared: Shared markup
-        transform_js: Transform script
-        tidbyt_canvas: Tidbyt canvas
-        vestaboard_canvas: Vestaboard canvas
+        markup_full: Pantalla completa
+        markup_half_horizontal: Mitad horizontal
+        markup_half_vertical: Mitad vertical
+        markup_quadrant: Cuadrante
+        markup_shared: Markup compartido
+        transform_js: Script de transformación
+        tidbyt_canvas: Lienzo de Tidbyt
+        vestaboard_canvas: Lienzo de Vestaboard
     wall_picture:
-      share: Share on a wall
-      hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
-      confirm_button: Make public page
-      confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
-      making: Making picture…
+      share: Compartir en una pared
+      hint: Crea una página pública que muestre esta pantalla en un TRMNL colgado en una pared. Puedes compartirla donde quieras.
+      confirm_button: Crear página pública
+      confirm: Se creará una página pública con esta pantalla. Cualquiera que tenga el enlace podrá verla y los buscadores podrán indexarla.
+      making: Creando imagen…
     wall_shares:
       create:
-        not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+        not_landscape: Esta pantalla está en vertical o girada y todavía no encaja en la foto de la pared.
   recipes:
     index:
       newest_to_oldest: más nuevas a más antiguas
