@@ -609,27 +609,27 @@ es-ES:
         month: Necesitará cargarse hacia %{month}.
       auto_orientation: Seguir la orientación del dispositivo
       auto_orientation_hint: El dispositivo cambia entre orientación vertical y horizontal al girarlo.
-      change_firmware_settings: Change firmware settings
-      firmware_channel: Firmware Channel
-      firmware_channel_pinned: This device is pinned to a firmware channel by an administrator.
-      firmware_update_stalled: "⚠ Firmware update stalled after repeated failed attempts."
+      change_firmware_settings: Cambiar los ajustes del firmware
+      firmware_channel: Canal de firmware
+      firmware_channel_pinned: Un administrador ha fijado el canal de firmware de este dispositivo.
+      firmware_update_stalled: "⚠ La actualización del firmware se ha detenido tras varios intentos fallidos."
       firmware_versions:
-        current: Current
-        none: none
-        stable: Stable
-        staging: Staging
-      guest_mode_for: for
-      mac_address_format: Must be a 12-digit hexadecimal value (0-9 and A-F), separated by colons.
-      palette_needs_firmware: You must update to firmware v1.6.0 or later to change the palette.
-      pinned_firmware_hint: Support has pinned this device to this firmware build for troubleshooting. While OTA updates are on, the device installs this build again at its next check-in, even after you flash other firmware over USB. To keep your own firmware, turn off OTA updates first.
-      refresh_rate: Refresh Rate
-      rotate_default: 'Default: %{degrees}°'
-      set_time_zone: Set your time zone __here__ to enable this feature.
-      still_stuck: Still stuck? __Manually flash the firmware__ or contact support.
-      upgrade_to_2bit_confirm: Are you absolutely sure you want to upgrade your device? This action cannot be undone and will permanently change your device to 2-bit display mode.
-      refresh_interval_seconds: seconds (admin only)
-      spike_firmware: Spike firmware
-      spike_firmware_hint: The TRMNL team put this device on spike firmware. Contact support to return it to normal updates.
+        current: Actual
+        none: ninguna
+        stable: Estable
+        staging: Preproducción
+      guest_mode_for: durante
+      mac_address_format: Debe ser un valor hexadecimal de 12 dígitos (0-9 y A-F), en pares separados por dos puntos.
+      palette_needs_firmware: Para cambiar la paleta, actualiza el firmware a la versión v1.6.0 o posterior.
+      pinned_firmware_hint: El equipo de soporte ha fijado esta versión del firmware para diagnosticar un problema. Mientras las actualizaciones OTA estén activadas, el dispositivo volverá a instalar esta versión la próxima vez que se conecte, aunque hayas instalado otro firmware por USB. Para conservar tu firmware, desactiva primero las actualizaciones OTA.
+      refresh_rate: Frecuencia de actualización
+      rotate_default: "Predeterminado: %{degrees}°"
+      set_time_zone: Configura tu zona horaria __aquí__ para activar esta función.
+      still_stuck: ¿Sigue sin funcionar? __Instala el firmware manualmente__ o contacta con soporte.
+      upgrade_to_2bit_confirm: "¿Seguro que quieres actualizar el dispositivo? No se puede deshacer: la pantalla pasará de forma permanente al modo de 2 bits."
+      refresh_interval_seconds: segundos (solo administradores)
+      spike_firmware: Firmware Spike
+      spike_firmware_hint: El equipo de TRMNL ha configurado este dispositivo para usar el firmware Spike. Contacta con soporte para volver a las actualizaciones normales.
       screen_transitions: Transiciones de pantalla
       reveal_transition: Transición
       reveal_transition_hint: Al aparecer una pantalla nueva, las filas, los bloques y los gráficos se muestran uno a uno. Funciona con los plugins nativos.
@@ -647,25 +647,25 @@ es-ES:
       reveal_preview_replay: Volver a reproducir
       reveal_preview_image_alt: Una pantalla reciente de este dispositivo
       reveal_preview_empty: Ninguna de las pantallas recientes de este dispositivo tiene filas, bloques ni gráficos que mostrar uno a uno.
-      refresh_preference: Screen Refresh
-      refresh_preference_hint: How the screen trades image quality for flashing when it changes.
-      choose_custom_for_item_palette: To give a playlist item its own color palette, set Screen Refresh to Custom.
+      refresh_preference: Actualización de pantalla
+      refresh_preference_hint: Elige el equilibrio entre la calidad de imagen y los destellos al actualizar la pantalla.
+      choose_custom_for_item_palette: Para asignar una paleta a un elemento de la lista de reproducción, pon «Actualización de pantalla» en «Personalizada».
       refresh_preferences:
         best_quality:
-          name: Best Quality
-          hint: No ghosting, but always flashes on refresh
+          name: Máxima calidad
+          hint: No deja restos de la imagen anterior, pero la pantalla destella en cada actualización
         balanced:
-          name: Balanced
-          hint: Faster refresh with less flashing, but occasional ghosting
+          name: Equilibrada
+          hint: Más rápida y con menos destellos, aunque a veces quedan restos de la imagen anterior
         fastest:
-          name: Fastest
-          hint: Fastest refresh with minimal flashing, but black and white
+          name: Más rápida
+          hint: La actualización más rápida, con el mínimo de destellos, pero en blanco y negro
         custom:
-          name: Custom
-          hint: Fine-grained control over bit depth and individual screens
+          name: Personalizada
+          hint: Control preciso de la profundidad de color y los ajustes de cada pantalla
       battery_full_capacity:
-        one: "%{count} battery, %{mah} mAh in total"
-        other: "%{count} batteries, %{mah} mAh in total"
+        one: "%{count} batería, %{mah} mAh en total"
+        other: "%{count} baterías, %{mah} mAh en total"
     discover_persona:
       label: Perfil de Descubrir
       disabled_hint: No disponible en los TRMNL en modo espejo. Gestiona las recomendaciones desde el dispositivo principal.
@@ -697,11 +697,11 @@ es-ES:
     associate:
       error: Error al vincular el dispositivo
       success: Dispositivo vinculado con éxito
-      virtual_after_physical: Can't add a virtual device if physical one already exists
-      already_on_account: That device is already on your account.
-      too_many_failures: Too many tries. Wait an hour, then try again.
-      unknown_device: No device to add has that Friendly ID. It is the 6 characters your TRMNL shows on its screen during setup.
-      unknown_device_byod: No device to add has that Friendly ID. To connect your own board, enter its MAC address in your BYOD device's Developer Perks.
+      virtual_after_physical: No puedes añadir un dispositivo virtual si ya tienes uno físico.
+      already_on_account: Ese dispositivo ya está en tu cuenta.
+      too_many_failures: Demasiados intentos. Espera una hora y vuelve a intentarlo.
+      unknown_device: No se ha encontrado ningún dispositivo con ese ID amigable. Son los 6 caracteres que aparecen en la pantalla de tu TRMNL durante la configuración.
+      unknown_device_byod: No se ha encontrado ningún dispositivo con ese ID amigable. Para conectar tu propia placa, introduce su dirección MAC en «Ventajas para desarrolladores» de tu dispositivo BYOD.
     dissociate:
       error: Error al desconectar el dispositivo
       success: Dispositivo desvinculado correctamente
@@ -743,15 +743,15 @@ es-ES:
       no_changes: No hay horas programadas, así que tu Frame solo cambia de imagen cuando pulsas el botón para avanzar.
       edit_schedule: Editar horas de la programación
     kindle:
-      forbidden: You don't have permission to access this device.
+      forbidden: No tienes permiso para acceder a este dispositivo.
       generate_zip:
-        error: Failed to generate Kindle package. Please try again.
+        error: No se ha podido generar el paquete para Kindle. Vuelve a intentarlo.
     update_persona:
-      mirrored: Persona management is disabled for mirrored TRMNLs.
-      success: Persona saved. Recommendations were refreshed.
+      mirrored: No puedes gestionar el perfil de uso de un TRMNL en modo espejo.
+      success: Se ha guardado el perfil de uso y se han actualizado las recomendaciones.
     upgrade_to_og_2bit:
-      error: Error upgrading your device
-      success: Device upgraded successfully.
+      error: No se ha podido actualizar el dispositivo
+      success: Se ha actualizado el dispositivo.
   discovery:
     dashboard_action:
       saved:
