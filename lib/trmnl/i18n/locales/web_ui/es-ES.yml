@@ -3426,12 +3426,12 @@ es-ES:
         public_pricing: See public Booking pricing
         bundle: Bundle
         who_does_what: Who does what
-        audiences_eyebrow: Who it's for
-        audiences_title: Fits the projects you already sell.
-        audiences_description: Integrators, IT providers and workplace dealers each bring Booking to customers in their own way.
-        bundle_label: 'Bundle:'
-        who_does_what_label: 'Who does what:'
-        more_for: More for %{name} →
+        audiences_eyebrow: Para quién es
+        audiences_title: Encaja en los proyectos que ya ofreces.
+        audiences_description: Integradores, proveedores IT y distribuidores de equipamiento de oficina pueden ofrecer Booking a sus clientes de distintas formas.
+        bundle_label: "Incluye:"
+        who_does_what_label: "Quién hace qué:"
+        more_for: "Más información: %{name} →"
         deal_eyebrow: Deal registration
         deal_title: You bring the deal, we split the pot.
         deal_description: Register the deals you brought in directly with us. If the customer came on board, our rev-share agreement holds.
@@ -3498,7 +3498,7 @@ es-ES:
             opportunity_problem: Poner una pantalla con cable en cada puerta puede obligarte a tirar líneas eléctricas o de red, coordinarte con mantenimiento e interrumpir el trabajo en oficinas ocupadas o de alquiler.
             opportunity_answer: Tus clientes quieren ver de un vistazo el horario de la sala, con el calendario que ya usan. Una pantalla estándar que se instala sin cableado encaja en reformas de salas, mudanzas y servicios gestionados de oficina.
           integrators:
-            name: AV & UC integrators
+            name: Integradores AV y UC
             partner_type: AV integrator
             title: Meeting Room Displays for AV & UC Integrators
             og_description: 'Add battery-powered ePaper room scheduling displays to your AV projects: no new power or network runs, on the customer''s Wi-Fi and their Google or Microsoft room calendars.'
@@ -3508,13 +3508,13 @@ es-ES:
             opportunity_title: Retrofits shouldn't stall on a cable run.
             opportunity_problem: A powered panel at the door can add an electrician, a low-voltage run and facilities sign-off to a room refresh. Finished walls, glass and leased offices make that harder.
             opportunity_answer: A battery display lets you add scheduling to the room AV quote without a separate infrastructure job.
-            outcome: Complete more room projects with a low-infrastructure scheduling option, particularly retrofits and glass or finished-wall spaces.
-            bundle: Room AV, scheduling displays, installation and first-line service.
-            roles: You install and commission. Customer IT approves network and calendar access. We take escalations.
+            outcome: Completa más proyectos de salas con un sistema de reservas que apenas requiere infraestructura, sobre todo en reformas y en salas con cristaleras o paredes ya acabadas.
+            bundle: Equipos AV, pantallas de reservas, instalación y soporte de primer nivel.
+            roles: Tú instalas y pones en marcha el sistema. El equipo IT del cliente aprueba el acceso a la red y al calendario. Nosotros atendemos las incidencias que nos derivas.
             model_title: Resell & install
             model_description: You quote the hardware and project services. We support the product and its integrations.
           services:
-            name: MSPs & IT service providers
+            name: MSP y proveedores IT
             partner_type: MSP / IT service provider
             title: Meeting Room Displays for MSPs & IT Service Providers
             og_description: 'Add battery-powered ePaper meeting room displays to your managed services: WPA2-Enterprise Wi-Fi, Google Workspace and Microsoft 365 room calendars, and no MDM.'
@@ -3524,13 +3524,13 @@ es-ES:
             opportunity_title: A workplace product that fits the services you already run.
             opportunity_problem: Room displays usually mean tablets to enroll, lock down and keep powered, or panels that need new cabling.
             opportunity_answer: Booking displays connect straight to the network you manage and read the calendars you already administer, so they fit into your onboarding, provisioning and support.
-            outcome: Add a tangible workplace product to your managed Wi-Fi and calendar services.
-            bundle: Displays, network onboarding, calendar setup and optional managed support.
-            roles: You own provisioning and Tier 1 support. We give Tier 2 and Tier 3 help.
+            outcome: Suma un producto físico a tus servicios gestionados de Wi-Fi y calendarios.
+            bundle: Pantallas, conexión a la red, configuración de calendarios y soporte gestionado opcional.
+            roles: Tú te encargas de dar de alta los dispositivos y del soporte de nivel 1. Nosotros damos soporte de nivel 2 y 3.
             model_title: Managed-service bundle
             model_description: You combine display deployment with a service or support agreement.
           workspace:
-            name: Furniture & workplace dealers
+            name: Distribuidores de mobiliario y equipamiento
             partner_type: Furniture / workplace dealer
             title: Meeting Room Displays for Furniture & Workplace Dealers
             og_description: Finish every meeting room you furnish with a battery-powered ePaper schedule at the door. No cabling work, and the calendar setup is a separate IT handoff.
@@ -3540,9 +3540,9 @@ es-ES:
             opportunity_title: A finished room should show when it's free.
             opportunity_problem: New and redesigned meeting spaces open with no clear way to see who has the room, and a powered panel brings electricians and IT into your project.
             opportunity_answer: A battery display goes up with the furniture. The digital setup is a separate handoff, so your team never manages network or calendar access.
-            outcome: Make every newly furnished or redesigned meeting space easier to use, without managing cabling work.
-            bundle: Conference-room furniture, displays, physical mounting and an IT handoff.
-            roles: You sell and mount. Customer IT, an MSP or we handle the digital setup.
+            outcome: Haz que las salas que amueblas o renuevas sean más fáciles de usar, sin gestionar el cableado.
+            bundle: Mobiliario para salas, pantallas, montaje y traspaso al equipo IT.
+            roles: Tú vendes y montas las pantallas. El equipo IT del cliente, un MSP o nosotros nos ocupamos de la configuración.
             model_title: Referral & specification
             model_description: You introduce Booking, and optionally supply mounting and installation labor. Technical setup is handled separately.
       trade_ins:
