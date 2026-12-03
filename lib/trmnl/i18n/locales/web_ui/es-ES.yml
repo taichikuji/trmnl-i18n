@@ -3232,17 +3232,15 @@ es-ES:
         customers_eyebrow: Clientes
         customers_title: En los pasillos de oficinas reales.
         customers_description: Despachos de abogados, agencias y equipos directivos gestionan sus salas de reuniones con TRMNL Booking.
-        pricing_eyebrow: Pricing
-        pricing_title: "%{price}/month/resource. No contracts or hidden charges."
-        pricing_per_resource: We're not the first to sell room signs. But TRMNL sets up in minutes, doesn't require a signature, and you pay for each bookable resource on a screen, not for each device. A room on three screens is still one room.
-        pricing_plans: "%{monthly_price} a month, or %{annual_price} a year. Every plan starts with a %{days}-day free trial."
-        pricing_hardware_html: |-
-          Need screens? TRMNL X and OG are a one-time purchase, with %{volume_link}. And the list of
-          %{devices_link} keeps growing.
-        pricing_volume_link: volume discounts for teams
-        pricing_devices_link: supported third-party devices
-        compare_pricing: Compare pricing with ...
-        compare_pricing_with: Compare pricing with %{name} →
+        pricing_eyebrow: Precios
+        pricing_title: "%{price}/mes/recurso. Sin contratos ni cargos ocultos."
+        pricing_per_resource: No somos los primeros en vender pantallas para salas. Pero TRMNL se configura en minutos, no tienes que firmar nada y pagas por cada recurso que muestras en pantalla, no por cada dispositivo. Una sala con tres pantallas sigue siendo una sala.
+        pricing_plans: "%{monthly_price} al mes o %{annual_price} al año. Cada plan empieza con %{days} días de prueba gratis."
+        pricing_hardware_html: "¿Necesitas pantallas? TRMNL X y OG son de pago único, con %{volume_link}. Y la lista de %{devices_link} sigue creciendo."
+        pricing_volume_link: descuentos por volumen para equipos
+        pricing_devices_link: dispositivos compatibles de terceros
+        compare_pricing: Compara precios con…
+        compare_pricing_with: Compara precios con %{name} →
         compare_tablets: tablets
         try_it_title: Try it on your busiest room.
         try_it_description_html: Install Booking, connect a calendar and put one room on a screen.<br>The first %{days} days are free.
