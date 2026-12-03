@@ -4894,23 +4894,23 @@ es-ES:
       title: No more doomscrolling
       subtitle: Your attention span needs you.
     byod_wizard:
-      step_device: Device
-      step_options: Options
-      step_steps: Steps
-      not_listed: Not listed?
-      see_more_options: See more options
-      loading: Loading…
-      pick_best_fit: Pick the best fit for your device and preferences.
-      choose_different_device: Choose a different device
-      follow_in_order: Follow these in order. Links open in a new tab.
-      more_detail_html: Need more detail? Read the %{link}.
-      byod_docs: BYOD docs
-      start_over: Start over
-      finish: Finish
+      step_device: Dispositivo
+      step_options: Opciones
+      step_steps: Pasos
+      not_listed: ¿No aparece en la lista?
+      see_more_options: Ver más opciones
+      loading: Cargando…
+      pick_best_fit: Elige la opción que mejor encaje con tu dispositivo y tus preferencias.
+      choose_different_device: Elegir otro dispositivo
+      follow_in_order: Sigue los pasos en orden. Los enlaces se abren en otra pestaña.
+      more_detail_html: ¿Necesitas más detalles? Consulta la %{link}.
+      byod_docs: documentación de BYOD
+      start_over: Volver a empezar
+      finish: Terminar
     device_troubleshooter:
-      title: What's going on?
-      subtitle: Choose the closest match.
-      start_over: Start over
+      title: ¿Qué está pasando?
+      subtitle: Elige lo que más se parezca a tu caso.
+      start_over: Volver a empezar
     future_proof_and_open_source:
       title: Future-proof and open source
       hackers_welcome: Hackers welcome
@@ -4932,19 +4932,19 @@ es-ES:
       close_menu: Close menu
       diagram_alt: Diagram of TRMNL one-way communication from client to server
     product_tech_specs:
-      screen: Screen
-      screen_value: 7.5" 1-bit EPD (ePaper) display
-      enclosure: Enclosure
-      enclosure_value: Premium soft-touch ABS (Black only), chrome-plated steel kickstand
-      dimensions: Dimensions
-      dimensions_value_html: 6.75" x 4.5" x .4"<br>(171mm x 116mm x 10mm)
-      battery: Battery
-      battery_value_html: 1800mAh rechargeable lithium<br>(2500mAh upgradeable lasts 6+ months)
-      accessories: Accessories
-      accessories_value: Device, case opener included. USB-C cable, screen protector, micro fiber also available.
-      weight: Weight
-      weight_value: 5.8 ounces (165 grams)
-      move_around: Move around
+      screen: Pantalla
+      screen_value: Pantalla EPD (ePaper) de 7,5 pulgadas y 1 bit
+      enclosure: Carcasa
+      enclosure_value: Plástico ABS de tacto suave y alta calidad (solo en negro), con soporte de acero cromado
+      dimensions: Dimensiones
+      dimensions_value_html: 6,75 × 4,5 × 0,4 pulgadas<br>(171 mm × 116 mm × 10 mm)
+      battery: Batería
+      battery_value_html: Batería de litio recargable de 1800 mAh<br>(ampliable a 2500 mAh, con 6 meses de autonomía o más)
+      accessories: Accesorios
+      accessories_value: Incluye el dispositivo y la herramienta para abrir la carcasa. También hay cable USB-C, protector de pantalla y paño de microfibra.
+      weight: Peso
+      weight_value: 5,8 onzas (165 gramos)
+      move_around: Mover la vista
     room_booking:
       room_occupancy: Room occupancy indicators
       booking_with_trmnl: Booking with TRMNL
@@ -5023,28 +5023,28 @@ es-ES:
       title: Still not sure?
       subtitle: Check out in-depth video coverage by our team and others.
     welcome_byod:
-      know_what_doing: Know what you're doing?
-      skip_html: Skip to the %{link}.
-      dashboard: dashboard
-      quickstart: Quickstart
-      pick_hardware: Pick your hardware for setup instructions.
+      know_what_doing: ¿Ya sabes cómo va?
+      skip_html: Ve directamente al %{link}.
+      dashboard: panel
+      quickstart: Inicio rápido
+      pick_hardware: Elige tu dispositivo para ver cómo configurarlo.
     welcome_native:
-      know_what_doing: Know what you're doing?
-      skip_html: Skip to %{link}.
-      your_dashboard: your dashboard
-      quickstart: Quickstart
-      plugins_title: Set up plugins
-      plugins_body_html: Search the %{link} for something like "calendar" or "weather." Click the icon, set your preferences, and within seconds the plugin will be live.
-      marketplace: marketplace
-      playlist_title: Configure a Playlist
-      playlist_reorder_html: Visit your %{link} to reorder your connected plugins by clicking and holding the %{icon} icon, just like songs on a music playlist.
-      playlist: playlist
-      playlist_schedule_html: You may also click the %{icon} icon to schedule the day of week and time of day for each piece of content, explained %{link}.
-      here: here
-      content_title: See content on your TRMNL
-      sleep_html: Your device might show something like <i>"You're all caught up,"</i> even though you connected plugins. That's because TRMNL devices sleep between each request for content.
-      wake_html: Force your TRMNL to wake up by clicking the button on the back (OG) or tapping the center of your touchbar (X). For more interactive options %{link}.
-      go_here: go here
+      know_what_doing: ¿Ya sabes cómo va?
+      skip_html: Ve directamente a %{link}.
+      your_dashboard: tu panel
+      quickstart: Inicio rápido
+      plugins_title: Configura tus plugins
+      plugins_body_html: Busca en el %{link} algo como «calendario» o «tiempo». Pulsa el icono, ajusta tus preferencias y el plugin estará activo en segundos.
+      marketplace: catálogo
+      playlist_title: Configura una lista de reproducción
+      playlist_reorder_html: Abre tu %{link} para reordenar los plugins. Mantén pulsado el icono %{icon} y arrástralo, como con las canciones de una lista.
+      playlist: lista de reproducción
+      playlist_schedule_html: También puedes pulsar el icono %{icon} para programar qué días y a qué horas se muestra cada contenido, como se explica %{link}.
+      here: aquí
+      content_title: Mira el contenido en tu TRMNL
+      sleep_html: Puede que tu dispositivo muestre algo como <i>«¡Estás al día!»</i> aunque ya hayas añadido plugins. Los dispositivos TRMNL entran en reposo entre una solicitud de contenido y la siguiente.
+      wake_html: Para sacar tu TRMNL del modo de reposo, pulsa el botón trasero (OG) o toca el centro de la barra táctil (X). Para ver más opciones, %{link}.
+      go_here: consulta esta guía
     what_is_it:
       connect_apps: Connect popular apps
       and_counting: and counting
@@ -5154,34 +5154,34 @@ es-ES:
       og_description: Convierte un Kindle, Kobo, Boox, reMarkable, Raspberry Pi o una placa ESP32 en un panel TRMNL siempre encendido. Elige tu dispositivo para ver cómo configurarlo.
       link_to_section: Ir a %{name}
     claim_a_device:
-      meta_title: Claim a Device
-      title: Claim a Device
-      please_wait: Please wait...
-      order_number_label: What's your order number?
-      order_number_hint: 'After checkout you were sent an email with this value, for example #2345.'
-      order_number_title: Must be a TRMNL order number. This is 4 or 5 digits and can be found in your order confirmation email.
-      first_name_label: What's your first name or email?
-      first_name_hint: Whatever you plugged in at checkout, we want that.
+      meta_title: Vincular un dispositivo
+      title: Vincula un dispositivo
+      please_wait: Espera un momento…
+      order_number_label: ¿Cuál es tu número de pedido?
+      order_number_hint: "Lo tienes en el correo de confirmación de compra, por ejemplo, #2345."
+      order_number_title: Introduce un número de pedido de TRMNL. Tiene 4 o 5 cifras y aparece en el correo de confirmación.
+      first_name_label: ¿Cuál es tu nombre o correo electrónico?
+      first_name_hint: Usa el nombre o correo que indicaste al comprar.
       first_name_placeholder: Sarah
-      submit: Claim a Device
-      meta_description: Start building with a virtual device ID.
-      kickstart: Kickstart your TRMNL journey with a virtual Device while you wait for the mail.
-      note_html: '<span class="font-medium">Note</span>: requires %{developer_edition} or a %{byod_license}.'
-      developer_edition: Developer Edition
-      byod_license: BYOD license
-      sign_up_with_html: "%{link} with Device ID: %{device_id}"
+      submit: Vincular dispositivo
+      meta_description: Empieza a crear con el ID de un dispositivo virtual.
+      kickstart: Empieza con un dispositivo virtual mientras esperas a que llegue tu TRMNL.
+      note_html: "<span class=\"font-medium\">Nota</span>: necesitas la %{developer_edition} o una %{byod_license}."
+      developer_edition: edición para desarrolladores
+      byod_license: licencia BYOD
+      sign_up_with_html: "%{link} con el ID de dispositivo %{device_id}"
     find_my_device:
-      meta_title: Find my Device
-      title: Find my Device
-      subtitle: Debugging tool if you unpaired a linked device.
-      value_label: What's your TRMNL's MAC or Serial?
-      find_this_html: Find this %{mac_link} or %{serial_link}.
-      here: here
-      please_wait: Please wait...
-      submit: Find my Device
-      found_html: 'Device found! %{link} with Device ID: %{device_id}'
-      linked_html: Looks like your TRMNL is already connected. Find your Friendly ID %{link}.
-      og_description: Finish your TRMNL setup.
+      meta_title: Encontrar mi dispositivo
+      title: Encuentra tu dispositivo
+      subtitle: Úsalo si has desvinculado tu dispositivo y necesitas encontrarlo de nuevo.
+      value_label: ¿Cuál es la dirección MAC o el número de serie de tu TRMNL?
+      find_this_html: Puedes encontrar la MAC %{mac_link} o el número de serie %{serial_link}.
+      here: aquí
+      please_wait: Espera un momento…
+      submit: Encontrar dispositivo
+      found_html: "¡Dispositivo encontrado! %{link} con el ID de dispositivo %{device_id}"
+      linked_html: Parece que tu TRMNL ya está conectado. Puedes ver su ID amigable %{link}.
+      og_description: Termina de configurar tu TRMNL.
     hackathon:
       meta_title: Hackathons
       submit_title: Submit your work
@@ -5203,37 +5203,37 @@ es-ES:
       log_in: Log in
       og_description: Start building or submit your work.
     mac_troubleshoot:
-      meta_title: MAC address not registered
-      title: Let's register your device
-      subtitle: Your screen says its MAC address isn't registered. Tell us which device you have and we'll walk you through it.
-      og_description: Your TRMNL screen says its MAC address isn't registered? Walk through the steps to get it connected.
+      meta_title: Dirección MAC sin registrar
+      title: Registra tu dispositivo
+      subtitle: La pantalla indica que la dirección MAC no está registrada. Dinos qué dispositivo tienes y te guiamos.
+      og_description: ¿Tu TRMNL indica que la dirección MAC no está registrada? Sigue estos pasos para conectarlo.
     troubleshoot:
-      meta_title: Troubleshoot your TRMNL X
-      title: Let's fix your TRMNL X
-      subtitle: Tell us what's happening and we'll walk you through it — most issues take a couple of minutes.
-      og_description: Having trouble with your TRMNL X? Walk through quick checks to fix common issues yourself.
+      meta_title: Solución de problemas del TRMNL X
+      title: Vamos a arreglar tu TRMNL X
+      subtitle: Cuéntanos qué pasa y te guiamos. La mayoría de los problemas se resuelven en un par de minutos.
+      og_description: ¿Problemas con tu TRMNL X? Haz unas comprobaciones rápidas para resolver los más habituales por tu cuenta.
     wifi_troubleshoot:
-      meta_title: Wi-Fi troubleshooting for your TRMNL
-      title: Let's fix your Wi-Fi connection
-      subtitle: Tell us what's happening and we'll walk you through it — most issues take a couple of minutes.
-      og_description: TRMNL not connecting to Wi-Fi? Walk through quick checks to get it back online yourself.
+      meta_title: Solución de problemas de Wi-Fi en TRMNL
+      title: Vamos a recuperar la conexión Wi-Fi
+      subtitle: Cuéntanos qué pasa y te guiamos. La mayoría de los problemas se resuelven en un par de minutos.
+      og_description: ¿Tu TRMNL no se conecta al Wi-Fi? Sigue unas comprobaciones rápidas para volver a conectarlo.
     welcome:
-      meta_title: Welcome
-      title: Welcome Aboard
-      subtitle: Get up and running in < 5 minutes.
+      meta_title: Bienvenida
+      title: Te damos la bienvenida
+      subtitle: Tenlo todo listo en menos de 5 minutos.
     order_tracker:
-      meta_title: Track your Order
-      meta_description: Find your spot in the shipment queue.
-      title: Track your X Order
-      assembled: All devices are hand assembled by our team in Germany and the USA.
-      progress_report_html: For more detailed updates see the %{link}.
-      progress_report_link: live progress report
-      order_number_label: What's your order number?
-      order_number_hint: After checkout you were sent an email with this value, for example 21345.
-      order_number_title: Must be a TRMNL order number. This is 4 or 5 digits and can be found in your order confirmation email.
-      please_wait: Please wait...
-      submit: Get My Status
-      checking: Checking your order…
+      meta_title: Sigue tu pedido
+      meta_description: Consulta tu posición en la cola de envíos.
+      title: Sigue tu pedido del TRMNL X
+      assembled: Nuestro equipo ensambla todos los dispositivos a mano en Alemania y EE. UU.
+      progress_report_html: Si quieres más detalles, consulta el %{link}.
+      progress_report_link: seguimiento en directo
+      order_number_label: ¿Cuál es tu número de pedido?
+      order_number_hint: Lo tienes en el correo de confirmación de compra, por ejemplo, 21345.
+      order_number_title: Introduce un número de pedido de TRMNL. Tiene 4 o 5 cifras y aparece en el correo de confirmación.
+      please_wait: Espera un momento…
+      submit: Consultar estado
+      checking: Consultando tu pedido…
     search_insights:
       meta_title: Search Insights
       page_title: Search Insights | %{company_name}
@@ -5696,8 +5696,8 @@ es-ES:
         readability_body: ePaper nítido con cualquier luz, agradable a la vista
         title: Ocupa poco. Se lee de un vistazo.
     og_spec:
-      meta_description: Review the display, power, connectivity, and physical specifications for %{name}.
-      meta_title: "%{name} Technical Specifications"
+      meta_description: Consulta las especificaciones de pantalla, alimentación, conectividad y dimensiones de %{name}.
+      meta_title: "Especificaciones técnicas de %{name}"
     pricing_table:
       meta_title: TRMNL B2B Pricing Sheet - Volume Discounts & Transparent Pricing
       og_description: TRMNL B2B Pricing Sheet - Volume discounts and transparent pricing.
@@ -5778,8 +5778,8 @@ es-ES:
         waterproof_body: En la cocina, en el baño, donde quieras
         wifi_body: Conexión más rápida y estable
     x_spec:
-      meta_description: Review the display, power, connectivity, and physical specifications for %{name}.
-      meta_title: "%{name} Technical Specifications"
+      meta_description: Consulta las especificaciones de pantalla, alimentación, conectividad y dimensiones de %{name}.
+      meta_title: "Especificaciones técnicas de %{name}"
     chrome:
       show:
         description: The TRMNL New Tab browser extension allows you to bring TRMNL's calm, distraction-free environment to your new tab experience for clarity and focus.
