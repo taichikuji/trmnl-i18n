@@ -3047,7 +3047,7 @@ es-ES:
           public_bookings: Permitir reservas al momento
           public_bookings_hint: Permite que cualquiera reserve una sala escaneando un código QR. Necesita un calendario de Google o Microsoft.
           qr_code_security: Seguridad del código QR
-          qr_code_security_hint: Cambia a diario las URL públicas de reserva para que caduquen los enlaces guardados por visitantes externos.
+          qr_code_security_hint: Renueva cada día los enlaces públicos de reserva para que los visitantes externos no puedan volver a usar los antiguos.
           remove_app_hint: Elimina esta aplicación de tu cuenta.
           show_company_logo: Mostrar imagen corporativa
           show_company_logo_hint: Añade el logotipo de tu empresa a Reservas.
@@ -3168,7 +3168,7 @@ es-ES:
         events_refetch_failed: No se han podido volver a cargar los eventos del calendario.
         events_refetched: Se han vuelto a cargar los eventos del calendario.
         nothing_to_bill: Nothing to bill
-        now_showing: "%{name} ya se está mostrando en %{device}."
+        now_showing: "Ahora se muestra %{name} en %{device}."
         removed_from_device: Se ha quitado de %{device}.
         settings_updated: Ajustes guardados.
       landing:
@@ -3183,7 +3183,7 @@ es-ES:
           coastal_advisory: Fantastic platform - simple to implement with its native integration to M365
         hero_desktop_alt: Pantalla ePaper de TRMNL con el horario de una sala, instalada junto a la puerta
         hero_mobile_alt: Interfaz de reservas de salas y pantalla ePaper en un pasillo de oficinas
-        eyebrow: Pantallas y reservas para salas de reuniones
+        eyebrow: Pantallas de gestión de reservas de salas
         title: Mira qué hay libre. Reserva en segundos.
         subtitle: TRMNL muestra tus calendarios de Google Workspace o Microsoft 365 en pantallas ePaper discretas e inalámbricas para salas de reuniones, salas de conferencias y pasillos de oficina. Escanea un código QR para reservar una sala al instante, sin instalar ninguna app ni crear una cuenta.
         try_free: Pruébalo gratis durante %{days} días
@@ -3193,7 +3193,7 @@ es-ES:
         problem_knocking: La gente acaba llamando a la puerta o asomándose por el cristal. Y a veces la sala figura como reservada pero no aparece nadie. Con Booking puedes leer el horario en una pantalla ePaper desde el otro lado del pasillo.
         works_with: Compatible con
         management_eyebrow: Gestión de salas de reuniones
-        management_title: ePaper sin distracciones, pensado para los espacios de trabajo de hoy.
+        management_title: Pantallas ePaper discretas para los espacios de trabajo de hoy.
         management_description: Para mostrar el horario de una sala se suelen usar tabletas encendidas todo el día, con cables por medio, recargas constantes y suscripciones caras. TRMNL ofrece una alternativa sencilla y de bajo consumo para gestionar espacios de trabajo.
         wireless_title: Instalación sin cables
         wireless_description: Coloca la pantalla directamente en un cristal, en la puerta de la sala o en una pared de pladur, sin taladrar ni tender cableado PoE. La batería dura meses entre cargas.
