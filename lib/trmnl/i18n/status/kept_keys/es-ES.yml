@@ -1,6 +1,7 @@
 - account.sharing.email_placeholder
 - ai_assistant.error.error
 - ai_assistant.labels.error_message
+- analytics.payout_by_plugin.plugin
 - apps.chess.styles.crawl
 - apps.room_booking.common.provider_names.google
 - apps.room_booking.common.provider_names.ical
@@ -105,6 +106,7 @@
 - discovery.swipe.forks_html
 - discovery.swipe.plugin
 - ecosystem.show.stat_plugins
+- health_status_banner.error_label
 - local_art_submissions.new.eyebrow
 - logs.index.mashups
 - markups.form.beta

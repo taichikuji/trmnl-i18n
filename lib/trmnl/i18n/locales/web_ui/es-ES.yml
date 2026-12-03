@@ -1948,32 +1948,32 @@ es-ES:
     local_art:
       empty: Todavía no hay obras que coincidan con estos ajustes. Prueba con otras ciudades o técnicas.
     plugin:
-      preview: preview
+      preview: vista previa
     recipes:
       chef_suggestions:
-        title: Chef says...
+        title: El chef recomienda…
       install_oauth_choice:
-        back_to_recipe: Back to Recipe
-        description: This recipe uses OAuth authentication. Choose how you'd like to set it up.
-        inherit_oauth: Use recipe's OAuth app
-        inherit_oauth_hint: Easiest option. The recipe author has configured an OAuth app for you. You'll just need to authorize access with your account.
-        install: Install Recipe
-        meta_title: Install %{name} - OAuth Configuration
-        own_oauth: Use my own OAuth app
-        own_oauth_hint: More control. You'll need to create your own OAuth app and enter the client credentials yourself.
-        title: OAuth Configuration
+        back_to_recipe: Volver a la receta
+        description: Esta receta usa autenticación OAuth. Elige cómo quieres configurarla.
+        inherit_oauth: Usar la app OAuth de la receta
+        inherit_oauth_hint: Es la opción más sencilla. El autor ya ha configurado una app OAuth. Solo tienes que autorizar el acceso con tu cuenta.
+        install: Instalar receta
+        meta_title: Instalar %{name} · Configuración de OAuth
+        own_oauth: Usar mi propia app OAuth
+        own_oauth_hint: Más control. Tendrás que crear tu propia app OAuth e introducir las credenciales de cliente.
+        title: Configuración de OAuth
       lint_warnings:
-        continue: Continue
-        description: "⚠️ Automated hints — they may be wrong, and a human will still thoughtfully review everything:"
-        title: Heads up — review before publishing
+        continue: Continuar
+        description: "⚠️ Los avisos automáticos pueden equivocarse. Una persona revisará todo con atención:"
+        title: Revisa estos avisos antes de publicar
       recipe_lander:
-        available_settings: Available settings
-        fork_warning: 'Forking makes a copy of this recipe that you can edit. The author''s updates no longer reach your copy on their own: your plugin''s settings show when the recipe changes, and you can take the changes from there.'
+        available_settings: Ajustes disponibles
+        fork_warning: "Al hacer un fork, creas una copia de la receta que puedes editar. Los cambios del autor ya no llegan solos a tu copia: en los ajustes de tu plugin verás cuándo cambia la receta y podrás incorporar esos cambios desde allí."
     show:
-      full_view_not_available: Full view not available
-      half_horizontal_view_not_available: Half horizontal view not available
-      half_vertical_view_not_available: Half vertical view not available
-      quadrant_view_not_available: Quadrant view not available
+      full_view_not_available: Vista completa no disponible
+      half_horizontal_view_not_available: Media horizontal no disponible
+      half_vertical_view_not_available: Media vertical no disponible
+      quadrant_view_not_available: Vista de cuadrante no disponible
   plugin_recipes:
     connected: Receta conectada
     connections:
@@ -1999,8 +1999,8 @@ es-ES:
     added_to_playlist: Añadido a tu lista de reproducción. Revisa los ajustes de abajo.
     check_settings: Instalado. Revisa los ajustes de abajo.
     demo:
-      preparing: Preparing preview…
-    install_device_label: Add to
+      preparing: Preparando la vista previa…
+    install_device_label: Añadir a
   plugin_settings:
     copy_are_you_sure: "¿Estás seguro de que quieres copiar este plugin?"
     delete_are_you_sure: "¿Estás seguro de que quieres eliminar este plugin?"
@@ -2481,9 +2481,9 @@ es-ES:
       add: Definir un horario personalizado
       some_schedule: Mostrar esta pantalla durante…
       alias_one_minute_needs_cache_off: Para mostrar esto durante 1 minuto, configura «¿Activar caché?» como No en los ajustes de este alias. Con la caché activada, la imagen solo cambia una vez al día.
-      duration: Duration
-      duration_description: How long this screen should appear before progressing playlist
-      important_description: Only show this screen and other important screens during this schedule
+      duration: Duración
+      duration_description: Cuánto tiempo se muestra esta pantalla antes de pasar a la siguiente de la lista
+      important_description: Durante este horario solo se muestran esta pantalla y las demás marcadas como importantes
     show_at:
       title: Programación
       clock_sync_on: La sincronización horaria está activada en %{device}. Solo cambia de imagen a las horas que establezcas aquí o cuando pulses el botón para avanzar.
@@ -2529,7 +2529,7 @@ es-ES:
         rights_confirmed_at: Confirmación de derechos
         title: Título
       device:
-        refresh_preference: Screen Refresh
+        refresh_preference: Actualización de pantalla
     errors:
       models:
         account_membership:
@@ -2549,30 +2549,30 @@ es-ES:
             sleep_end_time:
               same_as_start: debe ser distinta de la hora de inicio o el dispositivo nunca entrará en reposo
             base:
-              cannot_unlink_byod: Can't unlink a BYOD device
-              cannot_unlink_virtual: Can't unlink a virtual device
-              guest_mode_item_not_owned: This item does not belong to you
-              serial_too_short: Serial should be 5+ characters
+              cannot_unlink_byod: No se puede desvincular un dispositivo BYOD
+              cannot_unlink_virtual: No se puede desvincular un dispositivo virtual
+              guest_mode_item_not_owned: Este elemento no te pertenece
+              serial_too_short: El número de serie debe tener al menos 5 caracteres
             mac_address:
-              mac_address_format: must be a valid MAC address (e.g. AA:BB:CC:DD:EE:FF)
-              not_hardware: is not the MAC address of a real device
+              mac_address_format: debe ser una dirección MAC válida (p. ej., AA:BB:CC:DD:EE:FF)
+              not_hardware: no corresponde a un dispositivo real
         plugin_setting:
           attributes:
             recipe_overview:
               too_few_words: necesita al menos %{count} palabras o debe dejarse en blanco
             base:
-              invalid_markup_size: 'Invalid markup size: %{file}'
-              link_account_first: Please link your account before proceeding.
-              read_only_recipe_install: This is a read-only install of a recipe; fork it to edit its settings or markup
-              recipe_has_installs: Recipe can't be deleted while installs still use it.
-              recipe_master_undeletable: Recipe can't be deleted.
+              invalid_markup_size: "Tamaño de marcado no válido: %{file}"
+              link_account_first: Vincula tu cuenta antes de continuar.
+              read_only_recipe_install: Esta receta se ha instalado en modo de solo lectura. Haz un fork para editar los ajustes o el código de marcado.
+              recipe_has_installs: No se puede eliminar la receta mientras haya instalaciones que la usen.
+              recipe_master_undeletable: No se puede eliminar la receta.
           async_polling_callback_url_missing: El sondeo asíncrono necesita {{ callback_url }} en la URL de sondeo para que tu servidor sepa dónde enviar los datos.
         user:
           api_key_prefix: debe empezar por %{prefix}. Borra el campo si tu navegador lo ha rellenado automáticamente.
-          invalid_characters: contains invalid characters
+          invalid_characters: contiene caracteres no válidos
           attributes:
             email:
-              no_mail_server: cannot receive mail. Check the spelling after the @.
+              no_mail_server: no puede recibir correo. Comprueba lo que has escrito después de la @.
         artwork:
           attributes:
             image:
@@ -2590,23 +2590,23 @@ es-ES:
         apps/fleet/membership:
           attributes:
             device:
-              legacy_mirrored: is using legacy mirroring; stop mirroring before joining a fleet
+              legacy_mirrored: usa el sistema antiguo de duplicación. Desactívalo antes de unirte a una flota
             device_id:
-              already_in_fleet: is already in a fleet
+              already_in_fleet: ya está en una flota
             role:
-              master_taken: fleet already has a master
+              master_taken: la flota ya tiene un dispositivo principal
         plus_earning:
           attributes:
             kind:
-              already_submitted: already submitted
+              already_submitted: ya se ha enviado
             url:
-              full_http_link: must be a full http(s) link
+              full_http_link: debe ser un enlace completo con http o https
       messages:
-        bmp_or_png: must be BMP or PNG
-        png_or_svg: must be PNG or SVG
-        publish_during_byod_trial: Publishing is available after you purchase a license (your BYOD free trial is active).
-        under_500_kilobytes: must be under 500 kilobytes
-        under_5_megabytes: must be under 5 megabytes
+        bmp_or_png: debe ser BMP o PNG
+        png_or_svg: debe ser PNG o SVG
+        publish_during_byod_trial: Tienes una prueba gratis de BYOD activa. Podrás publicar cuando compres una licencia.
+        under_500_kilobytes: debe pesar menos de 500 kilobytes
+        under_5_megabytes: debe pesar menos de 5 megabytes
   apps:
     core:
       public:
@@ -6718,7 +6718,7 @@ es-ES:
         daily_catch_up_declined: 'Se ha omitido la puesta al día: el dispositivo no recibió una pantalla de espera y conservó la anterior mientras se generaba la nueva'
         daily_catch_up_fresh_screen: 'Al día: ha llegado la nueva pantalla diaria'
         daily_catch_up_kept_screen: 'Puesta al día finalizada: la generación no terminó a tiempo, así que se conservó la pantalla anterior'
-        asleep_at_display: Skipped — the device is still asleep at its next check-in
+        asleep_at_display: "Omitida: el dispositivo sigue en reposo en la siguiente conexión"
       render_statuses:
         ok: Generada
         error: Error de generación
@@ -6834,7 +6834,7 @@ es-ES:
     plugin_settings_added_today: Una cuenta puede añadir hasta %{count} plugins al día. Vuelve a intentarlo mañana.
     mashups_held: Una cuenta puede tener hasta %{count} mashups. Elimina uno antes de añadir otro.
     playlist_items_held: Un dispositivo puede tener hasta %{count} elementos en su lista de reproducción. Elimina uno antes de añadir otro.
-    saved_playlists_held: An account can hold at most %{count} saved playlists. Remove one before adding another.
+    saved_playlists_held: Una cuenta puede guardar hasta %{count} listas de reproducción. Elimina una antes de añadir otra.
   catalog_installations:
     choices:
       install: Instalar
@@ -7243,18 +7243,12 @@ es-ES:
       Tus listas de Workflowy en una pantalla ePaper de TRMNL. Cada elemento aparece con su nota debajo y conserva el orden que le hayas dado en Workflowy.
 
       Pega tu token de API de Workflowy. De forma predeterminada se muestra la lista principal. Si quieres un solo proyecto, introduce el ID de su elemento para usarlo como raíz. Muestra hasta 25 elementos y elige si incluir los completados, que aparecen marcados y tachados.
-    youtube_analytics: |-
-      Your YouTube channel stats, on a TRMNL ePaper display. Views and hours watched lead the screen, followed by average view duration, subscribers gained, view through rate, likes, comments and shares.
-
-      Connect with the Google account that owns your channel (managers of a shared channel can't connect it), then choose a lookback of 7, 28, 90 or 365 days, or Lifetime for totals since the channel started. Run more than 1 channel? Add the plugin once per channel and name each one so you can tell them apart.
+    youtube_analytics: "Las estadísticas de tu canal de YouTube, en una pantalla ePaper TRMNL. Primero verás las visualizaciones y las horas de reproducción. Después, la duración media, los suscriptores ganados, la tasa de visualización, los Me gusta, los comentarios y las veces que se ha compartido.\n\nConecta la cuenta de Google propietaria del canal. Las cuentas que solo gestionan un canal compartido no pueden conectarlo. Elige un periodo de 7, 28, 90 o 365 días, o selecciona «Desde siempre» para ver el total desde que se creó el canal. ¿Tienes más de 1 canal? Añade un plugin por canal y ponles nombres distintos."
     linkedin_page: |-
       Las estadísticas de tu página de empresa de LinkedIn en una pantalla ePaper de TRMNL. Consulta seguidores, nuevos seguidores, impresiones, clics, tasa de interacción, reacciones, comentarios y veces compartido, con un gráfico diario de la métrica que elijas.
 
       Conecta la cuenta de LinkedIn que administra la página, selecciónala y elige los últimos 7, 30 o 90 días. LinkedIn publica los datos con dos días de retraso, así que el gráfico termina dos días antes de hoy. Para varias páginas, añade el plugin una vez por cada una.
-    google_search_console: |-
-      Your Google Search Console stats, on a TRMNL ePaper display. See clicks, impressions, click-through rate and average position, with a daily chart of the metric you choose or your top queries or pages.
-
-      Connect the Google account that can see your site in Search Console, pick the property, then choose a lookback of 7, 28 or 90 days. Search Console reports these numbers with a 3 day delay, so the screen ends 3 days ago. Run more than 1 site? Add the plugin once per site.
+    google_search_console: "Tus estadísticas de Google Search Console en una pantalla ePaper TRMNL. Consulta los clics, las impresiones, la tasa de clics y la posición media, con un gráfico diario de la métrica que elijas o una lista de tus consultas o páginas principales.\n\nConecta la cuenta de Google que tiene acceso a tu sitio en Search Console, elige la propiedad y un periodo de 7, 28 o 90 días. Search Console publica estas cifras con 3 días de retraso, así que los datos llegan hasta hace 3 días. ¿Tienes más de 1 sitio? Añade un plugin por sitio."
   ai_credit_topups:
     fee_line_item: Comisión de servicio
     create:
@@ -7358,14 +7352,7 @@ es-ES:
     toggle_dark_mode: Alternar modo oscuro
     toggle_orientation: Cambiar orientación
     dark_mode: Modo oscuro
-    hotkeys_hint: |-
-      Shortcuts (Option+Shift on Mac, Alt+Shift on Windows):
-      O  TRMNL OG (2-bit)
-      B  TRMNL OG (B/W/R/Y)
-      X  TRMNL X
-      F  TRMNL Frame
-      R  Switch landscape and portrait
-      1, 2, 4  1-bit, 2-bit or 4-bit palette, when the device has it
+    hotkeys_hint: "Atajos (Opción+Mayús en Mac, Alt+Mayús en Windows):\nO  TRMNL OG (2 bits)\nB  TRMNL OG (B/W/R/Y)\nX  TRMNL X\nF  TRMNL Frame\nR  Alternar entre horizontal y vertical\n1, 2, 4  Paleta de 1, 2 o 4 bits, si el dispositivo la admite"
   active_admin:
     batch_actions:
       action_label: "%{title}"
@@ -7386,7 +7373,7 @@ es-ES:
       low_battery_notification_enabled: correos de batería baja de %{name}
       health_notification_enabled: avisos de estado de %{name}
       digest_enabled: resúmenes mensuales de TRMNL Local Art
-      offer_emails_enabled: special offers
+      offer_emails_enabled: ofertas especiales
     footer_link: Darme de baja de estos correos
     show:
       title: Darse de baja
@@ -7435,12 +7422,12 @@ es-ES:
       dead_link: El enlace del que obtiene los datos ya no funciona. Pega un enlace actualizado en sus ajustes.
       unreachable: No se ha podido conectar con el servicio del que obtiene los datos. Lo intentamos de nuevo una vez al día y se reanudará la actualización automáticamente cuando responda.
       reselect: La selección de fotos ha caducado. Vuelve a elegirlas en los ajustes.
-      workspace_blocked: Your Google Workspace admin has not allowed TRMNL. Ask them to allow it, then reconnect your account in its settings.
-    ask_support: ask support
+      workspace_blocked: El administrador de Google Workspace no ha autorizado TRMNL. Pídele que lo autorice y vuelve a conectar tu cuenta desde los ajustes.
+    ask_support: contactar con soporte
     error_label: Error
-    retry_count: 'Retry Count: %{count}'
-    ask_trmy: Ask trmy why
-    ask_trmy_message: Why does %{name} keep failing?
+    retry_count: "Reintentos: %{count}"
+    ask_trmy: Preguntar a trmy qué pasa
+    ask_trmy_message: ¿Por qué sigue fallando %{name}?
   local_art:
     mediums:
       drawing: Dibujo
@@ -7516,16 +7503,16 @@ es-ES:
       submit_more: "¿Tienes una nueva obra? Envíala aquí."
   blog_posts:
     youtube_embed:
-      title: YouTube video
+      title: Vídeo de YouTube
     edit:
-      meta_title: Edit blog post
-      title: Edit Post
+      meta_title: Editar entrada del blog
+      title: Editar entrada
     index:
-      new_post: New blog post
-      title: TRMNL Blog
+      new_post: Nueva entrada del blog
+      title: Blog de TRMNL
     new:
-      meta_title: Create a new blog post
-      title: New Post
+      meta_title: Crear una entrada del blog
+      title: Nueva entrada
   ai_chats:
     create:
       busy_chat: Espera a que termine la respuesta actual.
@@ -7641,7 +7628,7 @@ es-ES:
       title: Comentarios de desinstalación
       window: "· Últimos %{count} días"
   application:
-    throttled: Too many attempts. Please wait a few minutes and try again.
+    throttled: Demasiados intentos. Espera unos minutos y vuelve a intentarlo.
   billing_portal:
     new:
       incomplete: Suscríbete para continuar.
@@ -7652,9 +7639,9 @@ es-ES:
       other: "Prueba gratis: <strong>quedan %{count} días</strong>"
     upgrade: Comprar por $%{price}
   code_example:
-    copied: Copied
+    copied: Copiado
   form_section_modal:
-    configure: Configure
+    configure: Configurar
   plus:
     benefits:
       ai_tokens: tokens de IA gratis
@@ -7757,7 +7744,7 @@ es-ES:
         other: "%{count} meses"
     reward_text: "%{reward} de TRMNL+"
   recipe_degraded_banner:
-    message: This recipe is currently degraded and not producing screens. Installed copies will not update until its author fixes it.
+    message: Hay un problema con esta receta y no está generando pantallas. Las copias instaladas no se actualizarán hasta que el autor lo arregle.
   registrations:
     create:
       device_not_found: No se ha encontrado el dispositivo. El ID amigable tiene 6 caracteres, sin espacios.
@@ -7765,33 +7752,33 @@ es-ES:
     enable_otp:
       title: Escanea el código QR para activar la autenticación en dos pasos (2FA)
   loading_animation:
-    one_moment: One moment
+    one_moment: Un momento
     discover_queue:
-      title: Building your queue
+      title: Preparando tu cola
       items:
-        picking_keepers: Picking the keepers
-        lining_up_day: Lining up your day
-        predicting_weather: Predicting the weather
-        asking_calendar: Asking your calendar nicely
-        not_buzzing: Not buzzing at you
-        minding_next: Minding what’s next
-        earning_spot: Earning a spot on your desk
-        phone_jealous: Making your phone jealous
+        picking_keepers: Quedándonos con lo mejor
+        lining_up_day: Poniendo el día en orden
+        predicting_weather: Mirando qué tiempo hará
+        asking_calendar: Preguntando al calendario por las buenas
+        not_buzzing: Sin vibrarte en el bolsillo
+        minding_next: Mirando qué viene luego
+        earning_spot: Ganándonos un sitio en tu escritorio
+        phone_jealous: Dándole celos a tu móvil
     discover_wrap:
-      title: Shaping your setup
+      title: Dando forma a tu configuración
       items:
-        one_moment: One moment
+        one_moment: Un momento
     device_switch:
-      title: Switching devices
+      title: Cambiando de dispositivo
       items:
-        loading_playlist: Loading this device's playlist
-        checking_next: Checking what plays next
-        preparing_view: Preparing the playlist view
-        keeping_quiet: Keeping the switch quiet
-        reading_queue: Reading the new queue
-        asking_ready: Asking this TRMNL what's ready
-        playlist_forecast: Checking the playlist forecast
-        spotlight: Giving this device the spotlight
+        loading_playlist: Cargando la lista de este dispositivo
+        checking_next: Mirando qué viene después
+        preparing_view: Preparando la vista de la lista
+        keeping_quiet: Cambiando sin hacer ruido
+        reading_queue: Leyendo la nueva cola
+        asking_ready: Preguntando a este TRMNL qué tiene listo
+        playlist_forecast: Consultando el pronóstico de la lista
+        spotlight: Dándole el protagonismo a este dispositivo
   ai_assistant:
     error:
       error: 'Error:'
@@ -7908,28 +7895,28 @@ es-ES:
         unchanged: Tu contraseña no cambiará hasta que abras el enlace de arriba y crees otra.
   case_studies:
     read_case_study: Leer el caso práctico
-    back_to_all: Back to all case studies
+    back_to_all: Volver a todos los casos de éxito
     edit:
-      meta_title: Edit case study
-      title: Edit Case Study
+      meta_title: Editar caso de éxito
+      title: Editar caso de éxito
     index:
-      new_case_study: New case study
-      title: Case Studies
+      new_case_study: Nuevo caso de éxito
+      title: Casos de éxito
     new:
-      meta_title: Create a new case study
-      title: New Case Study
+      meta_title: Crear un caso de éxito
+      title: Nuevo caso de éxito
   indicator_dots:
-    go_to_slide: Go to slide %{number}
+    go_to_slide: Ir a la diapositiva %{number}
   post_navigation:
-    label: Post navigation
-    next: Next
-    previous: Previous
+    label: Navegación entre entradas
+    next: Siguiente
+    previous: Anterior
   spec_sheet:
-    overview: Overview
+    overview: Resumen
   components:
     shared:
       pdf_download_button:
-        download_pdf: Download PDF
+        download_pdf: Descargar PDF
   ecosystem:
     show:
       along: En la línea %{line}
@@ -7982,14 +7969,14 @@ es-ES:
       og_description: "Todas las formas de usar TRMNL en un mapa: dispositivos, BYOD, servidores propios, plugins, la API, MCP, el Framework y los programas que remuneran a los creadores."
   experts:
     expert:
-      message_html: Message <strong>%{username}</strong> in TRMNL Discord
-      see_all: See all →
-      stats: Built %{plugins} plugins with %{connections} connections
+      message_html: Escribe a <strong>%{username}</strong> en el Discord de TRMNL
+      see_all: Ver todo →
+      stats: Ha creado %{plugins} plugins con %{connections} conexiones
     index:
-      meta_description: Ask the community for help.
-      meta_title: Experts
-      subtitle: Need a custom build? Ask the community.
-      title: TRMNL Experts
+      meta_description: Pide ayuda a la comunidad.
+      meta_title: Expertos
+      subtitle: ¿Necesitas algo a medida? Pregunta a la comunidad.
+      title: Expertos de TRMNL
   byod_devices:
     quote:
       attribution: "— %{author}, usuario de TRMNL"
@@ -8030,15 +8017,15 @@ es-ES:
       see_every_device: Ver todos los dispositivos en los que se usa TRMNL →
       title: Más montajes con %{family}
   content_index_page_component:
-    drafts: Drafts
+    drafts: Borradores
   order_trackers:
     result:
-      not_found: This is not an X order, or something went wrong. Please try again.
-      queue_position_html: 'You are #%{position} in a queue of %{total} orders. See the latest updates in real time %{link}.'
-      shipped: Your order has been shipped! Check your email for tracking details.
-      updates_link: here
+      not_found: No es un pedido del TRMNL X o algo ha ido mal. Vuelve a intentarlo.
+      queue_position_html: "Tu pedido está en la posición %{position} de %{total}. Consulta las novedades en tiempo real %{link}."
+      shipped: ¡Tu pedido ya ha salido! Consulta el seguimiento en tu correo.
+      updates_link: aquí
     status:
-      checking: Checking your order…
+      checking: Consultando tu pedido…
   quotes:
     cancel:
       body: Dejaremos de enviarte correos sobre este presupuesto. Puedes pedir otro cuando quieras.
@@ -8782,8 +8769,8 @@ es-ES:
       subscribe_monthly: Pagar al mes · $%{total}
       subscribe_annual: Pagar al año · $%{total} (ahorras $%{saving})
       manage: Gestionar facturación
-  last_seen: Last seen %{ago}
-  never_checked_in: Never checked in
+  last_seen: "Última conexión: %{ago}"
+  never_checked_in: Aún no se ha conectado
   saved_playlist_switches:
     create:
       pick_days: Selecciona al menos un día.
