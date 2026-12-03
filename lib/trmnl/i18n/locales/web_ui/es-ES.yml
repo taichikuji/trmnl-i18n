@@ -3242,9 +3242,9 @@ es-ES:
         compare_pricing: Compara precios con…
         compare_pricing_with: Compara precios con %{name} →
         compare_tablets: tablets
-        try_it_title: Try it on your busiest room.
-        try_it_description_html: Install Booking, connect a calendar and put one room on a screen.<br>The first %{days} days are free.
-        install_booking: Install Booking
+        try_it_title: Pruébalo en tu sala más reservada.
+        try_it_description_html: Instala Booking, conecta un calendario y pon una sala en pantalla.<br>Los primeros %{days} días son gratis.
+        install_booking: Instalar Booking
         og_description: Smart ePaper meeting room schedule displays and conference room booking system. Show real-time calendar availability, prevent double-bookings, and book rooms with QR codes.
         faq:
           visitor_account:
@@ -3284,10 +3284,10 @@ es-ES:
       marketing:
         setup_quote: "«Creo que tardé 10 minutos en configurar todo sin mirar la docu. Fue muy fácil y no tuve ninguna complicación. Las colecciones son intuitivas y geniales»."
         code_orange_quote: "«TRMNL tiene el equilibrio justo: es lo bastante abierto para trastear y no tenemos que encargarnos de gestionarlo»."
-        talk_to_us: Talk to us
+        talk_to_us: Contáctanos
         start_free_trial: Start free trial
-        virtual_device_html: No TRMNL yet? %{link}.
-        virtual_device_link: Start with a free virtual device
+        virtual_device_html: ¿No tienes TRMNL? %{link}.
+        virtual_device_link: Empieza con un dispositivo virtual gratis
         monthly: Mensual
         yearly: Yearly
         years:
