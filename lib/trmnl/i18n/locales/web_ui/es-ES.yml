@@ -7313,23 +7313,23 @@ es-ES:
     ended:
       claim_license: "¿Ya has comprado una licencia BYOD? Reclámala con tu número de pedido."
       no_trial_device: Tu cuenta no tiene ningún dispositivo de prueba BYOD que convertir.
-      delete_account: Delete my account & data
-      delete_account_confirm: This permanently deletes your account, device, and all data, and refunds your $1. Continue?
-      description_html: Convert to a lifetime license for %{price} (your $1 trial fee is credited), or delete your account and data. Deleting, or claiming a license bought in the shop, refunds the $1.
-      pay_html: Pay %{amount}
-      title: Your BYOD free trial has ended
+      delete_account: Eliminar mi cuenta y mis datos
+      delete_account_confirm: Se eliminarán para siempre tu cuenta, el dispositivo y todos tus datos, y te devolveremos $1. ¿Continuar?
+      description_html: Pásate a una licencia de por vida por %{price} (se descuenta el $1 de la prueba) o elimina tu cuenta y tus datos. Si eliminas la cuenta o activas una licencia comprada en la tienda, te devolvemos $1.
+      pay_html: Pagar %{amount}
+      title: Tu prueba gratis de BYOD ha terminado
     convert:
       no_trial_device: Tu cuenta no tiene ningún dispositivo de prueba BYOD que convertir, así que no se te ha cobrado nada.
-      success: Welcome aboard — your BYOD license is permanent.
+      success: ¡Te damos la bienvenida! Ya tienes una licencia BYOD permanente.
     new:
-      description: A refundable $1 hold prevents spam.
-      go_to_dashboard: Go to dashboard
-      ineligible: You already have a BYOD trial or license on this account.
-      pay_and_start_html: Pay %{amount} &amp; start trial
-      payment_unavailable: Payment is temporarily unavailable. Please try again shortly.
+      description: Hacemos una retención reembolsable de $1 para evitar el spam.
+      go_to_dashboard: Ir al panel
+      ineligible: Ya tienes una prueba o licencia BYOD en esta cuenta.
+      pay_and_start_html: Pagar %{amount} &amp; empezar la prueba
+      payment_unavailable: El pago no está disponible en este momento. Vuelve a intentarlo en breve.
       title:
-        one: Try TRMNL free for %{count} day
-        other: Try TRMNL free for %{count} days
+        one: Prueba TRMNL gratis durante %{count} día
+        other: Prueba TRMNL gratis durante %{count} días
   screen_picker:
     single_palette_hint: Este dispositivo solo tiene una paleta.
     classic: Clásico
@@ -7372,13 +7372,13 @@ es-ES:
   virtual_devices:
     create:
       byod_trial_converted: Tu licencia BYOD ya está asignada al dispositivo de prueba. Se conservarán su lista de reproducción y sus ajustes.
-      byod_created: BYOD device created!
-      byod_fully_claimed: All BYOD devices for this order have already been claimed.
-      developer_edition_fully_claimed: All developer edition devices for this order have already been claimed.
-      error: Virtual device could not be created - try again or email support@trmnl.com
-      hackathon_already_created: A device has already been created for this hackathon entry.
-      hackathon_created: Hackathon device created! Check your email.
-      virtual_created: Virtual device created!
+      byod_created: ¡Dispositivo BYOD creado!
+      byod_fully_claimed: Ya se han vinculado todos los dispositivos BYOD de este pedido.
+      developer_edition_fully_claimed: Ya se han vinculado todos los dispositivos de la edición para desarrolladores de este pedido.
+      error: No se ha podido crear el dispositivo virtual. Vuelve a intentarlo o escribe a support@trmnl.com.
+      hackathon_already_created: Ya se ha creado un dispositivo para este proyecto del hackathon.
+      hackathon_created: ¡Dispositivo del hackathon creado! Revisa tu correo.
+      virtual_created: ¡Dispositivo virtual creado!
   email_unsubscribes:
     switches:
       author_digest_enabled: el resumen semanal para autores
@@ -7648,9 +7648,9 @@ es-ES:
       success: Tu suscripción a TRMNL+ ya está activa
   byod_trial_banner:
     message_html:
-      one: 'Free trial: <strong>%{count} day left</strong>'
-      other: 'Free trial: <strong>%{count} days left</strong>'
-    upgrade: Upgrade for $%{price}
+      one: "Prueba gratis: <strong>queda %{count} día</strong>"
+      other: "Prueba gratis: <strong>quedan %{count} días</strong>"
+    upgrade: Comprar por $%{price}
   code_example:
     copied: Copied
   form_section_modal:
@@ -7760,10 +7760,10 @@ es-ES:
     message: This recipe is currently degraded and not producing screens. Installed copies will not update until its author fixes it.
   registrations:
     create:
-      device_not_found: Device not found, Friendly ID should be 6 characters with no spaces.
+      device_not_found: No se ha encontrado el dispositivo. El ID amigable tiene 6 caracteres, sin espacios.
   users:
     enable_otp:
-      title: Scan the QR Code to Enable 2FA
+      title: Escanea el código QR para activar la autenticación en dos pasos (2FA)
   loading_animation:
     one_moment: One moment
     discover_queue:
@@ -7902,10 +7902,10 @@ es-ES:
   devise:
     mailer:
       reset_password_instructions:
-        greeting: Hello %{name}!
-        ignore: If you didn't request this, just ignore this email.
-        requested: Someone requested a link to change your password. You can do this through the link below.
-        unchanged: Your password won't change until you access the link above and create a new one.
+        greeting: ¡Hola, %{name}!
+        ignore: Si no lo has pedido tú, ignora este correo.
+        requested: Alguien ha solicitado un enlace para cambiar tu contraseña. Puedes cambiarla en el enlace de abajo.
+        unchanged: Tu contraseña no cambiará hasta que abras el enlace de arriba y crees otra.
   case_studies:
     read_case_study: Leer el caso práctico
     back_to_all: Back to all case studies
@@ -7932,54 +7932,54 @@ es-ES:
         download_pdf: Download PDF
   ecosystem:
     show:
-      along: Along %{line}
-      already_exists: Already exists
-      back_to_overview: Back to the overview
-      change_for: Change for %{lines}
-      community_note: Stops made by the community are maintained by people outside TRMNL. Check a repo's recent activity before you build on it.
-      developer_docs: Developer docs
-      developer_link: Are you a developer?
-      find_your_way: Find your way
-      finder_label: About to build something? Check here first.
-      finder_placeholder: my own server, a design system, a Kindle dashboard
-      heading_emphasis: on a map.
-      heading_html: Explore everything %{emphasis}
-      help_center: Help center
-      how_to_read: How to read the map
-      interchange: Interchange
-      legend_interchange_html: An <b>interchange</b> is where two ways of using TRMNL meet.
-      legend_line_html: A <b>line</b> is a way in. Pick the one that sounds like you.
-      legend_stop_html: A <b>stop</b> is something you can use today.
-      made_by_community: Made by the community
-      made_by_trmnl: Made by TRMNL
-      map_title: 'Transit-style map of the TRMNL ecosystem: one line for each way to start, with stops for products, open source projects, programs and partners.'
-      more_resources: More resources
-      network: TRMNL Network
-      network_counts: "%{lines} lines · %{stops} stops · %{interchanges} interchanges"
-      no_results_body: See what people search for and cannot find, or ask for it as a bounty.
-      no_results_label: No stop matches that
-      no_results_title: Maybe nobody built it yet
+      along: En la línea %{line}
+      already_exists: Ya existe
+      back_to_overview: Volver al mapa
+      change_for: Transbordo a %{lines}
+      community_note: Las paradas de la comunidad las mantiene gente ajena a TRMNL. Mira la actividad reciente del repositorio antes de basar tu proyecto en él.
+      developer_docs: Documentación para desarrolladores
+      developer_link: ¿Eres desarrollador?
+      find_your_way: Encuentra tu camino
+      finder_label: ¿Vas a crear algo? Mira aquí primero.
+      finder_placeholder: mi propio servidor, un sistema de diseño, un panel para Kindle
+      heading_emphasis: en un mapa.
+      heading_html: Explóralo todo %{emphasis}
+      help_center: Centro de ayuda
+      how_to_read: Cómo leer el mapa
+      interchange: Transbordo
+      legend_interchange_html: Un <b>transbordo</b> conecta dos formas de usar TRMNL.
+      legend_line_html: Una <b>línea</b> es una forma de empezar. Elige la que más vaya contigo.
+      legend_stop_html: Cada <b>parada</b> es algo que puedes usar hoy.
+      made_by_community: Hecho por la comunidad
+      made_by_trmnl: Hecho por TRMNL
+      map_title: "Mapa del ecosistema TRMNL al estilo de un plano de transporte. Cada línea es una forma de empezar y las paradas indican productos, proyectos de código abierto, programas y socios."
+      more_resources: Más recursos
+      network: Red TRMNL
+      network_counts: "%{lines} líneas · %{stops} paradas · %{interchanges} transbordos"
+      no_results_body: Mira qué busca la gente y aún no encuentra, o propón una recompensa para que alguien lo haga.
+      no_results_label: Ninguna parada coincide
+      no_results_title: Puede que aún no lo haya hecho nadie
       not_to_scale: NOT TO SCALE
-      often_built_twice: Often built twice
-      open_source: Open source
+      often_built_twice: Se suele hacer por duplicado
+      open_source: Código abierto
       options_to_consider:
-        one: "%{count} option to consider."
-        other: "%{count} options to consider."
-      overview_title: Start anywhere. No dead ends.
-      partner: Partner
-      results_title: Look here before you build
-      show_all: Show all
-      skip_building: Skip building
-      skip_building_with_text: Skip building %{text}
-      starting_points: Starting points
-      stat_devices_shipped: devices shipped
+        one: "%{count} opción que puedes probar."
+        other: "%{count} opciones que puedes probar."
+      overview_title: Empieza donde quieras. Todo conecta.
+      partner: Socio
+      results_title: Mira aquí antes de empezar
+      show_all: Ver todo
+      skip_building: Ya está hecho
+      skip_building_with_text: No tienes que crear %{text}
+      starting_points: Puntos de partida
+      stat_devices_shipped: dispositivos enviados
       stat_plugins: plugins
-      stat_ways_to_start: ways to start
+      stat_ways_to_start: formas de empezar
       stop_meaning_line_one: 1 STOP = 1 THING YOU
       stop_meaning_line_two: DON'T HAVE TO BUILD
-      title: TRMNL Ecosystem
-      zoom_in: Zoom in
-      og_description: 'Every way to use TRMNL on one map: devices, BYOD, self-hosted servers, plugins, the API, MCP, Framework, and the programs that pay creators.'
+      title: Ecosistema TRMNL
+      zoom_in: Ampliar
+      og_description: "Todas las formas de usar TRMNL en un mapa: dispositivos, BYOD, servidores propios, plugins, la API, MCP, el Framework y los programas que remuneran a los creadores."
   experts:
     expert:
       message_html: Message <strong>%{username}</strong> in TRMNL Discord
@@ -7992,43 +7992,43 @@ es-ES:
       title: TRMNL Experts
   byod_devices:
     quote:
-      attribution: "— %{author}, TRMNL owner"
+      attribution: "— %{author}, usuario de TRMNL"
     show:
-      back_to_family: "← %{family} builds"
-      colors: Colors
-      cta_license: One-time license for %{plugin_count} plugins on the screen you already own.
-      cta_title_recycled: Give your %{name} a second life
-      cta_title_still_sold: Give your %{name} a greater purpose
-      eyebrow_recycled: Old device, new purpose
-      eyebrow_still_sold: Same device, new purpose
-      how_to_set_up: How to set it up
-      intro_recycled: Don't let your %{name} become e-waste. TRMNL turns it into an always-on ePaper dashboard for your calendar, weather, news and %{plugin_count} other plugins.
-      intro_still_sold: Repurpose your device and empower it with %{plugin_count} plugins for calendar, weather, transit, and more.
-      meta_title_recycled: Give your old %{name} a second life
-      meta_title_still_sold: Teach a %{name} new tricks
-      one_time_license: One-time license. No new hardware, no subscription required.
-      photo_alt: "%{name} running TRMNL"
-      photo_alt_numbered: "%{name} running TRMNL, photo %{number}"
-      photo_reward_html: Already running it? %{link}.
-      photo_reward_link: Send us a photo and earn $25
-      resolution: Resolution
-      running_trmnl: Running TRMNL
-      saved_by_trmnl: Saved by TRMNL
-      setup_heading: How to set up your %{name}
-      show_photo_large: Show this photo large
+      back_to_family: "← Montajes con %{family}"
+      colors: Colores
+      cta_license: Licencia de pago único para usar %{plugin_count} plugins en la pantalla que ya tienes.
+      cta_title_recycled: Dale una segunda vida a tu %{name}
+      cta_title_still_sold: Sácale más partido a tu %{name}
+      eyebrow_recycled: Tu dispositivo antiguo. Un uso nuevo.
+      eyebrow_still_sold: El mismo dispositivo. Otro uso.
+      how_to_set_up: Cómo configurarlo
+      intro_recycled: No dejes que tu %{name} acabe en la basura. TRMNL lo convierte en un panel ePaper siempre encendido, con calendario, tiempo, noticias y %{plugin_count} plugins más.
+      intro_still_sold: "Dale un nuevo uso a tu dispositivo con %{plugin_count} plugins: calendario, tiempo, transporte y más."
+      meta_title_recycled: Dale una segunda vida a tu antiguo %{name}
+      meta_title_still_sold: Enséñale trucos nuevos a tu %{name}
+      one_time_license: Licencia de pago único. Sin comprar otro dispositivo ni suscribirte.
+      photo_alt: "%{name} con TRMNL"
+      photo_alt_numbered: "%{name} con TRMNL, foto %{number}"
+      photo_reward_html: ¿Ya lo tienes en marcha? %{link}.
+      photo_reward_link: Envíanos una foto y consigue $25
+      resolution: Resolución
+      running_trmnl: Con TRMNL
+      saved_by_trmnl: Rescatado por TRMNL
+      setup_heading: Cómo configurar tu %{name}
+      show_photo_large: Ampliar esta foto
       trial_note:
-        one: Try it for %{count} day, no risk
-        other: Try it for %{count} days, no risk
-      try_with_your_device: Try with your device
-      wizard_link: Use our setup wizard →
-      wizard_prompt_html: Want it one step at a time? %{link}
-      build_your_own: Build your own
-      og_description_recycled: Give your old %{name} a second life as an always-on TRMNL dashboard. Community photos, setup steps and a one-time license instead of new hardware.
-      og_description_still_sold: 'Run TRMNL on your %{name}: an always-on ePaper dashboard with %{plugin_count}+ plugins. Community photos, setup steps and a one-time license.'
+        one: Pruébalo durante %{count} día, sin riesgo
+        other: Pruébalo durante %{count} días, sin riesgo
+      try_with_your_device: Pruébalo en tu dispositivo
+      wizard_link: Abre el asistente de configuración →
+      wizard_prompt_html: ¿Prefieres ir paso a paso? %{link}
+      build_your_own: Monta el tuyo
+      og_description_recycled: Dale una segunda vida a tu antiguo %{name} con un panel TRMNL siempre encendido. Fotos de la comunidad, pasos de configuración y una licencia de pago único, sin comprar otro dispositivo.
+      og_description_still_sold: "Usa TRMNL en tu %{name}: un panel ePaper siempre encendido con %{plugin_count}+ plugins. Fotos de la comunidad, pasos de configuración y una licencia de pago único."
     siblings:
-      photo_alt: "%{name} running TRMNL"
-      see_every_device: See every device people run TRMNL on →
-      title: More %{family} builds
+      photo_alt: "%{name} con TRMNL"
+      see_every_device: Ver todos los dispositivos en los que se usa TRMNL →
+      title: Más montajes con %{family}
   content_index_page_component:
     drafts: Drafts
   order_trackers:
@@ -8464,10 +8464,10 @@ es-ES:
       tile_title: ¿No encuentras lo que buscas?
       tile_description: Pídele a trmy un plugin para %{query}
   signup:
-    find_friendly_id_html: Need this? %{link}.
-    friendly_id_example: "%{friendly_id}, ex: 2D319E"
-    go_here: Go here
-    select_time_zone: Select Time Zone
+    find_friendly_id_html: ¿Lo necesitas? %{link}.
+    friendly_id_example: "%{friendly_id}, p. ej., 2D319E"
+    go_here: Mira dónde encontrarlo
+    select_time_zone: Elige una zona horaria
   wall_shares:
     show:
       title: "%{name} en un TRMNL"

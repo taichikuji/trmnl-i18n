@@ -104,6 +104,7 @@
 - discovery.beta
 - discovery.swipe.forks_html
 - discovery.swipe.plugin
+- ecosystem.show.stat_plugins
 - local_art_submissions.new.eyebrow
 - logs.index.mashups
 - markups.form.beta
