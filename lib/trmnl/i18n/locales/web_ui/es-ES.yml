@@ -4960,7 +4960,7 @@ es-ES:
           body: En este piso hay cinco TRMNL, uno por estancia, con lo que necesitas en cada una. Desplázate para verlos.
         living:
           room: Salón
-          title: Todo a la vista. Sin scroll infinito.
+          title: Todo a la vista. Cero doomscroll.
           body: "En la mesa de centro: los titulares de la noche, lo que está sonando y el tiempo de mañana. Te enteras de un vistazo, sin quedarte enganchado al feed."
         kitchen:
           room: Cocina
