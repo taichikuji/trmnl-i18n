@@ -3375,10 +3375,10 @@ es-ES:
         demo_subject: Booking demo in the Atlanta area
         demo_opening: Hi TRMNL, I'd like a live Booking demo in the Atlanta area.
         proof_points:
-          battery: Battery-powered
-          wifi: Direct Wi-Fi, no hub
-          enterprise_wifi: Enterprise Wi-Fi (WPA2, 802.1X)
-          calendars: Google, Microsoft & iCal calendars
+          battery: Funciona con batería
+          wifi: Wi-Fi directo, sin hub
+          enterprise_wifi: Wi-Fi empresarial (WPA2, 802.1X)
+          calendars: Calendarios de Google, Microsoft e iCal
         powered_panel:
           title: Powered panel
           outlet: Needs an outlet or a Power over Ethernet run at each door
@@ -3418,8 +3418,8 @@ es-ES:
           review_description: Measure the deployment effort and user feedback, then plan the next rooms or sites.
         hero_desktop_alt: TRMNL ePaper room schedule display mounted outside an office meeting room
         hero_mobile_alt: TRMNL ePaper room schedule display and the booking screen on a phone
-        become_partner: Become a Partner
-        book_demo: Book a Live Demo
+        become_partner: Hazte partner
+        book_demo: Reserva una demo en directo
         opportunity_eyebrow: The opportunity
         offer_eyebrow: Your offer
         offer_title: What you sell, and who does what.
@@ -3491,9 +3491,9 @@ es-ES:
           general:
             title: 'Partner with TRMNL Booking: Meeting Room Displays Without Cables'
             og_description: 'For AV integrators, IT service providers and workplace dealers: battery-powered ePaper room displays that connect straight to Wi-Fi and show your customers'' Google or Microsoft room calendars.'
-            eyebrow: For AV integrators · IT service providers · Workplace dealers
-            headline: Add meeting-room scheduling without adding cables.
-            subhead: Offer your customers ePaper room displays that run on batteries, connect straight to Wi-Fi and show their existing Google or Microsoft calendars. From small offices to enterprise workplaces, show room availability without running power or Ethernet to every door.
+            eyebrow: Integradores AV · Proveedores IT · Distribuidores de equipamiento de oficina
+            headline: Añade reservas de salas sin tirar cables.
+            subhead: Ofrece a tus clientes pantallas ePaper para salas que funcionan con batería, se conectan directamente al Wi-Fi y muestran sus calendarios de Google o Microsoft. Desde oficinas pequeñas hasta grandes empresas, muestra qué salas están libres sin llevar corriente ni Ethernet a cada puerta.
             opportunity_title: Room scheduling shouldn't trigger an infrastructure project.
             opportunity_problem: A powered panel at every door can mean new electrical or network runs, work with facilities, and disruption in occupied or leased offices.
             opportunity_answer: Your customers still want an at-a-glance room schedule that matches the calendars they already use. A standard display that goes up without wiring is an easy add-on to conference-room upgrades, office moves and managed workplace services.
