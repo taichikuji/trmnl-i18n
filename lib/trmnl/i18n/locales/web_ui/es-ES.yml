@@ -1703,8 +1703,8 @@ es-ES:
         message: "«%{name}» ya no está en ninguna lista de reproducción. ¿Quieres eliminar también el plugin?"
         delete: Eliminar plugin
         keep: Conservar plugin
-      repeat_screen: Repeat screen
-      repeat_screen_hint: Show the current screen again at each wake, with fresh data, until you press the button.
+      repeat_screen: Repetir pantalla
+      repeat_screen_hint: Vuelve a mostrar la pantalla actual con datos nuevos cada vez que el dispositivo se activa, hasta que pulses el botón.
     playlist_item:
       adjust_schedule: Ajustar programación
       delete: "¿Seguro que quieres eliminar este elemento? El plugin permanecerá conectado, pero no se mostrará en tu dispositivo."
@@ -1730,7 +1730,7 @@ es-ES:
       more_options: Más opciones
       select_item: Seleccionar %{title}
       preview_item: Vista previa de %{name}
-      repeat_screen: Repeat this screen
+      repeat_screen: Repetir esta pantalla
     create:
       success: Lista actualizada
       error: Falló la actualización de la lista
@@ -1761,8 +1761,8 @@ es-ES:
       important_active: Importante activo
       stale: Desactualizado
       pending: Todavía sin generar
-      hidden_by_important: Hidden by Important
-      repeated: Repeated
+      hidden_by_important: Oculto por elementos importantes
+      repeated: En repetición
     status_description:
       error: La actualización se ha detenido tras varios fallos. Abre los ajustes para solucionarlo.
       setup: Termina de configurar este elemento antes de que pueda aparecer en el dispositivo.
@@ -1773,8 +1773,8 @@ es-ES:
       important_active: Un elemento importante ocupa este turno.
       stale: La omisión inteligente está saltándose esta pantalla porque lleva tiempo sin actualizarse.
       pending: La primera generación comenzará cuando el dispositivo vuelva a conectarse.
-      hidden_by_important: Important items are scheduled for every hour this device is awake, so this item never shows.
-      repeated: Repeat screen is on, so the device shows this screen again at each wake. Turn off Repeat screen at the top of the page to rotate again.
+      hidden_by_important: Hay elementos marcados como importantes en todas las horas en que el dispositivo está activo, así que este elemento no se muestra nunca.
+      repeated: Está activada la opción «Repetir pantalla», así que el dispositivo muestra esta pantalla cada vez que se activa. Para volver a la lista, desactiva «Repetir pantalla» en la parte superior de la página.
     schedule:
       always: Siempre
       important_title: Importante
@@ -1819,7 +1819,7 @@ es-ES:
       window_option: "%{count}h"
       render_marker: Generaciones
       asleep_window: En reposo de %{from} a %{to} (%{duration})
-      then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
+      then_switches: Después se mostrará «%{name}» desde %{day} %{time}, según un cambio de lista programado.
     action_items:
       no_plugins_available: No hay plugins disponibles
     appearance:
@@ -1841,8 +1841,8 @@ es-ES:
     presentation_options:
       device_default: Device Default
     repeat:
-      success: Your device repeats this screen from its next refresh.
-      unavailable: This screen cannot be repeated.
+      success: El dispositivo repetirá esta pantalla a partir de la próxima actualización.
+      unavailable: No se puede repetir esta pantalla.
     saved_playlists:
       button: Listas guardadas
       title: Listas de reproducción guardadas
@@ -4766,18 +4766,18 @@ es-ES:
       subject: Tu prueba de TRMNL BYOD termina mañana
       upgrade_now: Adquirir licencia
     invite_to_creator_fund:
-      body_html: good news — your published %{noun} "%{name}" just passed the install threshold that qualifies it for a revenue share from the TRMNL %{link}.
-      creator_fund: Creator Fund
-      participate: if you'd like to participate, just reply to this email.
+      body_html: "Buenas noticias: «%{name}», que publicaste como %{noun}, acaba de alcanzar el número de instalaciones necesario para recibir una parte de los ingresos del %{link} de TRMNL."
+      creator_fund: Fondo para Creadores
+      participate: Si quieres participar, solo tienes que responder a este correo.
       plugin: plugin
-      recipe: recipe
-      sign_off: thanks for building on TRMNL,
-      subject: congrats - you qualify for the TRMNL Creator Fund
+      recipe: receta
+      sign_off: Gracias por crear con TRMNL,
+      subject: "Enhorabuena: ya cumples los requisitos del Fondo para Creadores de TRMNL"
     invite_to_discord:
-      api_docs: 'Get started with all of the above in our API docs:'
-      discord: Also, click the link below to join our developer-only Discord server where you can swap code and ideas with other users.
-      subject: 'Invitation: Developer-only Discord server'
-      upgraded: Thanks for upgrading your TRMNL device to Developer edition. You just unlocked access to private plugins, third party plugins (install or create), your device's access token, and more.
+      api_docs: "Para empezar a usar estas funciones, consulta la documentación de la API:"
+      discord: También puedes usar el enlace de abajo para unirte a nuestro servidor de Discord para desarrolladores e intercambiar código e ideas con otros usuarios.
+      subject: "Invitación al servidor de Discord para desarrolladores"
+      upgraded: Gracias por actualizar tu TRMNL a la Edición para Desarrolladores. Ya tienes acceso a plugins privados, a la instalación y creación de plugins de terceros, al token de acceso de tu dispositivo y a más funciones.
     low_battery_notification:
       battery_settings: ajustes de batería del dispositivo
       body: A tu dispositivo «%{name}» le queda poca batería (%{voltage} V, %{percent} %). Cárgalo pronto.
@@ -8609,57 +8609,57 @@ es-ES:
             title: Códigos QR
             text: Lleva a tus clientes a la tienda online.
         fitness:
-          tab: Gyms and studios
-          title: Today's classes, from your calendar.
-          body: Connect Google Calendar, Outlook or an iCal feed. When you change a class in the calendar, the TV shows the change.
+          tab: Gimnasios y estudios
+          title: Las clases de hoy, directamente desde tu calendario
+          body: Conecta Google Calendar, Outlook o un calendario iCal. Si cambias una clase en el calendario, el cambio aparecerá en el televisor.
           calendars:
-            title: Your calendar
-            text: Google Calendar, Outlook, Apple Calendar and iCal.
+            title: Tu calendario
+            text: Google Calendar, Outlook, Calendario de Apple e iCal.
           after_hours:
-            title: After hours
-            text: Show your opening hours after the last class.
+            title: Después de clase
+            text: Muestra el horario de apertura después de la última clase.
           rooms:
-            title: Many rooms
-            text: Give each studio its own TV and its own calendar.
+            title: Varias salas
+            text: Asigna a cada sala su propio televisor y calendario.
         clinics:
-          tab: Clinics and waiting rooms
-          title: A calm screen for the waiting room.
-          body: Show your hours, your services and health notices. Add a notice from your phone, and the TV shows it a few minutes later.
+          tab: Clínicas y salas de espera
+          title: Información sin distracciones en la sala de espera
+          body: Muestra el horario, los servicios y los avisos sanitarios. Añade un aviso desde el móvil y aparecerá en el televisor en unos minutos.
           holidays:
-            title: Holiday hours
-            text: Show a notice on one day only.
+            title: Horarios en festivos
+            text: Muestra un aviso solo el día que elijas.
           quiet:
-            title: No sound, no ads
-            text: The screen shows your content and nothing else.
+            title: Sin sonido ni anuncios
+            text: La pantalla solo muestra tu contenido.
           locations:
-            title: Many locations
-            text: Manage the TVs of every location from one account.
+            title: Varias sedes
+            text: Gestiona los televisores de todas tus sedes desde una sola cuenta.
         offices:
-          tab: Offices and lobbies
-          title: Welcome guests, and share the plan for the day.
-          body: Show a welcome message, the local weather and the events of the day from your team calendar.
+          tab: Oficinas y recepciones
+          title: Da la bienvenida a las visitas y comparte la agenda del día
+          body: Muestra un mensaje de bienvenida, el tiempo en tu zona y los eventos del día del calendario de tu equipo.
           events:
-            title: Events of the day
-            text: From Google Calendar or Outlook.
+            title: Eventos del día
+            text: De Google Calendar u Outlook.
           weather:
-            title: Local weather
-            text: New data through the day.
+            title: El tiempo en tu zona
+            text: Los datos se actualizan a lo largo del día.
           visitors:
-            title: Visitor notes
-            text: Wi-Fi, parking and where to sign in.
+            title: Información para las visitas
+            text: Wi-Fi, aparcamiento y dónde registrarse.
         dashboards:
-          tab: Team dashboards
-          title: Put the numbers your team watches on the wall.
-          body: Show sales, orders and goals from the tools you already use. The numbers change through the day, and nobody needs to touch the TV.
+          tab: Paneles de equipo
+          title: Las cifras que sigue tu equipo, a la vista
+          body: Muestra ventas, pedidos y objetivos de las herramientas que ya usas. Las cifras se actualizan a lo largo del día sin que nadie tenga que tocar el televisor.
           sales:
-            title: Sales and orders
-            text: From Shopify, Square and Etsy.
+            title: Ventas y pedidos
+            text: De Shopify, Square y Etsy.
           pipeline:
-            title: Pipeline
-            text: From HubSpot and Salesforce.
+            title: Oportunidades de venta
+            text: De HubSpot y Salesforce.
           own_data:
-            title: Your own data
-            text: Send it with a webhook, or let TRMNL get it from your API.
+            title: Tus propios datos
+            text: Envíalos con un webhook o deja que TRMNL los obtenga de tu API.
       how_eyebrow: Cómo funciona
       how_title: Listo en unos minutos, sin escribir contraseñas en el televisor
       how_description: El proceso de vinculación es como el de la app de YouTube para televisores. No tendrás que escribir ninguna contraseña con el mando.
@@ -8674,136 +8674,136 @@ es-ES:
         choose:
           title: Elige qué quieres mostrar
           description: El televisor muestra primero un menú de ejemplo. Añade tus propios diseños y plugins desde el móvil o el portátil.
-      trial_starts: Your %{days}-day free trial starts when you add your first TV.
-      have_account: Already use TRMNL?
-      add_tv_link: Add a TV
-      content_eyebrow: Content
-      content_title: Three ways to fill a screen.
-      content_description: Use the tools you already know. TRMNL shows your content in full color, at 1080p.
+      trial_starts: La prueba gratuita de %{days} días empieza cuando añades tu primer televisor.
+      have_account: ¿Ya usas TRMNL?
+      add_tv_link: Añadir un televisor
+      content_eyebrow: Contenido
+      content_title: Tres formas de llenar una pantalla
+      content_description: Usa las herramientas que ya conoces. TRMNL muestra tu contenido a todo color y a 1080p.
       content:
         designs:
-          title: Your designs
-          description: Make a menu or a poster in Canva or Figma, and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link.
+          title: Tus diseños
+          description: Crea un menú o un cartel en Canva o Figma y guárdalo como imagen. Muéstralo desde una carpeta de Google Drive o Dropbox, o desde un enlace a la imagen.
         plugins:
-          title: "%{plugins}+ plugins"
-          description: Show calendars, the weather, sales numbers and more. Each plugin gets new data by itself.
-          link: See all plugins
+          title: "%{plugins} plugins o más"
+          description: Muestra calendarios, el tiempo, cifras de ventas y mucho más. Cada plugin actualiza sus datos por su cuenta.
+          link: Ver todos los plugins
         code:
-          title: Your own HTML
-          description: Build a private plugin with HTML and Liquid. Send it data with a webhook, or let TRMNL get it from your API.
-          link: Read the plugin guide
-      features_eyebrow: Built for business
-      features_title: Set it up once. It keeps working.
-      features_description: A TV needs no attention after setup. You make every change from the dashboard.
+          title: Tu propio HTML
+          description: Crea un plugin privado con HTML y Liquid. Envíale datos con un webhook o deja que TRMNL los obtenga de tu API.
+          link: Leer la guía de plugins
+      features_eyebrow: Para tu negocio
+      features_title: Configúralo una vez y olvídate
+      features_description: Después de configurarlo no necesitas tocar el televisor. Haz todos los cambios desde el panel de control.
       features:
         schedule:
-          title: Schedules
-          description: Show each screen on the days and at the hours you choose.
+          title: Horarios
+          description: Muestra cada pantalla los días y a las horas que elijas.
         dates:
-          title: Start and end dates
-          description: Run a holiday menu in December, and repeat it every year.
+          title: Fechas de inicio y fin
+          description: Muestra un menú especial en diciembre y vuelve a mostrarlo cada año.
         offline:
-          title: Works offline
-          description: The TV keeps its playlist. If the Wi-Fi goes down, the screen does not go blank.
+          title: Funciona sin conexión
+          description: El televisor conserva su lista de reproducción. Si falla el Wi-Fi, la pantalla no se queda en blanco.
         sync:
-          title: Updates by itself
-          description: The TV checks for changes every %{minutes} minutes. Nobody needs to touch the remote.
+          title: Se actualiza solo
+          description: El televisor comprueba si hay cambios cada %{minutes} minutos. Nadie tiene que tocar el mando.
         color:
-          title: Full HD, full color
-          description: TRMNL makes each screen at 1920 × 1080 pixels, in full color.
+          title: Full HD a todo color
+          description: TRMNL genera cada pantalla a todo color, con una resolución de 1920 × 1080 píxeles.
         fleet:
-          title: Every TV in one account
-          description: Give each TV its own name and playlist, or show the same screens on many TVs.
-      pricing_eyebrow: Pricing
-      pricing_title: "$%{price} per TV, per month."
-      pricing_description: Try it free for %{days} days. Add as many TVs as you need, and pay only for the TVs you use.
-      pricing_hardware: Use the TV you already have. If it is not a smart TV, a streaming stick with Google TV is enough.
+          title: Todos tus televisores en la misma cuenta
+          description: Ponle a cada televisor su propio nombre y lista de reproducción, o muestra las mismas pantallas en varios televisores.
+      pricing_eyebrow: Precios
+      pricing_title: "$%{price} al mes por televisor."
+      pricing_description: Pruébalo gratis durante %{days} días. Añade tantos televisores como necesites y paga solo por los que uses.
+      pricing_hardware: Usa el televisor que ya tienes. Si no es un televisor inteligente, basta con un dispositivo de streaming con Google TV.
       included:
-        trial: "%{days} days free. No card needed to start."
-        everything: Every plugin, on every TV.
-        change: Add or remove a TV at any time. We adjust the next bill.
-        cancel: Cancel at any time from your account.
-      many_tvs: More than %{tvs} TVs?
-      talk_to_us: Talk to us
+        trial: "%{days} días gratis. No necesitas una tarjeta para empezar."
+        everything: Todos los plugins en todos tus televisores.
+        change: Añade o quita televisores cuando quieras. Ajustaremos la próxima factura.
+        cancel: Cancela cuando quieras desde tu cuenta.
+      many_tvs: ¿Más de %{tvs} televisores?
+      talk_to_us: Habla con nosotros
       faq:
         devices:
-          question: Which TVs does TRMNL work with?
-          answer: TRMNL works with Google TV and Android TV, on smart TVs and on streaming sticks. If your TV has the Google Play Store, it works.
+          question: ¿Con qué televisores funciona TRMNL?
+          answer: TRMNL funciona con Google TV y Android TV, tanto en televisores inteligentes como en dispositivos de streaming. Si tu televisor tiene Google Play, es compatible.
         hardware:
-          question: Do I need to buy hardware from TRMNL?
-          answer: No. Use the TV you already have. If it is not a smart TV, connect a streaming stick with Google TV to an HDMI port.
+          question: ¿Tengo que comprar algún equipo de TRMNL?
+          answer: No. Usa el televisor que ya tienes. Si no es un televisor inteligente, conecta un dispositivo de streaming con Google TV a un puerto HDMI.
         trial:
-          question: How does the free trial work?
-          answer: Your %{trial_days}-day trial starts when you add your first TV, and you do not need a card. When the trial ends, subscribe to keep your content on the screen.
+          question: ¿Cómo funciona la prueba gratuita?
+          answer: La prueba gratuita de %{trial_days} días empieza al añadir tu primer televisor y no necesitas una tarjeta. Cuando termine, puedes suscribirte para seguir mostrando tu contenido.
         content:
-          question: How do I make the screens?
-          answer: Design a screen in Canva or Figma and save it as an image. Show it from a Google Drive or Dropbox folder, or from an image link. You can also use one of our %{plugins}+ plugins, or write your own in HTML.
+          question: ¿Cómo creo el contenido de las pantallas?
+          answer: Diseña una pantalla en Canva o Figma y guárdala como imagen. Puedes mostrarla desde una carpeta de Google Drive o Dropbox, o desde un enlace a la imagen. También puedes usar uno de los más de %{plugins} plugins disponibles o crear el tuyo en HTML.
         schedule:
-          question: Can a TV show different content at different times?
-          answer: Yes. Each playlist item can have its own days, hours and dates. For example, show a breakfast menu until 11 AM and a lunch menu after.
+          question: ¿Puede un televisor mostrar distintos contenidos según el horario?
+          answer: Sí. Puedes asignar días, horas y fechas a cada elemento de la lista de reproducción. Por ejemplo, muestra la carta de desayunos hasta las 11 de la mañana y la de comidas a partir de esa hora.
         updates:
-          question: How fast does a change get to the TV?
-          answer: The TV checks for changes every %{minutes} minutes. A new TV shows its first screen a few seconds after you add it.
+          question: ¿Cuánto tarda en verse un cambio en el televisor?
+          answer: El televisor comprueba si hay cambios cada %{minutes} minutos. Un televisor nuevo muestra su primera pantalla unos segundos después de añadirlo.
         offline:
-          question: What happens when the Wi-Fi goes down?
-          answer: The TV keeps the last playlist it downloaded and continues to show it. When the Wi-Fi comes back, the TV gets your latest changes.
+          question: ¿Qué pasa si falla la conexión Wi-Fi?
+          answer: El televisor conserva la última lista de reproducción que descargó y sigue mostrándola. Al recuperar la conexión Wi-Fi, recibe los cambios más recientes.
         many_tvs:
-          question: Can many TVs show the same content?
-          answer: Yes. Add the same plugin to the playlist of each TV. When you change it, every TV shows the change.
+          question: ¿Pueden varios televisores mostrar el mismo contenido?
+          answer: Sí. Añade el mismo plugin a la lista de reproducción de cada televisor. Cuando lo cambies, el cambio se verá en todos.
         cancel:
-          question: What happens if I cancel?
-          answer: Your TVs keep working until the end of the period you paid for. After that, they show a notice until you subscribe again. Your playlists stay in your account.
+          question: ¿Qué pasa si cancelo la suscripción?
+          answer: Tus televisores seguirán funcionando hasta que termine el periodo que ya has pagado. Después mostrarán un aviso hasta que vuelvas a suscribirte. Tus listas de reproducción seguirán en tu cuenta.
         plus:
-          question: Do I need TRMNL+?
-          answer: No. The TV subscription includes everything a TV needs. It costs $%{price} per TV per month, or $%{annual_price} per TV per year, after a %{trial_days}-day free trial.
-      try_title: Your first screen is a few minutes away.
-      try_description: Start free for %{days} days. You only need a TV and a phone.
-      booking_link: Need screens next to meeting rooms? See TRMNL Booking.
+          question: ¿Necesito TRMNL+?
+          answer: No. La suscripción para televisores incluye todo lo necesario. Después de la prueba gratuita de %{trial_days} días, cuesta $%{price} al mes por televisor o $%{annual_price} al año por televisor.
+      try_title: Tu primera pantalla estará lista en unos minutos
+      try_description: Pruébalo gratis durante %{days} días. Solo necesitas un televisor y un móvil.
+      booking_link: ¿Necesitas pantallas junto a las salas de reuniones? Descubre TRMNL Booking.
   tv_pairings:
-    sample_menu_name: Sample menu
+    sample_menu_name: Menú de ejemplo
     show:
-      title: Add a TV
-      description: 'Type the code shown on your TV. Works with smart TVs and streaming sticks: Google TV, Android TV and Fire TV.'
-      code: Code on your TV
-      code_hint: The 8 characters shown on your TV.
-      add_tv: Add TV
-      adds: 'Adds $%{unit} per %{interval}. Your new total: $%{total} per %{interval}.'
-      free_until: Free until %{date}.
+      title: Añadir un televisor
+      description: "Introduce el código que aparece en tu televisor. Compatible con televisores inteligentes y dispositivos de streaming: Google TV, Android TV y Fire TV."
+      code: Código del televisor
+      code_hint: Los 8 caracteres que aparecen en tu televisor.
+      add_tv: Añadir televisor
+      adds: "Se añaden $%{unit} por %{interval}. El nuevo total es de $%{total} por %{interval}."
+      free_until: Gratis hasta el %{date}.
     create:
-      success: Your TV is added. It shows your playlist in a few seconds.
-      invalid_code: This code is not valid. Codes change every 10 minutes, so check the code on your TV and type it again.
+      success: Se ha añadido el televisor. Tu lista de reproducción aparecerá en unos segundos.
+      invalid_code: El código no es válido. Los códigos cambian cada 10 minutos. Comprueba el que aparece en el televisor y vuelve a introducirlo.
   signage_billing:
-    active: Your TV subscription is active.
-    incomplete: The payment is not complete. Your TVs keep working until the trial ends.
-    already_subscribed: This account already has a TV subscription.
+    active: Tu suscripción para televisores está activa.
+    incomplete: El pago no se ha completado. Tus televisores seguirán funcionando hasta que termine la prueba.
+    already_subscribed: Esta cuenta ya tiene una suscripción para televisores.
     bill:
-      month: month
-      year: year
+      month: mes
+      year: año
       total_month:
-        one: 1 TV × $%{unit} = $%{total} per month
-        other: "%{count} TVs × $%{unit} = $%{total} per month"
+        one: 1 televisor × $%{unit} = $%{total} al mes
+        other: "%{count} televisores × $%{unit} = $%{total} al mes"
       total_year:
-        one: 1 TV × $%{unit} = $%{total} per year
-        other: "%{count} TVs × $%{unit} = $%{total} per year"
-      first_charge: Free until %{date}. Your first charge is on that day.
-      trial_ended: Your free trial ended on %{date}. Your TVs show a subscription notice until you subscribe.
-      next_charge: Next charge on %{date}.
-      proration_note: When you add a TV partway through a billing period, the next bill also includes a partial charge for that TV.
+        one: 1 televisor × $%{unit} = $%{total} al año
+        other: "%{count} televisores × $%{unit} = $%{total} al año"
+      first_charge: Gratis hasta el %{date}. Ese día se hará el primer cargo.
+      trial_ended: Tu prueba gratuita terminó el %{date}. Tus televisores muestran un aviso de suscripción hasta que te suscribas.
+      next_charge: "Próximo cargo: %{date}."
+      proration_note: Si añades un televisor cuando el periodo de facturación ya ha empezado, la próxima factura incluirá el importe proporcional de ese televisor.
     banner:
       trial:
-        one: 1 TV · $%{total} per month, starting %{date} when your free trial ends.
-        other: "%{count} TVs · $%{total} per month, starting %{date} when your free trial ends."
-      locked: Your TVs show a subscription notice. Subscribe to show your content again.
-      subscribe: Subscribe
+        one: 1 televisor · $%{total} al mes a partir del %{date}, cuando termine la prueba gratuita.
+        other: "%{count} televisores · $%{total} al mes a partir del %{date}, cuando termine la prueba gratuita."
+      locked: Tus televisores muestran un aviso de suscripción. Suscríbete para volver a mostrar tu contenido.
+      subscribe: Suscribirse
     show:
-      title: TV subscription
-      description: Each TV costs $%{monthly} per month, or $%{annual} per year. Add or remove a TV at any time, and we adjust the bill.
-      subscribe_monthly: Pay monthly · $%{total}
-      subscribe_annual: Pay yearly · $%{total} (save $%{saving})
-      manage: Manage billing
+      title: Suscripción para televisores
+      description: Cada televisor cuesta $%{monthly} al mes o $%{annual} al año. Puedes añadir o quitar televisores en cualquier momento y ajustaremos la factura.
+      subscribe_monthly: Pagar al mes · $%{total}
+      subscribe_annual: Pagar al año · $%{total} (ahorras $%{saving})
+      manage: Gestionar facturación
   last_seen: Last seen %{ago}
   never_checked_in: Never checked in
   saved_playlist_switches:
     create:
-      pick_days: Pick at least one day.
-      pick_dates: Pick a start and an end date.
+      pick_days: Selecciona al menos un día.
+      pick_dates: Selecciona una fecha de inicio y otra de fin.
