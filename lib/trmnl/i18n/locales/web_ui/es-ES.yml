@@ -2337,30 +2337,30 @@ es-ES:
       set_plugin_featured_image:
         forbidden: You don't have permission to set the featured image for this plugin.
     field:
-      clear_location: Clear location
-      import_selected: Import Selected
-      no_photos_selected: No photos selected yet.
-      perform: Perform
-      photos_expire_on: Google shares these photos until %{date}, then you pick again.
-      photos_expired: Google stopped sharing these photos. Pick them again to bring them back.
-      photos_selected: Photos currently selected.
-      pick_photos: Pick Photos
-      save_first: "(Save this plugin first)"
-      save_first_to_pick_photos: Save this plugin first, then pick photos.
-      save_first_to_reveal: Save this plugin first to reveal your %{field}.
-      secret_is_set: Secret is set. Leave blank to keep current value.
-      select_or_search: Select or search...
-      show_password: Show password
-      stored: 'Stored: %{value}'
-      xhr_endpoint_oauth_gap_html: This dropdown uses <code>endpoint</code>, which runs in the browser and can't send your OAuth token. To call an authenticated API, use a <code>remote:</code> block instead.
+      clear_location: Borrar ubicación
+      import_selected: Importar selección
+      no_photos_selected: Aún no has seleccionado ninguna foto.
+      perform: Ejecutar
+      photos_expire_on: Google comparte estas fotos hasta el %{date}. Después tendrás que volver a elegirlas.
+      photos_expired: Google ha dejado de compartir estas fotos. Para recuperarlas, vuelve a seleccionarlas.
+      photos_selected: Fotos seleccionadas.
+      pick_photos: Elegir fotos
+      save_first: "(Guarda primero este plugin)"
+      save_first_to_pick_photos: Guarda primero este plugin y elige las fotos después.
+      save_first_to_reveal: Guarda primero este plugin para ver tu %{field}.
+      secret_is_set: Ya hay un valor guardado. Deja el campo en blanco para conservarlo.
+      select_or_search: Seleccionar o buscar…
+      show_password: Mostrar contraseña
+      stored: "Guardado: %{value}"
+      xhr_endpoint_oauth_gap_html: Este desplegable usa <code>endpoint</code>, que se ejecuta en el navegador y no puede enviar tu token de OAuth. Para llamar a una API que requiere autenticación, usa un bloque <code>remote:</code>.
     google_photos:
       import_session:
-        no_picked_media: No picked media found for this session
+        no_picked_media: No se ha encontrado ninguna foto seleccionada en esta sesión.
     mcp_keys:
       create:
-        success: MCP key generated.
+        success: Se ha creado la clave de MCP.
       destroy:
-        success: MCP key revoked.
+        success: Se ha revocado la clave de MCP.
     missing_markup_banner:
       add_markup: Add markup
       message: No layout yet — this plugin won't display until you add markup.
@@ -2371,41 +2371,41 @@ es-ES:
       inputs_label: "%{field} inputs"
       remove_input: Remove this input
     oauth_cards:
-      authorize_with_account: Click below to authorize access with your account.
-      configuration_incomplete: OAuth Configuration Incomplete
-      configuration_incomplete_hint: Fill in Client ID, Client Secret, Authorization URL, and Token URL in the settings above to enable OAuth.
-      connection_settings: Connection Settings
-      connection_settings_hint: Required by %{provider} to connect to your specific account.
-      credentials_configured: Your OAuth credentials are configured. Click below to authorize access.
-      link_account_optional: Link account (optional)
-      link_account_optional_hint: Connect your %{plugin} account to pull data from the cloud — or skip this and push data directly using the Push URL above.
-      using_recipe_app: Using recipe's OAuth app
+      authorize_with_account: Pulsa el botón de abajo para autorizar el acceso con tu cuenta.
+      configuration_incomplete: Configuración de OAuth incompleta
+      configuration_incomplete_hint: Para activar OAuth, introduce el ID de cliente, el secreto de cliente, la URL de autorización y la URL del token en los ajustes de arriba.
+      connection_settings: Ajustes de conexión
+      connection_settings_hint: "%{provider} necesita estos datos para conectar con tu cuenta."
+      credentials_configured: Tus credenciales de OAuth ya están configuradas. Pulsa el botón de abajo para autorizar el acceso.
+      link_account_optional: Vincular cuenta (opcional)
+      link_account_optional_hint: Conecta tu cuenta de %{plugin} para obtener datos de la nube. Si prefieres omitir este paso, envía los datos directamente a la URL Push que aparece arriba.
+      using_recipe_app: Se está usando la aplicación de OAuth de la receta
     oauth_connection_status:
-      authorization_url_error: We could not build an authorization URL from these settings. Check that the Authorization URL above is a single valid URL, and that every connection config field it references has a value.
-      broken: OAuth Connection Broken
-      broken_hint: The provider is rejecting our attempts to refresh your access token, so data fetches and option dropdowns are failing. Reconnect to authorize again.
-      connect: Connect with OAuth
-      connected: OAuth Connected
-      connected_hint_html: Use <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_access_token }}</code> and <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_client_id }}</code> in your polling headers for authenticated requests.
-      disconnect: Disconnect OAuth
-      disconnect_confirm: Are you sure you want to disconnect OAuth?
-      not_connected: OAuth Not Connected
-      provider_error: 'Provider error:'
-      reconnect: Reconnect with OAuth
+      authorization_url_error: No se ha podido crear una URL de autorización con estos ajustes. Comprueba que la URL de arriba sea una única dirección válida y que todos los campos de conexión a los que hace referencia tengan un valor.
+      broken: Conexión de OAuth interrumpida
+      broken_hint: El proveedor no permite renovar el token de acceso. Por eso no se pueden obtener datos ni cargar las opciones de los desplegables. Vuelve a conectar la cuenta para autorizar el acceso.
+      connect: Conectar con OAuth
+      connected: Conectado con OAuth
+      connected_hint_html: Usa <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_access_token }}</code> y <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_client_id }}</code> en las cabeceras de sondeo para autenticar las solicitudes.
+      disconnect: Desconectar OAuth
+      disconnect_confirm: ¿Seguro que quieres desconectar OAuth?
+      not_connected: Sin conexión de OAuth
+      provider_error: "Error del proveedor:"
+      reconnect: Volver a conectar con OAuth
     oauth_provider_select_field:
-      not_working: Provider not working?
-      prompt: "-- Select Provider (or Custom) --"
-      report_broken: Report broken provider
-      request_new: Request new provider
-      search_placeholder: Search providers...
+      not_working: ¿No funciona el proveedor?
+      prompt: "-- Selecciona un proveedor o elige Personalizado --"
+      report_broken: Avisar de un problema con el proveedor
+      request_new: Solicitar un proveedor nuevo
+      search_placeholder: Buscar proveedores…
     private_plugin_oauth:
       disconnect:
-        invalid_request: Invalid request
-        success: OAuth disconnected
+        invalid_request: Solicitud no válida
+        success: Se ha desconectado OAuth
       redirect:
-        success: OAuth connected successfully!
+        success: Se ha establecido la conexión por OAuth.
     redirect:
-      authorization_failed: Authorization failed. Please try connecting again.
+      authorization_failed: Ha fallado la autorización. Vuelve a intentar conectar la cuenta.
     reset_health:
       success: Plugin health reset successfully.
     setting_field:
