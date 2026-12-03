@@ -779,7 +779,7 @@ es-ES:
       views: Visualizaciones
       watched: "%{unit} de visualización"
       subscribers: Suscriptores
-      total_views: Vistas totales
+      total_views: Visualizaciones totales
     system_screens:
       byod_error:
         title: Se necesita una licencia

@@ -161,11 +161,11 @@ es-ES:
       plus_subscription_lifetime: Tienes TRMNL+ de por vida. ¡Gracias por tu apoyo!
       delete_account: Eliminar cuenta
       delete_account_button: Eliminar mi cuenta y mis datos
-      delete_account_confirm: Se eliminará todo permanentemente y se te devolverá 1 $. ¿Continuar?
-      delete_account_hint: Elimina permanentemente tu cuenta, el dispositivo de prueba y todos los datos. Se te reembolsará la cuota de prueba de 1 $.
+      delete_account_confirm: Se eliminará todo permanentemente y se te devolverá $1. ¿Continuar?
+      delete_account_hint: Elimina permanentemente tu cuenta, el dispositivo de prueba y todos los datos. Se te reembolsará la cuota de prueba de $1.
       delete_trial_device: Eliminar dispositivo de prueba
-      delete_trial_device_confirm: Se eliminará tu dispositivo de prueba y se te devolverá 1 $. Tu cuenta y los demás dispositivos no se modificarán. ¿Continuar?
-      delete_trial_device_hint: Elimina tu dispositivo de prueba y sus datos; se te reembolsará 1 $. Tu cuenta y los demás dispositivos no se modificarán.
+      delete_trial_device_confirm: Se eliminará tu dispositivo de prueba y se te devolverá $1. Tu cuenta y los demás dispositivos no se modificarán. ¿Continuar?
+      delete_trial_device_hint: Elimina tu dispositivo de prueba y sus datos; se te reembolsará $1. Tu cuenta y los demás dispositivos no se modificarán.
       discord_after_license: Disponible después de comprar una licencia
       discord_join: Únete a nuestro servidor exclusivo para desarrolladores
       github_username: Nombre de usuario de GitHub
@@ -333,10 +333,10 @@ es-ES:
       home_assistant_hint: Un panel de Home Assistant no necesita ninguna clave. Utiliza la URL de webhook del plugin __Home Assistant Screenshot__.
     destroy:
       account_deleted: Se han eliminado tu cuenta y todos sus datos.
-      account_deleted_refunded: Se han eliminado tu cuenta y todos sus datos. Se te ha devuelto 1 $.
+      account_deleted_refunded: Se han eliminado tu cuenta y todos sus datos. Se te ha devuelto $1.
       not_eligible: Solo puedes eliminar tu cuenta sin ayuda de soporte durante una prueba BYOD. Contacta con support@trmnl.com.
       trial_device_deleted: Dispositivo de prueba eliminado.
-      trial_device_deleted_refunded: Dispositivo de prueba eliminado. Se te ha devuelto 1 $.
+      trial_device_deleted_refunded: Dispositivo de prueba eliminado. Se te ha devuelto $1.
     cli_hint: Trabaja desde la terminal con la __CLI de TRMNL__.
     revoke_api_key:
       success: Clave de API revocada.
@@ -478,7 +478,7 @@ es-ES:
       maximum_compatibility_hint: Resuelve problemas de visualización causados por ciertos chips de ePaper. Desactiva la actualización rápida. Firmware 1.6.0+ requerido.
       image_rotation: Rotación de imagen
       screen_rotation: Rotación de pantalla
-      screen_rotation_not_supported: La rotación de pantalla no está actualmente soportada en tu dispositivo.
+      screen_rotation_not_supported: Tu dispositivo aún no admite la rotación de pantalla.
       palette: Paleta de colores
       palette_hint: Selecciona la paleta de colores para las pantallas de este dispositivo. Una paleta mayor se ve mejor, pero una menor dibuja más rápido en ePaper. Los elementos de la lista pueden anular esto.
       presentation: Presentación
@@ -638,7 +638,7 @@ es-ES:
         gentle: Suave
         lively: Dinámica
       reveal_refresh: Actualización
-      reveal_refresh_hint: El modo «Fluida» muestra la transición en blanco y negro y después actualiza la pantalla una vez para recuperar los tonos de gris. El modo «Por zonas» mantiene los tonos de gris y produce un destello en cada zona al aparecer.
+      reveal_refresh_hint: La opción «Fluida» muestra la transición en blanco y negro y después actualiza la pantalla una vez para recuperar los tonos de gris. El modo «Por zonas» mantiene los tonos de gris y produce un destello en cada zona al aparecer.
       reveal_refreshes:
         smooth: Fluida
         per_region: Por zonas
@@ -808,7 +808,7 @@ es-ES:
       replaced: Tu TRMNL «%{name}» tiene una lista de reproducción nueva.
       added: Se han añadido tus recomendaciones seleccionadas a «%{name}».
       device_fallback: dispositivo
-      no_picks: Conserva al menos una recomendación antes de aplicar la selección.
+      no_picks: Elige al menos una recomendación antes de aplicar la selección.
     flashes:
       set_up_persona_first: Configura primero tu perfil de uso.
       no_active_recommendations: No hay recomendaciones activas.
@@ -1014,7 +1014,7 @@ es-ES:
       save_recommendations: Guardar recomendaciones
       newsletter_opt_in: Quiero recibir novedades
       newsletter_hint: Alrededor de 1 correo al mes con novedades de TRMNL. Nada de spam.
-      developer_note_html: Has indicado que te interesa la programación. Crea tus propios plugins para TRMNL y publícalos como %{recipes_link} para que la comunidad pueda usarlos. Si los usa, puedes ganar dinero a través del %{creator_fund_link}. Si quieres usar plugins personalizados en tu propio TRMNL, consulta la %{developer_license_link}.
+      developer_note_html: Has indicado que te dedicas al desarrollo. Crea tus propios plugins para TRMNL y publícalos como %{recipes_link} para que la comunidad pueda usarlos. Si los usa, puedes ganar dinero a través del %{creator_fund_link}. Si quieres usar plugins personalizados en tu propio TRMNL, consulta la %{developer_license_link}.
       recipes: recetas
       creator_fund: Fondo para Creadores
       developer_license: licencia para desarrolladores
@@ -1341,7 +1341,7 @@ es-ES:
         key_shift: Mayús
         key_space: Espacio
         key_tab: Tabulador
-        key_up: Up
+        key_up: Flecha arriba
         label: Etiqueta
         landscape: Horizontal
         large: Grande
@@ -1408,7 +1408,7 @@ es-ES:
         numeric_style: Estilo de los números
         object_fit: Ajuste de imagen
         'off': "Desactivado"
-        'on': 'On'
+        'on': "Activado"
         on_background: Sobre el fondo
         on_black: Sobre negro
         on_dark: Sobre fondo oscuro
@@ -1835,7 +1835,7 @@ es-ES:
         theme: Tema actualizado
     mashup_grid_editor_modal:
       continue: Continuar
-      instructions: Haz clic en una esquina y luego en la opuesta para combinar todas las celdas del rectángulo. Por ejemplo, elige la esquina superior izquierda y luego la inferior derecha en una cuadrícula de 2×2. Para separar una celda combinada, haz clic dos veces en ella.
+      instructions: Haz clic en una esquina y luego en la opuesta para combinar todas las celdas del rectángulo. Por ejemplo, elige la esquina superior izquierda y luego la inferior derecha para crear un bloque de 2×2. Para separar una celda combinada, haz clic dos veces en ella.
       reset: Restablecer
       title: Diseñar una cuadrícula de 3×3
     presentation_options:
@@ -2003,7 +2003,7 @@ es-ES:
     install_device_label: Añadir a
   plugin_settings:
     copy_are_you_sure: "¿Estás seguro de que quieres copiar este plugin?"
-    delete_are_you_sure: "¿Estás seguro de que quieres eliminar este plugin?"
+    delete_are_you_sure: "¿Seguro que quieres eliminar esta configuración del plugin?"
     delete: Esto borrará completamente la configuración del plugin. Para ocultar este plugin de tu dispositivo, elimínalo de tu lista de reproducción.
     no_matches_found: No hay plugins que coincidan con los filtros.
     not_supported: No compatible con el dispositivo actual
@@ -2139,7 +2139,7 @@ es-ES:
       plugin_not_found: No se ha encontrado el plugin.
     destroy:
       success: Plugin eliminado
-    handle_canceled_consent: Consentimiento cancelado, por favor inténtelo de nuevo
+    handle_canceled_consent: Se ha cancelado el consentimiento. Vuelve a intentarlo.
     update:
       success: Configuración del plugin actualizada con éxito
       required_fields_missing: Rellena %{fields} para terminar de configurar este plugin.
@@ -2362,8 +2362,8 @@ es-ES:
       destroy:
         success: Se ha revocado la clave de MCP.
     missing_markup_banner:
-      add_markup: Añadir markup
-      message: Aún no hay diseño. El plugin no se mostrará hasta que añadas el markup.
+      add_markup: Añadir código de marcado
+      message: Aún no hay diseño. El plugin no se mostrará hasta que añadas el código de marcado.
     multi_string_field:
       add_another: Añadir otro
       add_another_label: Añadir otro valor a %{field}
@@ -2444,10 +2444,10 @@ es-ES:
           other: Se han aplicado los cambios de la receta a %{count} archivos.
       files:
         markup_full: Pantalla completa
-        markup_half_horizontal: Mitad horizontal
-        markup_half_vertical: Mitad vertical
+        markup_half_horizontal: Media horizontal
+        markup_half_vertical: Media vertical
         markup_quadrant: Cuadrante
-        markup_shared: Markup compartido
+        markup_shared: Código de marcado compartido
         transform_js: Script de transformación
         tidbyt_canvas: Lienzo de Tidbyt
         vestaboard_canvas: Lienzo de Vestaboard
@@ -3088,8 +3088,8 @@ es-ES:
         locked: Configura la facturación para mantener tus recursos en pantalla.
         past_due: El último pago ha fallado. Actualiza tu tarjeta para evitar interrupciones.
         grace:
-          one: Reservas será de pago a partir del %{date}. Tu %{count} recurso costará %{total} al mes.
-          other: Reservas será de pago a partir del %{date}. Tus %{count} recursos costarán %{total} al mes.
+          one: Booking será de pago a partir del %{date}. Tu %{count} recurso costará %{total} al mes.
+          other: Booking será de pago a partir del %{date}. Tus %{count} recursos costarán %{total} al mes.
         manage_calendars: Gestionar calendarios
         annual_html: Anual &mdash; $%{price}/recurso<br>(2 meses gratis)
         interval: Periodo de facturación
@@ -3131,7 +3131,7 @@ es-ES:
           joan: Joan frente a TRMNL
           robin: Robin frente a TRMNL
           envoy: Envoy frente a TRMNL
-          tablets: Tabletas frente a TRMNL
+          tablets: Tablets frente a TRMNL
         features:
           room_status: El estado de cada sala se actualiza al empezar o terminar una reunión
           walk_up_booking: Reserva al llegar con un código QR, desde cualquier móvil
@@ -3194,7 +3194,7 @@ es-ES:
         works_with: Compatible con
         management_eyebrow: Gestión de salas de reuniones
         management_title: Pantallas ePaper discretas para los espacios de trabajo de hoy.
-        management_description: Para mostrar el horario de una sala se suelen usar tabletas encendidas todo el día, con cables por medio, recargas constantes y suscripciones caras. TRMNL ofrece una alternativa sencilla y de bajo consumo para gestionar espacios de trabajo.
+        management_description: Para mostrar el horario de una sala se suelen usar tablets encendidas todo el día, con cables por medio, recargas constantes y suscripciones caras. TRMNL ofrece una alternativa sencilla y de bajo consumo para gestionar espacios de trabajo.
         wireless_title: Instalación sin cables
         wireless_description: Coloca la pantalla directamente en un cristal, en la puerta de la sala o en una pared de pladur, sin taladrar ni tender cableado PoE. La batería dura meses entre cargas.
         glare_title: Sin reflejos. Visibilidad de 180°.
@@ -3401,7 +3401,7 @@ es-ES:
           display_description: La pantalla descarga la imagen a través de la red del cliente.
         pilot_steps:
           discover_title: Definir el piloto
-          discover_description: Acordad con qué cliente haréis el piloto, para qué usaréis las cinco a diez salas, cuál será tu papel, qué necesita la red y cómo mediréis el éxito.
+          discover_description: Acuerda con qué cliente harás el piloto, para qué usarás entre cinco y diez salas, cuál será tu papel, qué necesita la red y cómo medirás el éxito.
           authorize_title: Autorizar
           authorize_description: El equipo IT del cliente aprueba el acceso al Wi-Fi de empresa y la conexión al calendario.
           provision_title: Configurar
@@ -3561,7 +3561,7 @@ es-ES:
           joan_device:
             title: ¿Ya tienes una pantalla Joan?
             description: Te explicamos cómo usar TRMNL de forma nativa en tu pantalla Joan o, si nos mandas una foto de los dispositivos Joan que hayas retirado, te damos un año gratis para un recurso.
-            call_to_action: Pedir un año gratis
+            call_to_action: Pedir un año gratis para un recurso
             files_label: Fotos de TRMNL ganándole la partida a Joan
             submit_label: Subir fotos
             thanks: Revisaremos tus fotos y te añadiremos un año gratis para un recurso.
@@ -4716,7 +4716,7 @@ es-ES:
       greeting: 'Hola, %{name}:'
       greeting_without_name: 'Hola:'
       byod_license: No se ha procesado el pago bancario de tu licencia BYOD, así que tu dispositivo ha vuelto al periodo de prueba.
-      byod_trial: No se ha procesado el pago bancario de 1 $ de tu prueba BYOD, así que hemos terminado la prueba.
+      byod_trial: No se ha procesado el pago bancario de $1 de tu prueba BYOD, así que hemos terminado la prueba.
       developer_edition: No se ha procesado el pago bancario de la Edición para Desarrolladores, así que la hemos desactivado en tu dispositivo.
       plus: No se ha procesado el pago bancario de TRMNL+, así que lo hemos desactivado.
       pay_again: Puedes volver a pagar con tarjeta o con otra cuenta aquí.
@@ -4744,11 +4744,11 @@ es-ES:
       subject: Al equipo de TRMNL le encantaría conocer tu opinión
       thanks: Gracias por comprar una licencia BYOD. Esperamos que el montaje de tu dispositivo vaya bien.
     byod_trial_expired:
-      body: "Tu prueba gratuita de TRMNL BYOD ha terminado y tu dispositivo está en pausa. Para reactivarlo, adquiere una licencia de por vida. También puedes eliminar tu cuenta y tus datos: al hacerlo, se te devolverá 1 $."
+      body: "Tu prueba gratuita de TRMNL BYOD ha terminado y tu dispositivo está en pausa. Para reactivarlo, adquiere una licencia de por vida. También puedes eliminar tu cuenta y tus datos: al hacerlo, se te devolverá $1."
       subject: Tu prueba de TRMNL BYOD ha terminado
       upgrade_or_delete: Adquirir licencia o eliminar cuenta
     byod_trial_reminder:
-      body: Tu prueba gratuita de TRMNL BYOD termina en aproximadamente un día. Adquiere una licencia de por vida para que tu dispositivo siga funcionando. El importe de la prueba (1 $) se descontará del precio de la licencia ($%{price}).
+      body: Tu prueba gratuita de TRMNL BYOD termina en aproximadamente un día. Adquiere una licencia de por vida para que tu dispositivo siga funcionando. El importe de la prueba ($1) se descontará del precio de la licencia ($%{price}).
       subject: Tu prueba de TRMNL BYOD termina mañana
       upgrade_now: Adquirir licencia
     invite_to_creator_fund:
@@ -7637,7 +7637,7 @@ es-ES:
     message_html:
       one: "Prueba gratis: <strong>queda %{count} día</strong>"
       other: "Prueba gratis: <strong>quedan %{count} días</strong>"
-    upgrade: Comprar por $%{price}
+    upgrade: Adquirir licencia por $%{price}
   code_example:
     copied: Copiado
   form_section_modal:
@@ -7946,7 +7946,7 @@ es-ES:
       no_results_body: Mira qué busca la gente y aún no encuentra, o propón una recompensa para que alguien lo haga.
       no_results_label: Ninguna parada coincide
       no_results_title: Puede que aún no lo haya hecho nadie
-      not_to_scale: NOT TO SCALE
+      not_to_scale: NO ESTÁ A ESCALA
       often_built_twice: Se suele hacer por duplicado
       open_source: Código abierto
       options_to_consider:
@@ -7962,8 +7962,8 @@ es-ES:
       stat_devices_shipped: dispositivos enviados
       stat_plugins: plugins
       stat_ways_to_start: formas de empezar
-      stop_meaning_line_one: 1 STOP = 1 THING YOU
-      stop_meaning_line_two: DON'T HAVE TO BUILD
+      stop_meaning_line_one: 1 PARADA = 1 COSA
+      stop_meaning_line_two: QUE TE AHORRAS CREAR
       title: Ecosistema TRMNL
       zoom_in: Ampliar
       og_description: "Todas las formas de usar TRMNL en un mapa: dispositivos, BYOD, servidores propios, plugins, la API, MCP, el Framework y los programas que remuneran a los creadores."
