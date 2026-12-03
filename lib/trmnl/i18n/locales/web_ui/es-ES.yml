@@ -3326,11 +3326,11 @@ es-ES:
           one: "%{count} sala durante 3 años, con un TRMNL OG en cada puerta"
           other: "%{count} salas durante 3 años, con un TRMNL OG en cada puerta"
         example_breakdown: "%{hardware} de hardware + %{subscription} de suscripción"
-        self_service_eyebrow: DIY Friendly
-        self_service_title: Teams set it up themselves.
-        self_service_description: No rollout project and no consultants. Connect a calendar, and the room is on a screen.
+        self_service_eyebrow: Instalación sencilla
+        self_service_title: Cada equipo lo configura por su cuenta.
+        self_service_description: Sin proyectos de implantación ni consultores. Conecta un calendario y pon la sala en pantalla.
         setup_quote_author: Cliente de Booking
-        read_case_study: Read the case study
+        read_case_study: Leer el caso práctico
         try_it_title: In a few minutes, everyone knows which room is free.
         try_it_description_html: Connect your calendar and put a room on a screen.<br>The first %{days} days are free, with no contract.
         try_it_footnote: Your price never goes up. Cancel at any time.
