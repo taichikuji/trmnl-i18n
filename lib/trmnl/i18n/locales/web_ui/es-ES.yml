@@ -3361,19 +3361,13 @@ es-ES:
             question: ¿Necesito un dispositivo TRMNL?
             answer: No. Booking también funciona en tablets, TVs y cualquier pantalla con navegador. Si quieres una pantalla ePaper de TRMNL, solo la pagas una vez.
       partners:
-        partner_type: 'Partner type: %{type}'
-        partner_type_prompt: 'Partner type (AV integrator, MSP, furniture dealer, other):'
-        contact_prompt: |-
-          %{opening}
-
-          Business name:
-          %{partner_type}
-          Region:
-          What kind of customers do you serve?
-        partnership_subject: Booking partnership
-        partnership_opening: Hi TRMNL, I'd like to talk about becoming a Booking partner.
-        demo_subject: Booking demo in the Atlanta area
-        demo_opening: Hi TRMNL, I'd like a live Booking demo in the Atlanta area.
+        partner_type: "Tipo de partner: %{type}"
+        partner_type_prompt: "Tipo de partner (integrador AV, MSP, distribuidor de mobiliario u otro):"
+        contact_prompt: "%{opening}\n\nNombre de la empresa:\n%{partner_type}\nZona:\n¿Con qué tipo de clientes trabajas?"
+        partnership_subject: Colaboración con Booking
+        partnership_opening: "Hola, TRMNL:\n\nMe gustaría hablar sobre cómo hacerme partner de Booking."
+        demo_subject: Demo de Booking en la zona de Atlanta
+        demo_opening: "Hola, TRMNL:\n\nMe gustaría ver una demo de Booking en directo en la zona de Atlanta."
         proof_points:
           battery: Funciona con batería
           wifi: Wi-Fi directo, sin hub
@@ -3406,16 +3400,16 @@ es-ES:
           display_title: Pantalla conectada por Wi-Fi
           display_description: La pantalla descarga la imagen a través de la red del cliente.
         pilot_steps:
-          discover_title: Discover
-          discover_description: Agree on the customer, a five-to-ten-room use case, your role, the network needs and what success looks like.
-          authorize_title: Authorize
-          authorize_description: Customer IT approves enterprise Wi-Fi access and the calendar connection.
-          provision_title: Provision
-          provision_description: Assign each display to its room calendar, and record the inventory and owner.
-          mount_title: Mount & test
-          mount_description: Confirm screen updates, Wi-Fi connection, schedule accuracy and who looks after what.
-          review_title: Review & scale
-          review_description: Measure the deployment effort and user feedback, then plan the next rooms or sites.
+          discover_title: Definir el piloto
+          discover_description: Acordad con qué cliente haréis el piloto, para qué usaréis las cinco a diez salas, cuál será tu papel, qué necesita la red y cómo mediréis el éxito.
+          authorize_title: Autorizar
+          authorize_description: El equipo IT del cliente aprueba el acceso al Wi-Fi de empresa y la conexión al calendario.
+          provision_title: Configurar
+          provision_description: Asigna a cada pantalla el calendario de su sala y apunta en el inventario quién se encarga de ella.
+          mount_title: Montar y probar
+          mount_description: Comprueba que las pantallas se actualizan, que el Wi-Fi funciona y que el horario es correcto. Aclara quién se encarga de cada cosa.
+          review_title: Revisar y ampliar
+          review_description: Evalúa el esfuerzo de instalación y recoge opiniones de los usuarios. Después, planifica qué salas o sedes incorporar.
         hero_desktop_alt: TRMNL ePaper room schedule display mounted outside an office meeting room
         hero_mobile_alt: TRMNL ePaper room schedule display and the booking screen on a phone
         become_partner: Hazte partner
@@ -3423,7 +3417,7 @@ es-ES:
         opportunity_eyebrow: La oportunidad
         offer_eyebrow: Your offer
         offer_title: What you sell, and who does what.
-        public_pricing: See public Booking pricing
+        public_pricing: Ver los precios de Booking
         bundle: Bundle
         who_does_what: Who does what
         audiences_eyebrow: Para quién es
@@ -3442,51 +3436,51 @@ es-ES:
         product_title: Fácil de montar. Pensado para equipos IT.
         product_description: Una pantalla por sala, sin hub. El equipo IT del cliente sigue controlando el acceso al calendario y a la red.
         customer_it_approves: Lo aprueba el equipo IT del cliente.
-        pilot_eyebrow: How a pilot works
-        pilot_title: Start with five to ten rooms.
-        pilot_description: A first customer pilot proves the deployment, the network fit and the support model before you scale.
-        request_demo_kit: Request a Partner Demo Kit
-        demo_kit_subject: Booking partner demo kit
-        demo_kit_opening: Hi TRMNL, I'd like to request a Booking partner demo kit.
-        models_eyebrow: Partner models
-        models_title: Fit the partnership to your business.
-        models_description: We set program terms with each partner.
-        contact_title: Let's add a room-scheduling option to your next project.
-        contact_description: We're building relationships with a select group of Atlanta-area AV, IT and workplace partners. Tell us about the customers and projects you serve, and we'll discuss a live demonstration and a practical first pilot.
-        talk_partnership: Talk About Partnership
-        schedule_demo: Schedule an Atlanta Demo
-        resources_label: Partner resources
+        pilot_eyebrow: Cómo funciona el piloto
+        pilot_title: Empieza con cinco a diez salas.
+        pilot_description: Haz un piloto con un cliente para comprobar la instalación, la conexión a su red y cómo daréis soporte antes de ampliar.
+        request_demo_kit: Pedir un kit de demo
+        demo_kit_subject: Kit de demo para partners de Booking
+        demo_kit_opening: "Hola, TRMNL:\n\nMe gustaría pedir un kit de demo para partners de Booking."
+        models_eyebrow: Modalidades de colaboración
+        models_title: Una colaboración a la medida de tu negocio.
+        models_description: Acordamos las condiciones del programa con cada partner.
+        contact_title: Añadamos reservas de salas a tu próximo proyecto.
+        contact_description: Estamos contactando con un grupo reducido de partners de AV, IT y equipamiento de oficina en la zona de Atlanta. Cuéntanos con qué clientes y proyectos trabajas y hablamos de una demo en directo y de cómo montar un primer piloto.
+        talk_partnership: Hablemos de colaborar
+        schedule_demo: Reservar una demo en Atlanta
+        resources_label: Recursos para partners
         all_partner_types: All partner types
-        product_overview: Product overview
-        technical_overview: Technical overview
-        contact: Contact
-        privacy_notice: Privacy notice
+        product_overview: Resumen del producto
+        technical_overview: Resumen técnico
+        contact: Contacto
+        privacy_notice: Aviso de privacidad
         faq:
           enterprise_wifi:
-            question: Will it work on enterprise Wi-Fi?
-            answer: TRMNL OG, and TRMNL X on 2.4 GHz, join WPA2-Enterprise (802.1X) networks. Check the EAP method, certificate needs and network policy with the customer's IT team before you deploy.
+            question: ¿Funciona con el Wi-Fi de empresa?
+            answer: TRMNL OG y TRMNL X (este último en 2,4 GHz) se conectan a redes WPA2-Enterprise (802.1X). Antes de instalar las pantallas, confirma con el equipo IT del cliente el método EAP, los certificados que hacen falta y la política de red.
           gateway:
-            question: Is a local gateway required?
-            answer: No. Each display connects straight to the Wi-Fi network. There is no hub or bridge to install.
+            question: ¿Hace falta una pasarela local?
+            answer: No. Cada pantalla se conecta directamente al Wi-Fi. No hay que instalar ningún hub ni puente.
           permissions:
-            question: Who sets up calendar and network access?
-            answer: The customer's IT administrator approves the calendar connection and the Wi-Fi access. The partner and the customer agree on who does each step for each project.
+            question: ¿Quién configura el acceso al calendario y a la red?
+            answer: El administrador IT del cliente autoriza la conexión al calendario y el acceso al Wi-Fi. El partner y el cliente acuerdan quién se encarga de cada paso del proyecto.
           battery:
-            question: How long does the battery last?
-            answer: 4 to 8 months per charge at the default 15-minute refresh. Faster refresh uses more battery, so a display next to a busy room can stay plugged in over USB-C.
+            question: ¿Cuánto dura la batería?
+            answer: De 4 a 8 meses por carga si se actualiza cada 15 minutos (ajuste predeterminado). Si se actualiza más a menudo, consume más batería. En una sala con mucho uso, puedes dejar la pantalla enchufada por USB-C.
           dealer:
-            question: Can an office furniture dealer sell it?
-            answer: Yes, as a referral or with assisted resale, where a qualified technician does the IT setup. We agree on terms and onboarding with each partner.
+            question: ¿Puede venderlo un distribuidor de mobiliario de oficina?
+            answer: Sí. Puede recomendar Booking o revenderlo con ayuda de un técnico cualificado que se encargue de la configuración IT. Acordamos las condiciones y la puesta en marcha con cada partner.
           mdm:
-            question: Do TRMNL displays need MDM?
-            answer: No. A TRMNL runs only TRMNL firmware. It pulls its screen from our server and cannot be accessed remotely. You manage it from the TRMNL dashboard.
+            question: ¿Las pantallas TRMNL necesitan MDM?
+            answer: No. Un TRMNL solo ejecuta firmware de TRMNL. Descarga la imagen de nuestro servidor y no admite acceso remoto. Lo gestionas desde el panel de TRMNL.
           mounting:
-            question: How does the display mount?
-            answer: It hangs from its hook recess, with no cable to the door.
+            question: ¿Cómo se monta la pantalla?
+            answer: Se cuelga del anclaje trasero, sin llevar cables a la puerta.
         pages:
           general:
-            title: 'Partner with TRMNL Booking: Meeting Room Displays Without Cables'
-            og_description: 'For AV integrators, IT service providers and workplace dealers: battery-powered ePaper room displays that connect straight to Wi-Fi and show your customers'' Google or Microsoft room calendars.'
+            title: "Hazte partner de TRMNL Booking: pantallas para salas sin cables"
+            og_description: "Para integradores AV, proveedores IT y distribuidores de equipamiento de oficina: pantallas ePaper con batería que se conectan directamente al Wi-Fi y muestran los calendarios de sala de Google o Microsoft de tus clientes."
             eyebrow: Integradores AV · Proveedores IT · Distribuidores de equipamiento de oficina
             headline: Añade reservas de salas sin tirar cables.
             subhead: Ofrece a tus clientes pantallas ePaper para salas que funcionan con batería, se conectan directamente al Wi-Fi y muestran sus calendarios de Google o Microsoft. Desde oficinas pequeñas hasta grandes empresas, muestra qué salas están libres sin llevar corriente ni Ethernet a cada puerta.
@@ -3507,8 +3501,8 @@ es-ES:
             outcome: Completa más proyectos de salas con un sistema de reservas que apenas requiere infraestructura, sobre todo en reformas y en salas con cristaleras o paredes ya acabadas.
             bundle: Equipos AV, pantallas de reservas, instalación y soporte de primer nivel.
             roles: Tú instalas y pones en marcha el sistema. El equipo IT del cliente aprueba el acceso a la red y al calendario. Nosotros atendemos las incidencias que nos derivas.
-            model_title: Resell & install
-            model_description: You quote the hardware and project services. We support the product and its integrations.
+            model_title: Reventa e instalación
+            model_description: Tú presupuestas los equipos y los servicios del proyecto. Nosotros damos soporte al producto y sus integraciones.
           services:
             name: MSP y proveedores IT
             partner_type: MSP / IT service provider
@@ -3523,8 +3517,8 @@ es-ES:
             outcome: Suma un producto físico a tus servicios gestionados de Wi-Fi y calendarios.
             bundle: Pantallas, conexión a la red, configuración de calendarios y soporte gestionado opcional.
             roles: Tú te encargas de dar de alta los dispositivos y del soporte de nivel 1. Nosotros damos soporte de nivel 2 y 3.
-            model_title: Managed-service bundle
-            model_description: You combine display deployment with a service or support agreement.
+            model_title: Paquete de servicios gestionados
+            model_description: Combinas la instalación de las pantallas con un contrato de servicio o de soporte.
           workspace:
             name: Distribuidores de mobiliario y equipamiento
             partner_type: Furniture / workplace dealer
@@ -3539,8 +3533,8 @@ es-ES:
             outcome: Haz que las salas que amueblas o renuevas sean más fáciles de usar, sin gestionar el cableado.
             bundle: Mobiliario para salas, pantallas, montaje y traspaso al equipo IT.
             roles: Tú vendes y montas las pantallas. El equipo IT del cliente, un MSP o nosotros nos ocupamos de la configuración.
-            model_title: Referral & specification
-            model_description: You introduce Booking, and optionally supply mounting and installation labor. Technical setup is handled separately.
+            model_title: Recomendación y prescripción
+            model_description: Presentas Booking al cliente y, si quieres, te encargas del montaje y la instalación. La configuración técnica va aparte.
       trade_ins:
         eyebrow: Trade-in offers
         title: Make the switch & we’ll sweeten the deal.
