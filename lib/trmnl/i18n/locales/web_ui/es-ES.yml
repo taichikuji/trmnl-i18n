@@ -6104,141 +6104,136 @@ es-ES:
       og_title: Plataforma de desarrollo para ePaper
     font_family:
       colophon:
-        body: We hope this piece of the puzzle helps you evolve ambient technology. It's free to use in anything, commercial projects included. Take what we've built and help us grow the ecosystem together
-        commissioned_by: Commissioned by
-        designed_by: Designed by
-        footer_left: Thank you for taking the time to look closely ♡
-        formats: Formats
-        sizes: Sizes
-        title: Colophon
-        weights: Weights
-        weights_value: Regular (400) / Bold (700)
-        year: Year
+        body: Esperamos que esta pieza del puzle te ayude a hacer avanzar la tecnología ambiental. Puedes usarla gratis en cualquier proyecto, también comercial. Parte de lo que hemos creado y ayúdanos a ampliar el ecosistema.
+        commissioned_by: Por encargo de
+        designed_by: Diseñada por
+        footer_left: Gracias por pararte a mirar de cerca ♡
+        formats: Formatos
+        sizes: Tamaños
+        title: Colofón
+        weights: Pesos
+        weights_value: Regular (400) / Negrita (700)
+        year: Año
       cover:
-        download: Download
-        download_description: Download every cut in one archive
-        download_zip: Download ZIP
-        embed: Embed
-        embed_description: Reference the hosted WOFF2 files from CSS
-        font_family_cuts: Font Family Cuts
-        font_family_details: Font Family Details
-        headline: |-
-          A modern
-          font family
-          designed
-          for ePaper
-          displays
-        how_to_use: How to Use
-        native_size: "%{size}px native"
-        presents: TRMNL Presents
-        set_in_trmnl: This entire web page is set in the TRMNL font family
-        sizes: Sizes
-        table_of_contents: Table of Contents
+        download: Descargar
+        download_description: Descarga todas las variantes en un solo archivo
+        download_zip: Descargar ZIP
+        embed: Insertar
+        embed_description: Enlaza los archivos WOFF2 alojados desde tu CSS
+        font_family_cuts: Variantes tipográficas
+        font_family_details: Detalles de la familia tipográfica
+        headline: "Una familia\ntipográfica\nmoderna\npara pantallas\nePaper"
+        how_to_use: Cómo usarla
+        native_size: "%{size} px nativos"
+        presents: TRMNL presenta
+        set_in_trmnl: Toda esta página está compuesta con la familia tipográfica TRMNL
+        sizes: Tamaños
+        table_of_contents: Índice
         toc:
-          applied_specimens: Applied Specimens
-          atl_airport_identity: ATL Airport Identity
-          atl_departures: ATL Departures
-          atl_flight_timetable: ATL Flight Timetable
-          colophon: Colophon
-          cuts_in_tandem: Cuts in Tandem
-          font_architecture: Font Architecture
-          font_features: Font Features
-          font_tryout: Font Tryout
-          glyph_tables: Glyph Tables
-          icons_and_symbols: Icons and Symbols
-          intro: Intro
-          s_charlottenburg_timetable: S Charlottenburg Timetable
-          ss01_narrow_uppercase_rounds: SS01 / Narrow Uppercase Rounds
-          technical_specimens: Technical Specimens
-          trmnl_cuts: TRMNL Cuts
-          weight_overlay: Weight Overlay
-        use: Use
-        use_value: ePaper interfaces
-        weights: Weights
-        weights_value: Regular / Bold
-        zip_contents: The ZIP contains all three TRMNL families in Regular and Bold
+          applied_specimens: Ejemplos de uso
+          atl_airport_identity: Identidad del aeropuerto ATL
+          atl_departures: Salidas de ATL
+          atl_flight_timetable: Horarios de vuelos en ATL
+          colophon: Colofón
+          cuts_in_tandem: Variantes en combinación
+          font_architecture: Estructura de la tipografía
+          font_features: Funciones tipográficas
+          font_tryout: Prueba la tipografía
+          glyph_tables: Tablas de glifos
+          icons_and_symbols: Iconos y símbolos
+          intro: Introducción
+          s_charlottenburg_timetable: Horarios de S Charlottenburg
+          ss01_narrow_uppercase_rounds: SS01 / Mayúsculas redondas estrechas
+          technical_specimens: Muestras técnicas
+          trmnl_cuts: Variantes de TRMNL
+          weight_overlay: Pesos superpuestos
+        use: Uso
+        use_value: Interfaces ePaper
+        weights: Pesos
+        weights_value: Regular / Negrita
+        zip_contents: El ZIP incluye las tres familias TRMNL en regular y negrita
       feature_architecture:
-        bold: Bold
+        bold: Negrita
         features:
           fractions:
-            copy: Fraction, numerator, and denominator OpenType features are supported
-            label: Fractions
+            copy: Admite las funciones OpenType de fracciones, numeradores y denominadores
+            label: Fracciones
           glyph_inventory:
-            copy: Each font file includes 856 glyphs. Three sizes across two cuts total 5,136 glyphs
-            label: Glyph Inventory
+            copy: Cada archivo contiene 856 glifos. Tres tamaños en dos variantes suman 5.136 glifos
+            label: Repertorio de glifos
           grid_fit:
-            copy: Every stroke lands on integer cells. No blur, no half-pixels, no softened edges
-            label: Grid Fit
+            copy: Cada trazo encaja en la cuadrícula de píxeles. Sin desenfoque, medios píxeles ni bordes suavizados
+            label: Ajuste a la cuadrícula
           icon_set:
-            copy: Special symbols are available for dashboard and status interfaces
-            label: Icon Set
+            copy: Símbolos especiales para paneles e indicadores de estado
+            label: Juego de iconos
           narrow_rounds:
-            copy: SS01 provides an option for visually denser information rendering
-            label: Narrow Rounds
+            copy: SS01 permite mostrar más información en el mismo espacio
+            label: Letras redondas estrechas
           rendering_model:
-            copy: The family is drawn for ePaper, where each pixel is either on or off
-            label: Rendering Model
+            copy: La familia está diseñada para ePaper, donde cada píxel está encendido o apagado
+            label: Modelo de renderizado
           size_system:
-            copy: Three sizes support common content across captions, body text, and display use
-            label: Size System
+            copy: Tres tamaños para pies de foto, cuerpo de texto y titulares
+            label: Sistema de tamaños
           weight_axis:
-            copy: All three sizes are available in Regular and Bold cuts
-            label: Weight Axis
-        footer_left: Feature tags / native sizes / integer rendering
-        footer_right: Dark grid
-        glyphs: glyphs
-        no_antialiasing: No Antialiasing
-        pixel_perfect: Pixel Perfect
+            copy: Los tres tamaños están disponibles en regular y negrita
+            label: Eje de peso
+        footer_left: Etiquetas de funciones / tamaños nativos / renderizado en píxeles enteros
+        footer_right: Cuadrícula oscura
+        glyphs: glifos
+        no_antialiasing: Sin suavizado
+        pixel_perfect: Ajuste al píxel
         regular: Regular
-        title: Font Features
+        title: Funciones tipográficas
       font_cuts:
-        bold: Bold
-        bold_3x: 3x Bold
-        description: 12 / 16 / 21 Native Pixels / Regular + Bold
-        footer_left: Each family is shown at native size and at 3x specimen scale
-        native_size: "%{size}px Native"
+        bold: Negrita
+        bold_3x: Negrita a 3x
+        description: 12 / 16 / 21 píxeles nativos / Regular y negrita
+        footer_left: Cada familia se muestra a tamaño nativo y a escala 3x
+        native_size: "%{size} px nativos"
         regular: Regular
-        regular_3x: 3x Regular
-        title: TRMNL Cuts
+        regular_3x: Regular a 3x
+        title: Variantes de TRMNL
       font_features:
-        description: Fractions, numerators, denominators
-        footer_left: OpenType fraction features are available for compact numeric strings
-        'off': 'Off'
-        on_frac: On / frac
+        description: Fracciones, numeradores y denominadores
+        footer_left: Las funciones de fracciones OpenType permiten componer cadenas numéricas compactas
+        'off': "Desactivada"
+        on_frac: Activada / frac
       glyph_tables:
-        bold: Bold
-        description: Actual native sizes / Regular and Bold cuts
-        footer_left: Uppercase, lowercase, numerals, punctuation, and marks across all three cuts
-        footer_right: Regular and Bold
-        native_size: "%{size}px Native"
+        bold: Negrita
+        description: Tamaños nativos / Variantes regular y negrita
+        footer_left: Mayúsculas, minúsculas, cifras, signos y marcas en los tres tamaños
+        footer_right: Regular y negrita
+        native_size: "%{size} px nativos"
         regular: Regular
-        title: Glyph Tables
+        title: Tablas de glifos
       icons_symbols:
-        description: Unicode symbol sets / All three sizes
-        footer_left: Symbol coverage is shown as glyphs and Unicode codepoints
-        footer_right: Interface, currency, numbered, arrow, and block forms
-        glyphs_and_codepoints: 2× Glyphs + Codepoints
+        description: Conjuntos de símbolos Unicode / Los tres tamaños
+        footer_left: Se muestran los glifos disponibles y sus puntos de código Unicode
+        footer_right: Iconos de interfaz, monedas, números, flechas y bloques
+        glyphs_and_codepoints: Glifos a 2× y puntos de código
         groups:
           currency:
-            description: Currency signs across Thai, colón, naira, euro, rupee, won, bitcoin, and more
-            name: Currency Symbols
+            description: Símbolos de monedas como el baht tailandés, el colón, la naira, el euro, la rupia, el won, el bitcóin y más
+            name: Símbolos de moneda
           filled_letter:
-            description: Filled circled Latin capitals
-            name: Filled Letter Symbols
+            description: Mayúsculas latinas dentro de círculos rellenos
+            name: Letras en círculos rellenos
           filled_numbered:
-            description: Filled circled number forms
-            name: Filled Numbered Symbols
+            description: Números dentro de círculos rellenos
+            name: Números en círculos rellenos
           outline_letter:
-            description: Open circled Latin capitals
-            name: Outline Letter Symbols
+            description: Mayúsculas latinas dentro de círculos sin relleno
+            name: Letras en círculos sin relleno
           outline_numbered:
-            description: Open circled number forms
-            name: Outline Numbered Symbols
+            description: Números dentro de círculos sin relleno
+            name: Números en círculos sin relleno
           special:
-            description: Interface, status, arrows, and marks
-            name: Special Symbols
-        title: Icons and Symbols
-      meta_title: TRMNL Font Family
+            description: Interfaz, estado, flechas y marcas
+            name: Símbolos especiales
+        title: Iconos y símbolos
+      meta_title: Familia tipográfica TRMNL
       mixed_atlanta_flight_timetable:
         airport: Airport
         board: Board

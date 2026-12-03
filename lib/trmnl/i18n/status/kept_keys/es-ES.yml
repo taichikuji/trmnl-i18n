@@ -131,6 +131,9 @@
 - pages.developers.byod.cards.firmware.title
 - pages.developers.byod.cards.koreader.features.0
 - pages.developers.framework.components.mashup.title
+- pages.font_family.feature_architecture.regular
+- pages.font_family.font_cuts.regular
+- pages.font_family.glyph_tables.regular
 - pages.og.why_og.plugins
 - pages.x.comparison.no
 - playlist_items.playlist_item.mashup
