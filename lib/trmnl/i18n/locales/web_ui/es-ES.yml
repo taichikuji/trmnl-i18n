@@ -5282,79 +5282,79 @@ es-ES:
       enterprise_features_scroll:
         cards:
           byos:
-            button: Documentation
-            description: Run TRMNL entirely on your infrastructure. Open source servers in Ruby, Python, PHP, Node, Elixir.
-            full_control: Full control over your infrastructure
-            languages: Multiple language support
-            no_dependency: No dependency on TRMNL servers
-            open_source_servers: Open source server implementations
+            button: Documentación
+            description: Usa TRMNL íntegramente en tu infraestructura. Hay servidores de código abierto en Ruby, Python, PHP, Node y Elixir.
+            full_control: Control total de tu infraestructura
+            languages: Varios lenguajes compatibles
+            no_dependency: Sin depender de los servidores de TRMNL
+            open_source_servers: Implementaciones de servidor de código abierto
             tag: Bring Your Own Server
-            title: Self-Hosted (BYOS)
+            title: Alojamiento propio (BYOS)
           custom_plugins:
-            any_api: Connect to any API
-            button: Plugin Guide
-            description: Build private integrations with any API. HTML/CSS/Liquid templating. Webhook support.
-            private_repositories: Private plugin repositories
-            tag: Private Integrations
-            templates: HTML/CSS/Liquid templates
-            title: Custom Plugins
-            webhooks: Webhook support for real-time updates
+            any_api: Conecta con cualquier API
+            button: Guía de plugins
+            description: Crea integraciones privadas con cualquier API. Plantillas HTML/CSS/Liquid y webhooks.
+            private_repositories: Repositorios privados de plugins
+            tag: Integraciones privadas
+            templates: Plantillas HTML/CSS/Liquid
+            title: Plugins personalizados
+            webhooks: Webhooks para actualizar en tiempo real
           firmware:
-            description: OTA updates. Open source on GitHub. You control when updates deploy to your fleet.
-            fleet_control: Fleet update control
-            ota: Over-the-air updates
-            source_code: Full source code on GitHub
-            tag: OTA & Open Source
-            title: Firmware Updates
-            versions: Version management
+            description: Actualizaciones OTA. Código abierto en GitHub. Tú decides cuándo se actualiza tu flota.
+            fleet_control: Control de las actualizaciones de la flota
+            ota: Actualizaciones inalámbricas
+            source_code: Código fuente completo en GitHub
+            tag: OTA y código abierto
+            title: Actualizaciones de firmware
+            versions: Gestión de versiones
           framework:
-            button: View Framework
-            components: Pre-built components library
-            description: Beautiful ePaper UI kit. Pre-built components. 9-level grayscale system with dithering.
-            dithering: Optimized dithering patterns
-            documentation: Design system documentation
-            grayscale: 9-level grayscale system
-            tag: ePaper UI Kit
-            title: Design Framework
+            button: Ver el Framework
+            components: Biblioteca de componentes listos para usar
+            description: Kit de diseño para ePaper. Componentes listos para usar. 9 niveles de gris con tramado.
+            dithering: Patrones de tramado optimizados
+            documentation: Documentación del sistema de diseño
+            grayscale: 9 niveles de gris
+            tag: Kit de diseño ePaper
+            title: Framework de diseño
           partners:
-            boot_logo: Your logo on the boot screen
-            button: Documentation
-            description: Buy devices in bulk. Put your logo on the boot screen. Preload plugins that install on first claim.
-            first_claim: Plugins installed on first claim
-            promo_codes: Promo codes, paid up front
-            tag: Bulk Orders & Preloading
-            title: Partners
-            volume_pricing: Volume pricing on device batches
+            boot_logo: Tu logotipo en la pantalla de arranque
+            button: Documentación
+            description: Compra dispositivos en volumen. Pon tu logotipo en la pantalla de arranque. Precarga plugins para que se instalen al vincular cada dispositivo por primera vez.
+            first_claim: Plugins instalados en la primera vinculación
+            promo_codes: Códigos promocionales de prepago
+            tag: Pedidos por volumen y precarga
+            title: Socios
+            volume_pricing: Precios por volumen para lotes de dispositivos
           playlists:
-            button: Learn More
-            content_switching: Dynamic content switching
-            description: Conditional display logic. Time-based scheduling. Combine multiple data sources.
-            display_rules: Conditional display rules
-            multi_source: Multi-source data combination
-            scheduling: Time-based scheduling
-            tag: Conditional Logic
-            title: Smart Playlists
+            button: Más información
+            content_switching: Cambios de contenido dinámicos
+            description: Reglas para decidir qué mostrar. Programación por hora. Combina datos de varias fuentes.
+            display_rules: Reglas para decidir qué mostrar
+            multi_source: Combina datos de varias fuentes
+            scheduling: Programación por hora
+            tag: Lógica condicional
+            title: Listas de reproducción inteligentes
           shipping:
-            button: Shipping Info
-            description: Warehouses in USA and Berlin. Duty-free EU shipping from the EU.
-            duty_free: Duty-free EU shipping
-            fulfillment: Fast fulfillment times
-            international_support: International support
-            tag: Worldwide Distribution
-            title: Global Shipping
-            warehouses: US and EU warehouses
+            button: Información de envío
+            description: Almacenes en EE. UU. y Berlín. Los envíos dentro de la UE salen de la UE, sin aranceles.
+            duty_free: Envíos sin aranceles dentro de la UE
+            fulfillment: Envíos rápidos
+            international_support: Asistencia internacional
+            tag: Distribución mundial
+            title: Envíos internacionales
+            warehouses: Almacenes en EE. UU. y la UE
           support:
-            button: Contact Us
-            description: Email engineers directly. Real humans, real answers.
-            engineer_access: Direct engineer access
-            expertise: Technical expertise
-            fast_response: Fast response times
-            no_chatbots: No automated chatbots
-            tag: Real People
-            title: Human Support
-        description: Real capabilities. Real documentation. Real humans if you need help.
-        eyebrow: Enterprise-Ready
-        title: Enterprise-ready without Enterprise BS.
+            button: Contacta con nosotros
+            description: Escribe directamente al equipo de ingeniería. Personas de verdad. Respuestas de verdad.
+            engineer_access: Contacto directo con ingeniería
+            expertise: Experiencia técnica
+            fast_response: Respuestas rápidas
+            no_chatbots: Sin chatbots
+            tag: Personas de verdad
+            title: Asistencia de tú a tú
+        description: Funciones de verdad. Documentación de verdad. Personas de verdad si necesitas ayuda.
+        eyebrow: Para empresas
+        title: Listo para empresas. Sin el rollo de siempre.
       faq:
         title: Preguntas frecuentes
         entries:
@@ -5595,18 +5595,18 @@ es-ES:
         eyebrow: Una plataforma, infinitos usos
         title: ¿Qué mostrarán tus pantallas?
       wholesale:
-        body: DIY quotes, sensible MAP, free bulk shipping. Already sold through SparkFun, Pi Hut, tink.de (Germany's largest smart home retailer), and Tempest Weather.
-        eyebrow: Retailers & Resellers
-        free_pallet_shipping: Free pallet shipping
-        free_pallet_shipping_description: No freight charges on bulk orders. Direct from our warehouse to your distribution center.
-        headline: Wholesale pricing. No games.
-        map_pricing: MAP pricing
-        moq: "%{minimum} MOQ"
-        partner_support: Partner support
-        partner_support_description: Dedicated wholesale account management, co-marketing materials, and technical support for your customers.
-        unit_cost: "%{price} unit cost"
-        volume_pricing: Volume pricing
-        volume_pricing_description: "%{minimum}+ MOQ from %{price}/unit. Competitive margins with non-competitive DTC pricing."
+        body: Prepara tu presupuesto sin intermediarios, con un precio mínimo anunciado razonable y envío gratis para pedidos grandes. Ya vendemos a través de SparkFun, Pi Hut, tink.de (la mayor tienda de domótica de Alemania) y Tempest Weather.
+        eyebrow: Tiendas y distribuidores
+        free_pallet_shipping: Envío de palés gratis
+        free_pallet_shipping_description: Sin gastos de transporte en pedidos grandes. Directo de nuestro almacén a tu centro de distribución.
+        headline: Precios al por mayor. Sin rodeos.
+        map_pricing: Precio mínimo anunciado (MAP)
+        moq: "Pedido mínimo: %{minimum}"
+        partner_support: Asistencia a distribuidores
+        partner_support_description: Gestión dedicada de tu cuenta mayorista, materiales de marketing conjunto y asistencia técnica para tus clientes.
+        unit_cost: "%{price} por unidad"
+        volume_pricing: Precios por volumen
+        volume_pricing_description: "Pedido mínimo de %{minimum} unidades, desde %{price} por unidad. Márgenes competitivos, sin que nuestros precios de venta directa compitan con los tuyos."
       og_description: Despliega pantallas ePaper en toda tu organización. Un solo pago, acceso a la nube de por vida y sin cuotas mensuales. Precios por volumen desde %{price} por dispositivo.
     og:
       buy: Comprar TRMNL OG · $139
