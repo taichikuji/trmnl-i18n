@@ -3331,9 +3331,9 @@ es-ES:
         self_service_description: Sin proyectos de implantación ni consultores. Conecta un calendario y pon la sala en pantalla.
         setup_quote_author: Cliente de Booking
         read_case_study: Leer el caso práctico
-        try_it_title: In a few minutes, everyone knows which room is free.
-        try_it_description_html: Connect your calendar and put a room on a screen.<br>The first %{days} days are free, with no contract.
-        try_it_footnote: Your price never goes up. Cancel at any time.
+        try_it_title: En minutos, todos saben qué sala está libre.
+        try_it_description_html: Conecta tu calendario y pon una sala en pantalla.<br>Los primeros %{days} días son gratis, sin contrato.
+        try_it_footnote: Tu precio nunca sube. Cancela cuando quieras.
         og_description: TRMNL Booking is $%{price} a room a month, with unlimited displays, no contracts and a %{trial_days}-day free trial.
         faq:
           trial:
