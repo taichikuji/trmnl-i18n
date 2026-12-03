@@ -69,7 +69,6 @@
 - custom_plugins.simple_calendar.indian.month_labels.8
 - custom_plugins.simple_calendar.indian.month_labels.9
 - devices.edit.firmware
-- devices.edit.persona.persona
 - devices.index.virtual
 - local_art_submissions.new.eyebrow
 - logs.index.mashups
@@ -77,6 +76,7 @@
 - markups.visual_editor.variables
 - playlist_items.playlist_item.mashup
 - plugin_recipes.show.strategies.webhook
+- renders.notion.error_title_short
 - renders.place_of_the_day.square_km
 - timelines.activity.checkin.firmware
 - timelines.trace.units.minutes

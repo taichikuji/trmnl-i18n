@@ -377,7 +377,7 @@ es-ES:
     time_saved:
       title: Tiempo ahorrado
     discover_callout:
-      manage_persona: Gestionar persona
+      manage_persona: Gestionar perfil
     welcome_message:
       morning_salutation: "¡Buenos días,"
       afternoon_salutation: "¡Buenas tardes,"
@@ -515,12 +515,12 @@ es-ES:
         warning_2: Entiendo que es una acción <strong>peligrosa</strong> y puede inutilizar mi dispositivo.
         cta: Actualizar a TRMNL OG (2-bit)
       persona:
-        persona: Persona
+        persona: Perfil de uso
         persona_hint: El perfil de uso del dispositivo influye en las recomendaciones de Descubrir
         provisioned_by_html: Este dispositivo se configuró con el perfil de uso <strong>%{name}</strong>.
         mirror_disabled_hint: La gestión de perfiles de uso no está disponible en los TRMNL en modo espejo. Gestiona las recomendaciones desde el dispositivo principal.
-        save_persona: Guardar persona
-        reset_persona: Restablecer persona
+        save_persona: Guardar perfil
+        reset_persona: Restablecer perfil
         reset_persona_hint: Restablecer el perfil de uso de este dispositivo no afectará a sus ajustes ni a su lista de reproducción
         reset_persona_confirm: "¿Restablecer este perfil de uso y eliminar sus recomendaciones guardadas?"
       low_battery_notification_email: Enviar los avisos de este dispositivo a
@@ -667,7 +667,7 @@ es-ES:
         one: "%{count} battery, %{mah} mAh in total"
         other: "%{count} batteries, %{mah} mAh in total"
     discover_persona:
-      label: Persona y Descubrir
+      label: Perfil de Descubrir
       disabled_hint: No disponible en los TRMNL en modo espejo. Gestiona las recomendaciones desde el dispositivo principal.
       completed_hint: Este dispositivo ya tiene un perfil de uso configurado
       setup_hint: Configura un perfil de uso para este dispositivo
@@ -763,7 +763,7 @@ es-ES:
         subtext: Revisa las últimas recomendaciones para este perfil de uso.
         primary_label: Revisar nuevas recomendaciones
       persona:
-        title: Persona configurada para %{device_label}
+        title: Perfil de uso configurado para %{device_label}
         subtext: Obtén otras recomendaciones o actualiza el perfil de uso cuando cambie la función de este TRMNL.
         primary_label: Obtener nuevas recomendaciones
       rerun:
@@ -771,18 +771,18 @@ es-ES:
         subtext: Inicia otra ronda cuando quieras nuevas recomendaciones para este TRMNL.
         primary_label: Obtener más recomendaciones
       setup:
-        title: Configurar Persona para %{device_label}
+        title: Configura un perfil de uso para %{device_label}
         subtext: Responde a unas preguntas para adaptar las recomendaciones al uso de este TRMNL.
-        primary_label: Configurar persona
+        primary_label: Configurar perfil
     app_card:
       tag: Aplicación
       hint: Guárdala para añadirla a tu rotación.
     beta: Beta
-    keep: Keep
-    skip: Skip
-    keep_stamp: KEEP
-    skip_stamp: SKIP
-    back_to_dashboard: Back to dashboard
+    keep: Conservar
+    skip: Pasar
+    keep_stamp: CONSERVAR
+    skip_stamp: PASAR
+    back_to_dashboard: Volver al panel de control
     author_fallback: a community dev
     rhythm_labels:
       early_bird: Early bird
@@ -821,31 +821,31 @@ es-ES:
       mirror_not_supported: Discover is not available for mirrored TRMNLs. Set it up on the master device instead.
     profile_questions:
       placement:
-        eyebrow: Place
-        text: Where will your TRMNL live?
-        sub: We'll tune the information density and refresh cadence for how you'll actually glance at it.
+        eyebrow: Ubicación
+        text: ¿Dónde pondrás tu TRMNL?
+        sub: Ajustaremos cuánta información se muestra y cada cuánto se actualiza según cómo consultes la pantalla.
         options:
           desk:
-            label: Desk
-            sub: Always in view
+            label: Escritorio
+            sub: Siempre a la vista
           kitchen:
-            label: Kitchen
-            sub: Morning glance
+            label: Cocina
+            sub: Un vistazo por la mañana
           hallway:
-            label: Hallway
-            sub: On the way out
+            label: Pasillo
+            sub: Al salir de casa
           bedroom:
-            label: Bedroom
-            sub: Night & dawn
+            label: Dormitorio
+            sub: De noche y al amanecer
           living_room:
-            label: Living Room
-            sub: Shared space
+            label: Salón
+            sub: Espacio compartido
           office:
-            label: Office
-            sub: Work hours
+            label: Oficina
+            sub: En horario de trabajo
           not_sure:
-            label: Not sure yet
-            sub: Decide later
+            label: Aún no lo sé
+            sub: Lo decidiré más adelante
       rhythm:
         eyebrow: "Ritmo diario"
         text: "¿Cuándo tienes más energía?"
@@ -934,31 +934,31 @@ es-ES:
             label: Always something new
             sub: Surprise me
     intro:
-      eyebrow: Discover
-      title: Find the TRMNL setup that fits your day.
-      description: Answer a few questions, then keep or skip suggested plugins. We'll turn your choices into a practical rotation you can apply or revisit later.
-      profile_label: Profile
-      profile_title: Tell us the rhythm
-      profile_description: Where it lives, who sees it, and how often you want fresh information.
-      curate_label: Curate
-      curate_title: Keep what feels useful
-      curate_description: Review recommendations one at a time with clear Skip and Keep actions.
-      apply_label: Apply
-      apply_title: Start with a tuned setup
-      apply_description: Get a suggested schedule and device behavior that you can change anytime.
+      eyebrow: Descubrir
+      title: Adapta tu TRMNL a tu día a día
+      description: Responde a unas preguntas y elige qué plugins conservar. Prepararemos una lista de reproducción que podrás aplicar ahora o revisar más adelante.
+      profile_label: Perfil de uso
+      profile_title: Cuéntanos cómo lo usas
+      profile_description: Dónde lo tienes, quién lo ve y cada cuánto quieres que se actualice la información.
+      curate_label: Selección
+      curate_title: Quédate con lo que te sirva
+      curate_description: Revisa las recomendaciones una a una y elige «Pasar» o «Conservar».
+      apply_label: Aplicar
+      apply_title: Empieza con una configuración a tu medida
+      apply_description: Te proponemos un horario y unos ajustes para el dispositivo. Puedes cambiarlos cuando quieras.
     question:
       select_all: Select all that apply
       pick_at_least_one: Pick at least one to continue.
     shell_header:
-      close: Close Discover
+      close: Cerrar Descubrir
     show:
-      title: Discover Your Perfect TRMNL Setup
-      step: Step
+      title: "Descubrir: configura tu TRMNL a tu medida"
+      step: Paso
       next: "Siguiente"
-      queue_error_title: We could not build the queue
-      queue_error_message: Your answers are still here. Give it another try, or step back and tweak the setup.
-      try_again: Try again
-      back_to_answers: Back to answers
+      queue_error_title: No hemos podido preparar las recomendaciones
+      queue_error_message: Tus respuestas siguen aquí. Vuelve a intentarlo o retrocede para cambiar tus respuestas.
+      try_again: Volver a intentarlo
+      back_to_answers: Volver a las respuestas
     swipe:
       eyebrow: Curate
       title: Your top picks
@@ -1697,8 +1697,8 @@ es-ES:
           heading: Esta lista de reproducción está vacía
           description: Selecciona «Añadir plugin» arriba para añadir uno de tus plugins.
           cta: "¿Buscas algo nuevo? Explora los plugins"
-        ask_trmy: or set up with trmy
-        ask_trmy_message: Help me set up the playlist for %{device}
+        ask_trmy: o configura la lista con trmy
+        ask_trmy_message: Ayúdame a configurar la lista de reproducción de %{device}
       unused_plugin_setting:
         message: "«%{name}» ya no está en ninguna lista de reproducción. ¿Quieres eliminar también el plugin?"
         delete: Eliminar plugin
@@ -1726,15 +1726,15 @@ es-ES:
       next_render: Se generará de nuevo %{time}
       render_overdue: La generación lleva retraso desde %{time}
       no_next_render: 'No habrá una nueva generación antes de entonces: %{reason}'
-      configure: Configure
-      more_options: More options
-      select_item: Select %{title}
-      preview_item: Preview %{name}
+      configure: Configurar
+      more_options: Más opciones
+      select_item: Seleccionar %{title}
+      preview_item: Vista previa de %{name}
       repeat_screen: Repeat this screen
     create:
       success: Lista actualizada
       error: Falló la actualización de la lista
-      error_adding: Error adding to playlist
+      error_adding: No se ha podido añadir el elemento a la lista de reproducción.
     destroy:
       error: Error al eliminar el elemento de la lista
       success: Plugin eliminado de la lista
@@ -1821,7 +1821,7 @@ es-ES:
       asleep_window: En reposo de %{from} a %{to} (%{duration})
       then_switches: Then %{name} from %{day} %{time}, by a saved playlist switch.
     action_items:
-      no_plugins_available: No plugins available
+      no_plugins_available: No hay plugins disponibles
     appearance:
       invalid:
         font_family: Invalid font family
@@ -1844,17 +1844,17 @@ es-ES:
       success: Your device repeats this screen from its next refresh.
       unavailable: This screen cannot be repeated.
     saved_playlists:
-      button: Saved playlists
-      title: Saved playlists
-      description: Save this playlist to put it back later, on this device or any other.
-      name_label: Name
-      name_placeholder: Weekdays
-      save: Save this playlist
-      empty: No saved playlists yet.
+      button: Listas guardadas
+      title: Listas de reproducción guardadas
+      description: Guarda esta lista de reproducción para recuperarla más adelante en este dispositivo o en otro.
+      name_label: Nombre
+      name_placeholder: Entre semana
+      save: Guardar esta lista
+      empty: Aún no hay listas de reproducción guardadas.
       item_count:
-        one: 1 item
-        other: "%{count} items"
-      restore: Restore
+        one: 1 elemento
+        other: "%{count} elementos"
+      restore: Restaurar
       delete: Delete
       delete_confirm: Delete the saved playlist %{name}? The playlist on your devices stays as it is.
       switches_title: Switch automatically
@@ -8287,14 +8287,14 @@ es-ES:
       placeholder: "Escribe a trmy"
       send: "Enviar"
       used_up:
-        one: You've used today's free trmy messages. They come back in about an hour, or add AI credit to keep going now.
-        other: You've used today's free trmy messages. They come back in about %{count} hours, or add AI credit to keep going now.
+        one: Ya has usado todos tus mensajes gratuitos de trmy de hoy. Podrás volver a usarlos en una hora aproximadamente. Para seguir ahora, añade saldo para IA.
+        other: Ya has usado todos tus mensajes gratuitos de trmy de hoy. Podrás volver a usarlos en unas %{count} horas. Para seguir ahora, añade saldo para IA.
       everyone_used_up:
-        one: Free trmy messages are used up for everyone today. They come back in about an hour, or add AI credit to keep going now.
-        other: Free trmy messages are used up for everyone today. They come back in about %{count} hours, or add AI credit to keep going now.
-      no_device: Free trmy messages come with a TRMNL device on your account. Add AI credit to use trmy now.
-      add_credit: Add AI credit
-      full: This chat is long now. Start a new chat to keep replies fast and cheap.
+        one: Se han agotado los mensajes gratuitos de trmy de hoy para todo el mundo. Volverán en una hora aproximadamente. Para seguir ahora, añade saldo para IA.
+        other: Se han agotado los mensajes gratuitos de trmy de hoy para todo el mundo. Volverán en unas %{count} horas. Para seguir ahora, añade saldo para IA.
+      no_device: Los mensajes gratuitos de trmy están incluidos si tienes un dispositivo TRMNL en tu cuenta. Para usar trmy ahora, añade saldo para IA.
+      add_credit: Añadir saldo para IA
+      full: Este chat ya es muy largo. Abre otro para que las respuestas sigan siendo rápidas y cuesten menos.
       privacy: trmy runs through OpenRouter, routed only to providers that keep no data and never train on it.
       hint: Enter sends. Shift+Enter adds a line.
     device_card:
@@ -8305,7 +8305,7 @@ es-ES:
       secret: This looks like %{kind}. Never paste secrets here; when trmy needs one, it asks with a private form the AI cannot read.
       busy: Please wait for the current reply to finish.
       too_many_steps: trmy stopped this reply after too many steps. Ask again with a smaller request.
-      allowance_used: trmy stopped this reply because today's free messages and your AI credit are used up.
+      allowance_used: trmy ha interrumpido la respuesta porque se te han agotado los mensajes gratuitos de hoy y el saldo para IA.
       stopped: trmy stopped before it answered. Please try again.
     event:
       run_action_html: "<strong>%{action}</strong>?"
@@ -8410,17 +8410,17 @@ es-ES:
     chart_card:
       titles:
         plugin_installs: Plugin installs
-        ai_tokens: AI agent tokens
-        ai_spend: AI agent spend
+        ai_tokens: Tokens del agente de IA
+        ai_spend: Gasto del agente de IA
         plugin_errors: Plugin errors
       total:
-        one: total, last day
-        other: total, last %{count} days
-      latest: today
+        one: total del último día
+        other: total de los últimos %{count} días
+      latest: hoy
       per_day:
-        one: Per day, last day
-        other: Per day, last %{count} days
-      peak: Peak %{value}
+        one: Por día (último día)
+        other: Por día (últimos %{count} días)
+      peak: "Máximo: %{value}"
     home_card_gallery:
       metric_label: Métrica
       cards:
