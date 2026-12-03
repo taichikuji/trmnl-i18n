@@ -5455,109 +5455,109 @@ es-ES:
         rss_feeds: Fuentes RSS
         weather: Tiempo
       pricing_alt:
-        addons_heading: Add-ons.
-        addons_note: Each selected add-on is multiplied by your total device count.
-        addons_subheading: Optional extras, priced per device.
-        address: Address
-        address_placeholder: 123 Main Street, Suite 400
-        back: Back
-        black: Black
-        buy_now: Buy now
-        bwry_spec: Desk dashboards · 4-color ePaper · theme ready
-        case_color_label: "%{name} case color"
-        check_email: Check your email for the quote link and PDF.
-        city: City
+        addons_heading: Extras.
+        addons_note: El precio de cada extra se multiplica por el número total de dispositivos.
+        addons_subheading: Extras opcionales, con precio por dispositivo.
+        address: Dirección
+        address_placeholder: Calle Mayor 123, oficina 400
+        back: Atrás
+        black: Negro
+        buy_now: Comprar ahora
+        bwry_spec: Paneles de escritorio · ePaper de 4 colores · admite temas
+        case_color_label: "Color de la carcasa de %{name}"
+        check_email: Consulta tu correo para ver el enlace al presupuesto y el PDF.
+        city: Ciudad
         color: Color
-        company: Company *
-        copy_summary: Copy summary
-        country: Country
-        country_placeholder: United States
-        decrease_label: Decrease %{name} quantity
-        depth_html: "%{depth} deep"
-        description: Transparent pricing. No "contact sales" games.
-        details_heading: Your details.
-        details_subheading: We'll send your quote here.
-        devices: devices
+        company: Empresa *
+        copy_summary: Copiar resumen
+        country: País
+        country_placeholder: Estados Unidos
+        decrease_label: Reducir la cantidad de %{name}
+        depth_html: "%{depth} de fondo"
+        description: Precios claros. Sin el típico «contacta con ventas».
+        details_heading: Tus datos.
+        details_subheading: Aquí te enviaremos el presupuesto.
+        devices: dispositivos
         diagonal: diagonal
-        eyebrow: Pricing
-        first_name: First Name *
-        form_label: Configure and request a quote
-        frame_label: Product image frame
-        free_shipping: Free shipping
-        front: Front
-        generate_quote: Generate Quote
-        generate_quote_total_html: Generate Quote &mdash; %{total}
-        highlights: Highlights
-        increase_label: Increase %{name} quantity
-        last_name: Last Name *
-        model_heading: Model.
-        model_names_separator: " or "
-        model_subheading: Choose devices and quantities.
-        og_spec: Desk dashboards · months between charges · fast refresh
-        order_summary_label: Order summary
-        per_device: "+%{price}/device"
-        per_unit: "%{price}/unit"
-        preview_alt: TRMNL OG in Black
-        preview_caption: TRMNL OG · Black
-        preview_label: Selected case finish preview
-        pricing_sheet: Pricing sheet
-        purchase_orders_over: POs over %{price}
-        quantity_label: "%{name} quantity"
-        quantity_slider_label: "%{name} quantity slider"
-        quote_sent: Quote sent
-        reference_number: 'PO / Reference #'
-        reference_number_placeholder: PO-12345 (optional)
-        select_model_label: Select %{names} to choose color
-        seven_inch_model_label: 7.5-inch model
-        share_link: Share link
-        ships_in: Ships in 4–6 weeks
-        shop_nudge: For fewer than 10 devices, order from our shop using Buy now above.
-        size: Size
-        state: State / Region
-        tax_id: Tax / VAT ID
-        tax_id_placeholder: e.g. GB123456789 (optional)
-        title: Configure your B2B order
-        volume_pricing_minimum: Volume pricing starts at 10 devices.
-        work_email: Work Email *
-        x_spec: Lobby & wall displays · HD ePaper · white-label ready
-        zip: Zip / Postal
+        eyebrow: Precios
+        first_name: Nombre *
+        form_label: Configurar y solicitar presupuesto
+        frame_label: Marco de la imagen del producto
+        free_shipping: Envío gratis
+        front: Frontal
+        generate_quote: Crear presupuesto
+        generate_quote_total_html: Crear presupuesto &mdash; %{total}
+        highlights: Características destacadas
+        increase_label: Aumentar la cantidad de %{name}
+        last_name: Apellidos *
+        model_heading: Modelo.
+        model_names_separator: " o "
+        model_subheading: Elige los dispositivos y las cantidades.
+        og_spec: Paneles de escritorio · meses entre cargas · actualización rápida
+        order_summary_label: Resumen del pedido
+        per_device: "+%{price} / dispositivo"
+        per_unit: "%{price} / unidad"
+        preview_alt: TRMNL OG en negro
+        preview_caption: TRMNL OG · Negro
+        preview_label: Vista previa del acabado elegido
+        pricing_sheet: Lista de precios
+        purchase_orders_over: Órdenes de compra superiores a %{price}
+        quantity_label: "Cantidad de %{name}"
+        quantity_slider_label: "Control de cantidad para %{name}"
+        quote_sent: Presupuesto enviado
+        reference_number: "N.º de pedido o referencia"
+        reference_number_placeholder: PO-12345 (opcional)
+        select_model_label: Selecciona %{names} para elegir el color
+        seven_inch_model_label: Modelo de 7,5 pulgadas
+        share_link: Compartir enlace
+        ships_in: Envío en 4–6 semanas
+        shop_nudge: Si necesitas menos de 10 dispositivos, pulsa «Comprar ahora» arriba para hacer el pedido en nuestra tienda.
+        size: Tamaño
+        state: Provincia o región
+        tax_id: NIF o número de IVA
+        tax_id_placeholder: p. ej., GB123456789 (opcional)
+        title: Configura tu pedido de empresa
+        volume_pricing_minimum: Precios por volumen a partir de 10 dispositivos.
+        work_email: Correo de trabajo *
+        x_spec: Pantallas de pared y recepción · ePaper HD · opción de marca blanca
+        zip: Código postal
         addons:
-          battery_upgrade: Battery Upgrade
-          charging_cable: Charging Cable
-          custom_boot_screen: Custom Boot Screen
-          developer_edition: Developer Edition
-          gift_message: Gift Message
+          battery_upgrade: Batería de mayor capacidad
+          charging_cable: Cable de carga
+          custom_boot_screen: Pantalla de arranque personalizada
+          developer_edition: Edición para desarrolladores
+          gift_message: Mensaje de regalo
         calculator:
-          addons_summary: "%{count} selected · %{price}/device × %{quantity} devices = %{total}"
-          addons_summary_without_devices: "%{count} selected · add devices to see total"
-          copy_failed: Copy failed — select and copy manually
-          devices_and_addons_total: Devices %{devices} + add-ons %{addons}
-          devices_total: Devices %{devices}
-          finish_low_stock: Only %{count} %{finish} in stock
-          finish_out_of_stock: "%{finish} is out of stock"
+          addons_summary: "%{count} extras · %{price} / dispositivo × %{quantity} dispositivos = %{total}"
+          addons_summary_without_devices: "%{count} extras · añade dispositivos para ver el total"
+          copy_failed: No se ha podido copiar. Selecciona el texto y cópialo a mano.
+          devices_and_addons_total: Dispositivos %{devices} + extras %{addons}
+          devices_total: Dispositivos %{devices}
+          finish_low_stock: Solo quedan %{count} en %{finish}
+          finish_out_of_stock: "El acabado %{finish} está agotado"
           finishes:
-            clear: Clear
-            dark_wood: Dark Wood
-            gray: Gray
-            light_wood: Light Wood
-            sage: Sage
-          generating_quote: Generating quote...
-          link_copied: Link copied
-          low_stock: Only %{count} %{name} left. Reduce the quantity or pick another color.
-          max_discount: Maximum volume discount reached
-          next_tier: Add %{count} more to save %{amount} more per unit
-          no_devices: No devices selected
-          out_of_stock: "%{name} is out of stock. Pick another color to continue."
-          preview_alt: "%{model} in %{finish}"
-          preview_alt_back: "%{model} in %{finish}, back view"
-          save: Save %{amount}
-          summary_addons: 'Add-ons (%{names}): %{price}/device × %{quantity} = %{total}'
-          summary_copied: Summary copied
-          summary_devices: 'Devices: %{total}'
-          summary_line: "%{quantity}× %{name} (%{finish}) @ %{price}/unit"
+            clear: Transparente
+            dark_wood: Madera oscura
+            gray: Gris
+            light_wood: Madera clara
+            sage: Verde salvia
+          generating_quote: Creando presupuesto…
+          link_copied: Enlace copiado
+          low_stock: Solo quedan %{count} %{name}. Reduce la cantidad o elige otro color.
+          max_discount: Has alcanzado el descuento máximo por volumen
+          next_tier: Añade %{count} más y ahorra otros %{amount} por unidad
+          no_devices: No has seleccionado ningún dispositivo
+          out_of_stock: "No queda stock de %{name}. Elige otro color para continuar."
+          preview_alt: "%{model} en %{finish}"
+          preview_alt_back: "%{model} en %{finish}, vista trasera"
+          save: Ahorra %{amount}
+          summary_addons: "Extras (%{names}): %{price} / dispositivo × %{quantity} = %{total}"
+          summary_copied: Resumen copiado
+          summary_devices: "Dispositivos: %{total}"
+          summary_line: "%{quantity}× %{name} (%{finish}) a %{price} / unidad"
           summary_total: 'Total: %{total}'
-          turnstile_loading: Security verification is still loading. Give it a moment and try again — an ad blocker or your network may be blocking it.
-          unit_discount: "%{amount}/unit off"
+          turnstile_loading: La verificación de seguridad aún se está cargando. Espera un momento y vuelve a intentarlo. Puede que tu bloqueador de anuncios o tu red la estén bloqueando.
+          unit_discount: "%{amount} de descuento por unidad"
       products_alt:
         description: Elige el dispositivo adecuado para cada uso. Los dos modelos llevan el mismo software y comparten ecosistema, así que encajan sin problemas en toda la organización.
         eyebrow: Hardware

@@ -124,6 +124,10 @@
 - markups.visual_editor.variables
 - pages.b2b.enterprise_features_scroll.cards.byos.tag
 - pages.b2b.metrics_section.plugins
+- pages.b2b.pricing_alt.calculator.summary_total
+- pages.b2b.pricing_alt.color
+- pages.b2b.pricing_alt.diagonal
+- pages.b2b.products_alt.eyebrow
 - pages.og.why_og.plugins
 - pages.x.comparison.no
 - playlist_items.playlist_item.mashup
